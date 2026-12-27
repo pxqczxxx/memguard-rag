@@ -2,6 +2,11 @@
 
 **本地优先的个人全息知识库：四阶段混合检索 + 只读 MCP 服务 + 双层隐私护栏 + 可复现评测基准**
 
+[![CI](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-161b22?style=flat-square&logo=python&logoColor=ff7b72)
+![License: MIT](https://img.shields.io/badge/License-MIT-161b22?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-101_passed-161b22?style=flat-square&logo=pytest&logoColor=79c0ff)
+
 [English README](./README.md) · [完整评测报告 (BENCHMARK_REPORT.md)](./eval/BENCHMARK_REPORT.md) · [GitHub Actions CI](./.github/workflows/ci.yml)
 
 ---
@@ -73,7 +78,7 @@ flowchart TB
   - **零闲置显存 & 自动降级**：MCP 启动耗时 `< 30 ms`、`0 MB` 显存；首次混合查询懒加载 `BAAI/bge-m3` 与 `BAAI/bge-reranker-v2-m3`（`bf16`/`fp16`），闲置 5 分钟自动释放显存；无 GPU/缺向量时透明降级为纯 FTS5 毫秒检索。
 - **评测驱动的真实检索排坑闭环**：
   1. **定位并解决 BM25-OR 停用词洪水**：零词面重叠语义查询下，宽松 OR 回退配合平坦 `k=60` RRF 会让两个排名 30 的噪声段击败向量第 1 名，甚至把真答案挤出精排候选池；引入中文/英文查询停用词过滤、宽松 OR 降权（`0.35x`）、陡峭加权 RRF（`k=20`）与保底并集机制后，`Hybrid RRF` 的 `Recall@1` 从 `65.6%` 跃升至 `81.2%`，`Recall@10` 达 `100.0%`。
-  2. **治理聊天噪声块、超短句向量虚高与精排置信度门控**：实库排查发现纯 `[系统]/[图片]/[表情]` 噪声块占比达 12% 且 1~2 句超短闲聊在向量空间存在 hub 余弦虚高（`0.53~0.58`）；切块时剔除纯噪声段（`messages` 原表零丢失），检索端对 `<40` 有效字符聊天块施加平滑信息密度降权，并用动态置信度门控（`max(rerank_prob) >= 0.20` 时精排占 `0.90` 权重，仅在全员低置信度地板回退至稠密/RRF 先验），彻底消除噪声霸榜，`Recall@10` 保持 `100.0%`、`MRR@10` 达 `0.9258`（`cross_lingual`/`disambiguation`/`filtered`/`lexical` 四类均 `1.000`）。
+  2. **治理聊天噪声块、超短句向量虚高与精排置信度门控**：在多源个人聊天场景中观察到，纯 `[系统]/[图片]/[表情]` 噪声块占比达 12% 且 1~2 句超短闲聊在向量空间存在 hub 余弦虚高（`0.53~0.58`）；切块时剔除纯噪声段（`messages` 原表零丢失），检索端对 `<40` 有效字符聊天块施加平滑信息密度降权，并用动态置信度门控（`max(rerank_prob) >= 0.20` 时精排占 `0.90` 权重，仅在全员低置信度地板回退至稠密/RRF 先验），彻底消除噪声霸榜，`Recall@10` 保持 `100.0%`、`MRR@10` 达 `0.9258`（`cross_lingual`/`disambiguation`/`filtered`/`lexical` 四类均 `1.000`）。
   3. **长度排序微批优化精排延迟**：改为 `rerank_k=24`、`max_length=384` 与按长度排序微批（`batch_size=8`），RTX 5070 精排中位延迟由 `202.6 ms` 降至 `113.1 ms`。
 
 ---
@@ -111,7 +116,7 @@ flowchart TB
 pip install -e ".[dev]"
 # pip install -e ".[gpu,dev]"
 
-# 2. 一键运行 100 项单元/安全/隐私审计测试
+# 2. 一键运行 101 项单元/安全/隐私审计测试
 pytest -v
 
 # 3. 复现基准评测（CPU 冒烟模式 / GPU 全量四路消融）

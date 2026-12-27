@@ -51,6 +51,11 @@ dev = [
     "pytest>=8.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/pxqczxxx/memguard-rag"
+Repository = "https://github.com/pxqczxxx/memguard-rag"
+Issues = "https://github.com/pxqczxxx/memguard-rag/issues"
+
 [project.scripts]
 memguard-rag = "memguard_rag.cli:main"
 memguard-guard = "memguard_rag.guard:main"

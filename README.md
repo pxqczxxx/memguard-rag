@@ -2,6 +2,11 @@
 
 **Local-First Personal Knowledge Base with 4-Stage Hybrid Retrieval, Read-Only MCP Server, Dual-Layer Privacy Guardrails & Reproducible Benchmark Suite**
 
+[![CI](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/pxqczxxx/memguard-rag/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-161b22?style=flat-square&logo=python&logoColor=ff7b72)
+![License: MIT](https://img.shields.io/badge/License-MIT-161b22?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-101_passed-161b22?style=flat-square&logo=pytest&logoColor=79c0ff)
+
 [中文文档 (README_CN.md)](./README_CN.md) · [Benchmark Report](./eval/BENCHMARK_REPORT.md) · [CI Workflow](./.github/workflows/ci.yml)
 
 ---
@@ -146,7 +151,7 @@ memguard-rag query --db data/demo_kb.db "ERR_SPI_DMA_OVR_0x42" --mode fts
 ### 3. Reproduce the Benchmark & Test Suite
 
 ```bash
-# Unit tests + PII battery + PreToolUse guardrail tests + privacy audit (100 tests)
+# Unit tests + PII battery + PreToolUse guardrail tests + privacy audit (101 tests)
 pytest -v
 
 # CPU-only benchmark smoke run (BM25 + PII + Guardrails)
@@ -184,7 +189,7 @@ memguard-rag/
 │   └── cli.py            # Unified CLI (build / embed / query / serve / guard)
 ├── synthetic/            # Deterministic 100% synthetic 4-layer dataset + 72 gold queries
 ├── eval/                 # 4-way ablation harness + 84 PII test cases + benchmark report
-├── tests/                # 100 pytest tests (PII, guardrails, ingest, retrieval, MCP, leak audit)
+├── tests/                # 101 pytest tests (PII, guardrails, ingest, retrieval, MCP, leak audit)
 ├── config/               # Generic example policy, access control, and PreToolUse hook configs
 └── scripts/
     └── audit_privacy.py  # Automated pre-push leak scanner (DB binaries, paths, secrets, blocklist)
