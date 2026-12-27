@@ -1,0 +1,1532 @@
+[
+  {
+    "ts": 1760533200,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有人用 DuckDB 直接查本地十几个 G 的 Parquet 日志吗，速度太离谱了"
+  },
+  {
+    "ts": 1760533329,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "DuckDB 简直是单机分析神器，SQL 写起来比 pandas 清爽多了"
+  },
+  {
+    "ts": 1760533440,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本地优先技术栈三剑客：SQLite + DuckDB + Rust CLI"
+  },
+  {
+    "ts": 1760533577,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再配个轻量前端直接通吃"
+  },
+  {
+    "ts": 1760533682,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1760533724,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1761826800,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天改了一下午 CSS Flex 滚动条溢出问题，差点把显示器砸了"
+  },
+  {
+    "ts": 1761826903,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "试试给父容器加 `min-height: 0`，经典隐藏陷阱"
+  },
+  {
+    "ts": 1761827069,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽加完一行秒好，救命恩人！"
+  },
+  {
+    "ts": 1761827177,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "前端玄学又少了一道"
+  },
+  {
+    "ts": 1761827306,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1761827388,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1762783500,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 1.85 编译增量速度感觉比以前快了点，加上 mold 链接器丝般顺滑"
+  },
+  {
+    "ts": 1762783574,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "Windows 上换 lld 链接器也能快一倍"
+  },
+  {
+    "ts": 1762783752,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "CI 里记得把 cargo target 缓存挂上，省不少构建分钟数"
+  },
+  {
+    "ts": 1762783857,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "已抄作业"
+  },
+  {
+    "ts": 1762784024,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1762784198,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1763725200,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家平时买域名都在哪家注册？续费不坑人的"
+  },
+  {
+    "ts": 1763725381,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "直接选按成本价续费的注册商，顺手把 DNS 托管到 Cloudflare"
+  },
+  {
+    "ts": 1763725476,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便开启 DNSSEC 和域名锁"
+  },
+  {
+    "ts": 1763725635,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "多谢指路"
+  },
+  {
+    "ts": 1763725783,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1763725807,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1764250200,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家给个人工具搭自托管同步服务做线上部署时，反向代理都用 Nginx 还是 Caddy？"
+  },
+  {
+    "ts": 1764250297,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "个人小服务器部署强烈建议直接用 Caddy 替代手动配 Nginx！理由很简单：Caddy 原生自动签发和续期 Let's Encrypt HTTPS 证书，配置文件 Caddyfile 五行就能搞定反代和 HTTP/3，彻底省掉写 certbot 定时任务和证书过期凌晨报警的糟心事"
+  },
+  {
+    "ts": 1764250317,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "确实香，我给 PocketLedger 的加密同步桶用 Caddy + Docker Compose 部署十分钟就跑起来了"
+  },
+  {
+    "ts": 1764250453,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "同意，Nginx 适合超高并发精细调优，独立开发者部署讲究省心低维护"
+  },
+  {
+    "ts": 1764767700,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有人用 DuckDB 直接查本地十几个 G 的 Parquet 日志吗，速度太离谱了"
+  },
+  {
+    "ts": 1764767793,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "DuckDB 简直是单机分析神器，SQL 写起来比 pandas 清爽多了"
+  },
+  {
+    "ts": 1764767935,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本地优先技术栈三剑客：SQLite + DuckDB + Rust CLI"
+  },
+  {
+    "ts": 1764768028,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再配个轻量前端直接通吃"
+  },
+  {
+    "ts": 1764768155,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1764768226,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1765889400,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天改了一下午 CSS Flex 滚动条溢出问题，差点把显示器砸了"
+  },
+  {
+    "ts": 1765889512,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "试试给父容器加 `min-height: 0`，经典隐藏陷阱"
+  },
+  {
+    "ts": 1765889670,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽加完一行秒好，救命恩人！"
+  },
+  {
+    "ts": 1765889715,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "前端玄学又少了一道"
+  },
+  {
+    "ts": 1765889884,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1765889910,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1766757600,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 1.85 编译增量速度感觉比以前快了点，加上 mold 链接器丝般顺滑"
+  },
+  {
+    "ts": 1766757757,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "Windows 上换 lld 链接器也能快一倍"
+  },
+  {
+    "ts": 1766757891,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "CI 里记得把 cargo target 缓存挂上，省不少构建分钟数"
+  },
+  {
+    "ts": 1766758006,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "已抄作业"
+  },
+  {
+    "ts": 1766758025,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1766758095,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1767619800,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家平时买域名都在哪家注册？续费不坑人的"
+  },
+  {
+    "ts": 1767619951,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "直接选按成本价续费的注册商，顺手把 DNS 托管到 Cloudflare"
+  },
+  {
+    "ts": 1767619995,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便开启 DNSSEC 和域名锁"
+  },
+  {
+    "ts": 1767620110,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "多谢指路"
+  },
+  {
+    "ts": 1767620268,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1767620389,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1768313400,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "各位，如果把本地知识库或记账工具开源，选 MIT 还是 AGPL 比较合适？"
+  },
+  {
+    "ts": 1768313523,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我的观点很明确：如果你主打底层 CLI、SDK 或者希望被更多企业与社区集成采纳，选 MIT 最没有心理负担；但如果是完整端到端个人应用、担心云厂商直接拿去套壳做闭源 SaaS 不回馈社区，那就果断上 AGPL-3.0 强制衍生网络服务开源"
+  },
+  {
+    "ts": 1768313569,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "挺中肯的，工具库用 MIT/Apache-2.0，独立成品应用可以考虑 AGPL 双协议"
+  },
+  {
+    "ts": 1768313605,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "很有启发，那我底层 CLI `ChronoNote` 和硬件 `AeroNav` 继续用 MIT，降低社区复用门槛"
+  },
+  {
+    "ts": 1768828500,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家平时买域名都在哪家注册？续费不坑人的"
+  },
+  {
+    "ts": 1768828526,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "直接选按成本价续费的注册商，顺手把 DNS 托管到 Cloudflare"
+  },
+  {
+    "ts": 1768828585,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便开启 DNSSEC 和域名锁"
+  },
+  {
+    "ts": 1768828670,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "多谢指路"
+  },
+  {
+    "ts": 1768828798,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1768828841,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1769170200,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有人用 DuckDB 直接查本地十几个 G 的 Parquet 日志吗，速度太离谱了"
+  },
+  {
+    "ts": 1769170366,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "DuckDB 简直是单机分析神器，SQL 写起来比 pandas 清爽多了"
+  },
+  {
+    "ts": 1769170447,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本地优先技术栈三剑客：SQLite + DuckDB + Rust CLI"
+  },
+  {
+    "ts": 1769170550,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再配个轻量前端直接通吃"
+  },
+  {
+    "ts": 1769170702,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1769170802,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1770299100,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天改了一下午 CSS Flex 滚动条溢出问题，差点把显示器砸了"
+  },
+  {
+    "ts": 1770299228,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "试试给父容器加 `min-height: 0`，经典隐藏陷阱"
+  },
+  {
+    "ts": 1770299353,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽加完一行秒好，救命恩人！"
+  },
+  {
+    "ts": 1770299500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "前端玄学又少了一道"
+  },
+  {
+    "ts": 1770299586,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1770299634,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1771068000,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 1.85 编译增量速度感觉比以前快了点，加上 mold 链接器丝般顺滑"
+  },
+  {
+    "ts": 1771068117,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "Windows 上换 lld 链接器也能快一倍"
+  },
+  {
+    "ts": 1771068170,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "CI 里记得把 cargo target 缓存挂上，省不少构建分钟数"
+  },
+  {
+    "ts": 1771068328,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "已抄作业"
+  },
+  {
+    "ts": 1771068412,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1771068556,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1772291100,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "救命，GitHub Actions 发布 Release 一直报 Resource not accessible by integration，我本地测这条 token 没问题啊：`ghp_SynthTestToken1234567890abcdefghij`"
+  },
+  {
+    "ts": 1772291204,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "兄弟快去 GitHub Settings 把这条 `ghp_` 令牌立刻 revoke 掉！群里贴明文凭证太危险了"
+  },
+  {
+    "ts": 1772291379,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "Actions 里改权限在 yaml 加 `permissions: contents: write` 用自带的 `GITHUB_TOKEN` 就行，别塞个人 PAT"
+  },
+  {
+    "ts": 1772291449,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "吓出一身冷汗，已经吊销重生成了，多谢两位救场"
+  },
+  {
+    "ts": 1772547000,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家平时买域名都在哪家注册？续费不坑人的"
+  },
+  {
+    "ts": 1772547032,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "直接选按成本价续费的注册商，顺手把 DNS 托管到 Cloudflare"
+  },
+  {
+    "ts": 1772547114,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便开启 DNSSEC 和域名锁"
+  },
+  {
+    "ts": 1772547262,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "多谢指路"
+  },
+  {
+    "ts": 1772547321,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1772547370,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1773318900,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有人用 DuckDB 直接查本地十几个 G 的 Parquet 日志吗，速度太离谱了"
+  },
+  {
+    "ts": 1773319017,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "DuckDB 简直是单机分析神器，SQL 写起来比 pandas 清爽多了"
+  },
+  {
+    "ts": 1773319149,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本地优先技术栈三剑客：SQLite + DuckDB + Rust CLI"
+  },
+  {
+    "ts": 1773319199,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再配个轻量前端直接通吃"
+  },
+  {
+    "ts": 1773319358,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1773319427,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1774010400,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "用 Syncthing 同步 Markdown 笔记老是冒出 `.sync-conflict` 冲突文件，手机和电脑同时改一篇日记就裂开"
+  },
+  {
+    "ts": 1774010512,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "所以我在 PocketLedger 里干脆不用文件级同步，改成 HLC 操作日志粒度合并，笔记类工具我也尽量用 Git 或者单端写入"
+  },
+  {
+    "ts": 1774010641,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "另外提醒下大家，自托管小机器部署完记得装个 Uptime Kuma 监控告警，硬盘满或者容器挂了能第一时间收通知"
+  },
+  {
+    "ts": 1774010669,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "SQLite 记得开 WAL 模式，读写并发性能提升立竿见影"
+  },
+  {
+    "ts": 1774703100,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天改了一下午 CSS Flex 滚动条溢出问题，差点把显示器砸了"
+  },
+  {
+    "ts": 1774703124,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "试试给父容器加 `min-height: 0`，经典隐藏陷阱"
+  },
+  {
+    "ts": 1774703247,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽加完一行秒好，救命恩人！"
+  },
+  {
+    "ts": 1774703425,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "前端玄学又少了一道"
+  },
+  {
+    "ts": 1774703557,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1774703620,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1775217000,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 1.85 编译增量速度感觉比以前快了点，加上 mold 链接器丝般顺滑"
+  },
+  {
+    "ts": 1775217072,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "Windows 上换 lld 链接器也能快一倍"
+  },
+  {
+    "ts": 1775217200,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "CI 里记得把 cargo target 缓存挂上，省不少构建分钟数"
+  },
+  {
+    "ts": 1775217295,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "已抄作业"
+  },
+  {
+    "ts": 1775217445,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1775217533,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1775827500,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家平时买域名都在哪家注册？续费不坑人的"
+  },
+  {
+    "ts": 1775827677,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "直接选按成本价续费的注册商，顺手把 DNS 托管到 Cloudflare"
+  },
+  {
+    "ts": 1775827839,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便开启 DNSSEC 和域名锁"
+  },
+  {
+    "ts": 1775827928,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "多谢指路"
+  },
+  {
+    "ts": 1775827984,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1775828134,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1776518100,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "试玩了林默发出来的 PixelSynth，Chrome 下 120 帧丝滑得离谱，不过 Safari WebGPU 预览版有个存储纹理格式报错"
+  },
+  {
+    "ts": 1776518242,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "谢谢反馈！Safari 对 `rgba16float` 存储纹理支持还落后半拍，我加个能力探测降级成 `rgba32float`"
+  },
+  {
+    "ts": 1776518312,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "UI 面板在窄屏笔记本上我再微调一下折叠动画"
+  },
+  {
+    "ts": 1776518339,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "独立开发者抱团内测效率就是高"
+  },
+  {
+    "ts": 1777032900,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有人用 DuckDB 直接查本地十几个 G 的 Parquet 日志吗，速度太离谱了"
+  },
+  {
+    "ts": 1777032977,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "DuckDB 简直是单机分析神器，SQL 写起来比 pandas 清爽多了"
+  },
+  {
+    "ts": 1777033136,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本地优先技术栈三剑客：SQLite + DuckDB + Rust CLI"
+  },
+  {
+    "ts": 1777033320,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再配个轻量前端直接通吃"
+  },
+  {
+    "ts": 1777033422,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1777033440,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1777471500,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有人用 DuckDB 直接查本地十几个 G 的 Parquet 日志吗，速度太离谱了"
+  },
+  {
+    "ts": 1777471599,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "DuckDB 简直是单机分析神器，SQL 写起来比 pandas 清爽多了"
+  },
+  {
+    "ts": 1777471679,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本地优先技术栈三剑客：SQLite + DuckDB + Rust CLI"
+  },
+  {
+    "ts": 1777471799,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再配个轻量前端直接通吃"
+  },
+  {
+    "ts": 1777471841,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1777471881,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1777729200,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天改了一下午 CSS Flex 滚动条溢出问题，差点把显示器砸了"
+  },
+  {
+    "ts": 1777729323,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "试试给父容器加 `min-height: 0`，经典隐藏陷阱"
+  },
+  {
+    "ts": 1777729482,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽加完一行秒好，救命恩人！"
+  },
+  {
+    "ts": 1777729611,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "前端玄学又少了一道"
+  },
+  {
+    "ts": 1777729633,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1777729705,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1778241900,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 1.85 编译增量速度感觉比以前快了点，加上 mold 链接器丝般顺滑"
+  },
+  {
+    "ts": 1778241919,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "Windows 上换 lld 链接器也能快一倍"
+  },
+  {
+    "ts": 1778241943,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "CI 里记得把 cargo target 缓存挂上，省不少构建分钟数"
+  },
+  {
+    "ts": 1778242025,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "已抄作业"
+  },
+  {
+    "ts": 1778242077,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1778242115,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1778680800,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家平时买域名都在哪家注册？续费不坑人的"
+  },
+  {
+    "ts": 1778680905,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "直接选按成本价续费的注册商，顺手把 DNS 托管到 Cloudflare"
+  },
+  {
+    "ts": 1778680961,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便开启 DNSSEC 和域名锁"
+  },
+  {
+    "ts": 1778681043,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "多谢指路"
+  },
+  {
+    "ts": 1778681095,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1778681149,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1779196200,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有人用 DuckDB 直接查本地十几个 G 的 Parquet 日志吗，速度太离谱了"
+  },
+  {
+    "ts": 1779196318,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "DuckDB 简直是单机分析神器，SQL 写起来比 pandas 清爽多了"
+  },
+  {
+    "ts": 1779196337,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本地优先技术栈三剑客：SQLite + DuckDB + Rust CLI"
+  },
+  {
+    "ts": 1779196388,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再配个轻量前端直接通吃"
+  },
+  {
+    "ts": 1779196484,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1779196594,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1779625800,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天改了一下午 CSS Flex 滚动条溢出问题，差点把显示器砸了"
+  },
+  {
+    "ts": 1779625880,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "试试给父容器加 `min-height: 0`，经典隐藏陷阱"
+  },
+  {
+    "ts": 1779625977,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽加完一行秒好，救命恩人！"
+  },
+  {
+    "ts": 1779626082,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "前端玄学又少了一道"
+  },
+  {
+    "ts": 1779626131,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1779626237,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1780062600,
+    "sender_id": "u_g08",
+    "sender_name": "杜若-Rust",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 1.85 编译增量速度感觉比以前快了点，加上 mold 链接器丝般顺滑"
+  },
+  {
+    "ts": 1780062628,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "Windows 上换 lld 链接器也能快一倍"
+  },
+  {
+    "ts": 1780062785,
+    "sender_id": "u_g07",
+    "sender_name": "彭博-Infra",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "CI 里记得把 cargo target 缓存挂上，省不少构建分钟数"
+  },
+  {
+    "ts": 1780062920,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "已抄作业"
+  },
+  {
+    "ts": 1780063022,
+    "sender_id": "u_g10",
+    "sender_name": "曹雪-前端",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1780063168,
+    "sender_id": "u_g09",
+    "sender_name": "魏明",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  }
+]

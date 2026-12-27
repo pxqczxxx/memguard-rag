@@ -1,0 +1,100 @@
+# MemGuard-RAG 4-Tier Ingestion & Privacy Policy Example
+# Copy this file to config/policy.yaml and adjust paths/policies for your own setup.
+#
+# Policy levels:
+#   - cloud_allowed : Indexed and returned by default in MCP / CLI search.
+#   - notice_only   : Indexed as L4; excluded by default unless include_notices=true.
+#   - local_only    : Stored in SQLite for local verification/audit, hard-blocked from MCP queries.
+#   - excluded      : Skipped completely during ingestion (never enters the SQLite database).
+
+defaults:
+  segment_gap_minutes: 30
+  max_segment_messages: 60
+  timezone_offset_hours: 8
+  max_doc_chunk_chars: 2200
+  dm_default: cloud_allowed
+  group_default: excluded
+
+tier_weights:
+  L1_life_doc: 3.0
+  L2_worklog: 2.5
+  L3_chat_dm: 1.2
+  L3_chat_group: 1.0
+  L4_notice: 0.6
+
+# L1: High-signal personal reference documents (Markdown)
+life_docs:
+  - id: life:profile
+    title: Personal Profile & Goals
+    path: /path/to/personal-workspace/profile.md
+    tier: L1
+    policy: cloud_allowed
+    weight: 3.0
+
+  - id: life:reading_notes
+    title: Reading & Research Notes
+    path: /path/to/personal-workspace/reading-notes.md
+    tier: L1
+    policy: cloud_allowed
+    weight: 3.0
+
+  - id: life:private_journal
+    title: Private Journal (Local Only)
+    path: /path/to/personal-workspace/private-journal.md
+    tier: L1
+    policy: local_only
+    weight: 3.0
+
+# L2: Project workspaces containing WORKLOG.md / PROGRESS.md
+worklog_roots:
+  - root: /path/to/projects
+    exclude_dirs:
+      - secrets
+      - credentials
+      - private
+
+# L3 / L4: Chat sessions (JSON exports)
+chats:
+  - source_key: chat:dm:maya_lin
+    source_type: chat_dm
+    platform: chat
+    tier: L3
+    policy: cloud_allowed
+    title: DM · Maya Lin
+    path: /path/to/exports/dm_maya_lin.json
+
+  - source_key: chat:group:acme_robotics
+    source_type: chat_group
+    platform: chat
+    tier: L3
+    policy: cloud_allowed
+    title: Group · Acme Robotics Club
+    path: /path/to/exports/group_acme_robotics.json
+
+  - source_key: chat:group:campus_announcements
+    source_type: chat_group
+    platform: chat
+    tier: L4
+    policy: notice_only
+    title: Notice · Campus Announcements
+    path: /path/to/exports/group_campus_announcements.json
+
+  - source_key: chat:dm:finance_advisor
+    source_type: chat_dm
+    platform: chat
+    tier: L3
+    policy: local_only
+    title: DM · Finance Advisor (Local Only)
+    path: /path/to/exports/dm_finance_advisor.json
+
+  - source_key: chat:group:random_memes
+    source_type: chat_group
+    platform: chat
+    tier: L4
+    policy: excluded
+    title: Group · Random Meme Chat (Skipped)
+    path: /path/to/exports/group_random_memes.json
+
+# Optional per-source policy overrides by source_key
+manual_overrides:
+  worklog:projects/sandbox/WORKLOG.md: excluded

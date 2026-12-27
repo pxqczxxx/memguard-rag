@@ -1,0 +1,473 @@
+{
+  "dataset_version": "1.0",
+  "persona": "Alex Lin (Synthetic)",
+  "defaults": {
+    "segment_gap_minutes": 30,
+    "max_segment_messages": 60
+  },
+  "tier_weights": {
+    "L1_life": 3.0,
+    "L2_worklog": 2.5,
+    "L3_chat_dm": 1.2,
+    "L3_chat_group": 1.0,
+    "L4_notice": 0.6
+  },
+  "life_docs": [
+    {
+      "source_key": "life:01-profile-and-values.md",
+      "path": "docs/life/01-profile-and-values.md",
+      "tier": "L1",
+      "policy": "cloud_allowed",
+      "weight": 3.0,
+      "title": "个人画像、作息习惯与工程价值观"
+    },
+    {
+      "source_key": "life:02-health-and-running-log.md",
+      "path": "docs/life/02-health-and-running-log.md",
+      "tier": "L1",
+      "policy": "cloud_allowed",
+      "weight": 3.0,
+      "title": "健康、跑步伤病恢复与饮食记录"
+    },
+    {
+      "source_key": "life:03-reading-and-media-notes.md",
+      "path": "docs/life/03-reading-and-media-notes.md",
+      "tier": "L1",
+      "policy": "cloud_allowed",
+      "weight": 3.0,
+      "title": "读书笔记、摄影风格与影音清单"
+    },
+    {
+      "source_key": "life:04-annual-goals-2026.md",
+      "path": "docs/life/04-annual-goals-2026.md",
+      "tier": "L1",
+      "policy": "cloud_allowed",
+      "weight": 3.0,
+      "title": "2026 年度目标、开源路线与旅行心愿"
+    },
+    {
+      "source_key": "life:05-private-medical-vault.md",
+      "path": "docs/life/05-private-medical-vault.md",
+      "tier": "L1",
+      "policy": "local_only",
+      "weight": 3.0,
+      "title": "绝密私人医疗档案与个税备忘（仅本地）"
+    }
+  ],
+  "worklogs": [
+    {
+      "source_key": "worklog:AeroNav/WORKLOG.md",
+      "path": "docs/worklogs/AeroNav/WORKLOG.md",
+      "tier": "L2",
+      "policy": "cloud_allowed",
+      "weight": 2.5,
+      "title": "[AeroNav] WORKLOG.md"
+    },
+    {
+      "source_key": "worklog:PocketLedger/WORKLOG.md",
+      "path": "docs/worklogs/PocketLedger/WORKLOG.md",
+      "tier": "L2",
+      "policy": "cloud_allowed",
+      "weight": 2.5,
+      "title": "[PocketLedger] WORKLOG.md"
+    },
+    {
+      "source_key": "worklog:ChronoNote/WORKLOG.md",
+      "path": "docs/worklogs/ChronoNote/WORKLOG.md",
+      "tier": "L2",
+      "policy": "cloud_allowed",
+      "weight": 2.5,
+      "title": "[ChronoNote] WORKLOG.md"
+    },
+    {
+      "source_key": "worklog:HomePulse/WORKLOG.md",
+      "path": "docs/worklogs/HomePulse/WORKLOG.md",
+      "tier": "L2",
+      "policy": "cloud_allowed",
+      "weight": 2.5,
+      "title": "[HomePulse] WORKLOG.md"
+    },
+    {
+      "source_key": "worklog:PixelSynth/WORKLOG.md",
+      "path": "docs/worklogs/PixelSynth/WORKLOG.md",
+      "tier": "L2",
+      "policy": "cloud_allowed",
+      "weight": 2.5,
+      "title": "[PixelSynth] WORKLOG.md"
+    }
+  ],
+  "chats": [
+    {
+      "source_key": "chat:dm:u_chenyu",
+      "platform": "synth_chat",
+      "source_type": "chat_dm",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.2,
+      "title": "私聊 · 陈宇",
+      "path": "chats/dm_chenyu.json",
+      "member_profiles": {
+        "u_chenyu": {
+          "remark": "陈宇",
+          "nick": "咖啡续命陈"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        }
+      }
+    },
+    {
+      "source_key": "chat:dm:u_suqing",
+      "platform": "synth_chat",
+      "source_type": "chat_dm",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.2,
+      "title": "私聊 · 苏晴",
+      "path": "chats/dm_suqing.json",
+      "member_profiles": {
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        },
+        "u_suqing": {
+          "remark": "苏晴",
+          "nick": "晴天设计师"
+        }
+      }
+    },
+    {
+      "source_key": "chat:dm:u_zhouming",
+      "platform": "synth_chat",
+      "source_type": "chat_dm",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.2,
+      "title": "私聊 · 周明",
+      "path": "chats/dm_zhouming.json",
+      "member_profiles": {
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        },
+        "u_zhouming": {
+          "remark": "周明",
+          "nick": "周老师"
+        }
+      }
+    },
+    {
+      "source_key": "chat:dm:u_luyuan",
+      "platform": "synth_chat",
+      "source_type": "chat_dm",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.2,
+      "title": "私聊 · 陆远",
+      "path": "chats/dm_luyuan.json",
+      "member_profiles": {
+        "u_luyuan": {
+          "remark": "陆远",
+          "nick": "山野行者"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        }
+      }
+    },
+    {
+      "source_key": "chat:dm:u_mentor",
+      "platform": "synth_chat",
+      "source_type": "chat_dm",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.2,
+      "title": "私聊 · 沈微",
+      "path": "chats/dm_mentor.json",
+      "member_profiles": {
+        "u_mentor": {
+          "remark": "沈微",
+          "nick": "微姐-架构"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_aeronav_core",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.0,
+      "title": "群聊 · AeroNav 核心研发组",
+      "path": "chats/grp_aeronav_core.json",
+      "member_profiles": {
+        "u_chenyu": {
+          "remark": "陈宇",
+          "nick": "咖啡续命陈"
+        },
+        "u_g01": {
+          "remark": "赵帆",
+          "nick": "赵帆-结构"
+        },
+        "u_g02": {
+          "remark": "许诺",
+          "nick": "许诺-机载"
+        },
+        "u_g03": {
+          "remark": "何锐",
+          "nick": "何锐-电源"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        },
+        "u_zhouming": {
+          "remark": "周明",
+          "nick": "周老师"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_weekend_hiking",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.0,
+      "title": "群聊 · 海湾周末徒步小队",
+      "path": "chats/grp_weekend_hiking.json",
+      "member_profiles": {
+        "u_g04": {
+          "remark": "唐晓",
+          "nick": "唐晓"
+        },
+        "u_g05": {
+          "remark": "宋扬",
+          "nick": "宋扬-领队"
+        },
+        "u_g06": {
+          "remark": "顾清",
+          "nick": "顾清"
+        },
+        "u_luyuan": {
+          "remark": "陆远",
+          "nick": "山野行者"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        },
+        "u_suqing": {
+          "remark": "苏晴",
+          "nick": "晴天设计师"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_indie_makers",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.0,
+      "title": "群聊 · 独立开发者茶话会",
+      "path": "chats/grp_indie_makers.json",
+      "member_profiles": {
+        "u_g07": {
+          "remark": "彭博",
+          "nick": "彭博-Infra"
+        },
+        "u_g08": {
+          "remark": "杜若",
+          "nick": "杜若-Rust"
+        },
+        "u_g09": {
+          "remark": "魏明",
+          "nick": "魏明"
+        },
+        "u_g10": {
+          "remark": "曹雪",
+          "nick": "曹雪-前端"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        },
+        "u_suqing": {
+          "remark": "苏晴",
+          "nick": "晴天设计师"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_dorm_mates",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L3",
+      "policy": "cloud_allowed",
+      "weight": 1.0,
+      "title": "群聊 · 东苑402宿舍",
+      "path": "chats/grp_dorm_mates.json",
+      "member_profiles": {
+        "u_chenyu": {
+          "remark": "陈宇",
+          "nick": "咖啡续命陈"
+        },
+        "u_g11": {
+          "remark": "梁川",
+          "nick": "梁川"
+        },
+        "u_g12": {
+          "remark": "范宁",
+          "nick": "范宁"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        }
+      }
+    },
+    {
+      "source_key": "chat:dm:u_landlord",
+      "platform": "synth_chat",
+      "source_type": "chat_dm",
+      "tier": "L3",
+      "policy": "local_only",
+      "weight": 1.2,
+      "title": "私聊 · 钱叔（租房合同）",
+      "path": "chats/dm_landlord_private.json",
+      "member_profiles": {
+        "u_landlord": {
+          "remark": "钱叔",
+          "nick": "钱叔-蓝湾房东"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        }
+      }
+    },
+    {
+      "source_key": "chat:dm:u_finance",
+      "platform": "synth_chat",
+      "source_type": "chat_dm",
+      "tier": "L3",
+      "policy": "local_only",
+      "weight": 1.2,
+      "title": "私聊 · 家庭财务备忘",
+      "path": "chats/dm_family_finance.json",
+      "member_profiles": {
+        "u_finance": {
+          "remark": "家庭财务备忘",
+          "nick": "家庭账本"
+        },
+        "u_self": {
+          "remark": "林默",
+          "nick": "AlexLin"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_notice_campus",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L4",
+      "policy": "notice_only",
+      "weight": 0.6,
+      "title": "通知群 · 海湾理工工程创新通知",
+      "path": "chats/grp_notice_campus.json",
+      "member_profiles": {
+        "u_g13": {
+          "remark": "钟离",
+          "nick": "钟离-教务助理"
+        },
+        "u_g14": {
+          "remark": "袁朗",
+          "nick": "袁朗-创客中心"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_notice_hackathon",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L4",
+      "policy": "notice_only",
+      "weight": 0.6,
+      "title": "通知群 · 2026海湾极客马拉松公告",
+      "path": "chats/grp_notice_hackathon.json",
+      "member_profiles": {
+        "u_g15": {
+          "remark": "谢瑶",
+          "nick": "谢瑶-赛事组委会"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_noise_deals",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L4",
+      "policy": "excluded",
+      "weight": 0.0,
+      "title": "闲聊群 · 全网好价羊毛情报站",
+      "path": "chats/grp_noise_deals.json",
+      "member_profiles": {
+        "u_g09": {
+          "remark": "魏明",
+          "nick": "魏明"
+        },
+        "u_g16": {
+          "remark": "严冬",
+          "nick": "严冬-羊毛播报"
+        },
+        "u_g17": {
+          "remark": "季风",
+          "nick": "季风-比价机器人"
+        },
+        "u_g18": {
+          "remark": "韩星",
+          "nick": "韩星"
+        }
+      }
+    },
+    {
+      "source_key": "chat:group:g_noise_meme",
+      "platform": "synth_chat",
+      "source_type": "chat_group",
+      "tier": "L4",
+      "policy": "excluded",
+      "weight": 0.0,
+      "title": "闲聊群 · 摸鱼斗图水群",
+      "path": "chats/grp_noise_meme.json",
+      "member_profiles": {
+        "u_g04": {
+          "remark": "唐晓",
+          "nick": "唐晓"
+        },
+        "u_g09": {
+          "remark": "魏明",
+          "nick": "魏明"
+        },
+        "u_g11": {
+          "remark": "梁川",
+          "nick": "梁川"
+        },
+        "u_g16": {
+          "remark": "严冬",
+          "nick": "严冬-羊毛播报"
+        },
+        "u_g18": {
+          "remark": "韩星",
+          "nick": "韩星"
+        }
+      }
+    }
+  ]
+}

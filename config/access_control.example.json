@@ -1,0 +1,24 @@
+{
+  "enabled": true,
+  "default_decision": "force_ask",
+  "allowed_workspaces": [
+    "/path/to/personal-workspace",
+    "/path/to/memguard-rag"
+  ],
+  "allowed_conversations": [
+    "00000000-0000-4000-8000-000000000001"
+  ],
+  "protected_mcp_servers": [
+    "personal-kb",
+    "memguard-rag"
+  ],
+  "protected_path_prefixes": [
+    "/path/to/personal-workspace",
+    "/path/to/memguard-rag/data"
+  ],
+  "protected_keywords": [
+    "personal_kb.db",
+    "memguard.db",
+    "private_export"
+  ]
+}

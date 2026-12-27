@@ -1,0 +1,1820 @@
+[
+  {
+    "ts": 1759839300,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今晚八点老地方试飞，有人带备用 5 寸三叶桨吗？"
+  },
+  {
+    "ts": 1759839429,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我带了两套新的，顺便把平衡充扛过去"
+  },
+  {
+    "ts": 1759839507,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我带笔记本现场看遥测曲线"
+  },
+  {
+    "ts": 1759839616,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "三块电池全满电，准备就绪"
+  },
+  {
+    "ts": 1759839705,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也到，顺便测试下 Wi-Fi 图传延迟"
+  },
+  {
+    "ts": 1759839736,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1759839875,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1760614200,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机载板串口波特率拉到 921600 之后偶发校验错误"
+  },
+  {
+    "ts": 1760614357,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "查一下共地线是不是太细，高速串口最好走双绞线"
+  },
+  {
+    "ts": 1760614432,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "或者把 DMA RX 缓存翻倍防溢出"
+  },
+  {
+    "ts": 1760614495,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "换了短双绞线后零误码了，稳"
+  },
+  {
+    "ts": 1760614660,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机械走线我留了理线槽"
+  },
+  {
+    "ts": 1760614730,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1760614873,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1761656400,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "提醒大家充电时一定放防爆袋里，用完长期不飞记得充放电到 3.85V 储存电压"
+  },
+  {
+    "ts": 1761656552,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，我刚才刚把两块闲置电池打到 Storage 模式"
+  },
+  {
+    "ts": 1761656692,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "安全第一，上周看隔壁组一块鼓包电池吓死人"
+  },
+  {
+    "ts": 1761656812,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "非常好的习惯，大家严格遵守"
+  },
+  {
+    "ts": 1761656847,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1761656970,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1762425900,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚提交了一版 EKF 日志可视化脚本，直接拖进 csv 就能出姿态和速度误差图"
+  },
+  {
+    "ts": 1762426010,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "file",
+    "text": "[文件] plot_eskf_log.py"
+  },
+  {
+    "ts": 1762426170,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "太爽了，终于不用手动在 Excel 里画折线"
+  },
+  {
+    "ts": 1762426206,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我拉下来跑昨晚的悬停数据看看"
+  },
+  {
+    "ts": 1762426295,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "图例记得标清楚单位 m/s 和 rad"
+  },
+  {
+    "ts": 1762426389,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1762426461,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1763382000,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁把热风枪的 3mm 风嘴拿走了？找一圈没看着"
+  },
+  {
+    "ts": 1763382184,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "在我装机托盘里，不好意思刚拆完电机焊盘忘放回去了"
+  },
+  {
+    "ts": 1763382241,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈马上来取"
+  },
+  {
+    "ts": 1763382269,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便帮我带一卷耐高温美纹纸"
+  },
+  {
+    "ts": 1763382356,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1763382455,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1764076500,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今晚八点老地方试飞，有人带备用 5 寸三叶桨吗？"
+  },
+  {
+    "ts": 1764076683,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我带了两套新的，顺便把平衡充扛过去"
+  },
+  {
+    "ts": 1764076840,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我带笔记本现场看遥测曲线"
+  },
+  {
+    "ts": 1764076991,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "三块电池全满电，准备就绪"
+  },
+  {
+    "ts": 1764077082,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也到，顺便测试下 Wi-Fi 图传延迟"
+  },
+  {
+    "ts": 1764077242,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1764077276,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1764508200,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我把三代碳纤维机臂加工出来了，装机悬停测了一组黑盒 FFT 频谱，好像有点不对劲"
+  },
+  {
+    "ts": 1764508244,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] gyro_fft_peak_190hz.png"
+  },
+  {
+    "ts": 1764508385,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我拉下来看了下，机架在一百九十赫兹附近产生共振把陀螺仪震花，D 项输出跟着疯狂锯齿抖动"
+  },
+  {
+    "ts": 1764508452,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "把飞控固定柱换成软硅胶减震圈，再在固件里给陀螺仪叠一个 190Hz 中心频率的二阶陷波滤波器试试"
+  },
+  {
+    "ts": 1764508621,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "垫了硅胶减震圈再叠一个陷波器终于安静了，刚才悬停半分钟陀螺仪噪声基底降了 18dB！"
+  },
+  {
+    "ts": 1764508805,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "漂亮，机械减震和数字滤波双管齐下才是正道"
+  },
+  {
+    "ts": 1764849000,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机载板串口波特率拉到 921600 之后偶发校验错误"
+  },
+  {
+    "ts": 1764849139,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "查一下共地线是不是太细，高速串口最好走双绞线"
+  },
+  {
+    "ts": 1764849161,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "或者把 DMA RX 缓存翻倍防溢出"
+  },
+  {
+    "ts": 1764849211,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "换了短双绞线后零误码了，稳"
+  },
+  {
+    "ts": 1764849277,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机械走线我留了理线槽"
+  },
+  {
+    "ts": 1764849311,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1764849339,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1765802400,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "提醒大家充电时一定放防爆袋里，用完长期不飞记得充放电到 3.85V 储存电压"
+  },
+  {
+    "ts": 1765802468,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，我刚才刚把两块闲置电池打到 Storage 模式"
+  },
+  {
+    "ts": 1765802582,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "安全第一，上周看隔壁组一块鼓包电池吓死人"
+  },
+  {
+    "ts": 1765802683,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "非常好的习惯，大家严格遵守"
+  },
+  {
+    "ts": 1765802844,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1765802980,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1766318400,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "咱们下一版动力要不要从 3S 电池升到 4S？推重比能大一截"
+  },
+  {
+    "ts": 1766318558,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "室内小机架上 4S 整机要重 65 克，悬停油门反而掉到 22% 分辨率变差，撞墙动能也大"
+  },
+  {
+    "ts": 1766318671,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "同意，室内安全第一，先用 3S 把电压前馈补偿和轻量机臂榨干"
+  },
+  {
+    "ts": 1766318733,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，那我继续采购高倍率 3S 2200mAh 航模锂电池"
+  },
+  {
+    "ts": 1767000600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚提交了一版 EKF 日志可视化脚本，直接拖进 csv 就能出姿态和速度误差图"
+  },
+  {
+    "ts": 1767000745,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "file",
+    "text": "[文件] plot_eskf_log.py"
+  },
+  {
+    "ts": 1767000774,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "太爽了，终于不用手动在 Excel 里画折线"
+  },
+  {
+    "ts": 1767000835,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我拉下来跑昨晚的悬停数据看看"
+  },
+  {
+    "ts": 1767000927,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "图例记得标清楚单位 m/s 和 rad"
+  },
+  {
+    "ts": 1767001012,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1767001114,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1767705000,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁把热风枪的 3mm 风嘴拿走了？找一圈没看着"
+  },
+  {
+    "ts": 1767705175,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "在我装机托盘里，不好意思刚拆完电机焊盘忘放回去了"
+  },
+  {
+    "ts": 1767705279,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈马上来取"
+  },
+  {
+    "ts": 1767705340,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便帮我带一卷耐高温美纹纸"
+  },
+  {
+    "ts": 1767705504,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1767705610,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1768375500,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "CNC 厂刚把新切好的 2.5mm 3K 碳纤维中心板寄出来了，下午送到东区实验楼门口"
+  },
+  {
+    "ts": 1768375652,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我下午刚好在楼下焊板子，快递员到了让他直接拨 +86-186-2291-5503 我出去签收"
+  },
+  {
+    "ts": 1768375734,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "太好了，明天我顺便把机载 Linux 小板的支架孔位对一下"
+  },
+  {
+    "ts": 1768375773,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "辛苦陈宇，晚上大家一起装机调光流"
+  },
+  {
+    "ts": 1768994700,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今晚八点老地方试飞，有人带备用 5 寸三叶桨吗？"
+  },
+  {
+    "ts": 1768994851,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我带了两套新的，顺便把平衡充扛过去"
+  },
+  {
+    "ts": 1768994913,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我带笔记本现场看遥测曲线"
+  },
+  {
+    "ts": 1768995068,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "三块电池全满电，准备就绪"
+  },
+  {
+    "ts": 1768995214,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也到，顺便测试下 Wi-Fi 图传延迟"
+  },
+  {
+    "ts": 1768995399,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1768995500,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1769768400,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机载板串口波特率拉到 921600 之后偶发校验错误"
+  },
+  {
+    "ts": 1769768463,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "查一下共地线是不是太细，高速串口最好走双绞线"
+  },
+  {
+    "ts": 1769768560,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "或者把 DMA RX 缓存翻倍防溢出"
+  },
+  {
+    "ts": 1769768590,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "换了短双绞线后零误码了，稳"
+  },
+  {
+    "ts": 1769768650,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机械走线我留了理线槽"
+  },
+  {
+    "ts": 1769768767,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1769768897,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1770033600,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机载板串口波特率拉到 921600 之后偶发校验错误"
+  },
+  {
+    "ts": 1770033697,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "查一下共地线是不是太细，高速串口最好走双绞线"
+  },
+  {
+    "ts": 1770033746,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "或者把 DMA RX 缓存翻倍防溢出"
+  },
+  {
+    "ts": 1770033920,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "换了短双绞线后零误码了，稳"
+  },
+  {
+    "ts": 1770034079,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机械走线我留了理线槽"
+  },
+  {
+    "ts": 1770034202,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1770034369,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1771249200,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "高度环 PID 我感觉响应偏软，起飞离地那一下有点慢"
+  },
+  {
+    "ts": 1771249242,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "先别盲目拉高高度环 P 值，我们把油门悬停中值标定准了，起飞就能干脆很多"
+  },
+  {
+    "ts": 1771249426,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，而且 ToF 激光测距在离地 5 厘米以内有盲区，软件里要加个起飞平滑斜坡"
+  },
+  {
+    "ts": 1771249579,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "周四晚上东区体育馆二楼场地批下来了，大家把三块电池都充满电过去集中测"
+  },
+  {
+    "ts": 1771853400,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "提醒大家充电时一定放防爆袋里，用完长期不飞记得充放电到 3.85V 储存电压"
+  },
+  {
+    "ts": 1771853473,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，我刚才刚把两块闲置电池打到 Storage 模式"
+  },
+  {
+    "ts": 1771853536,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "安全第一，上周看隔壁组一块鼓包电池吓死人"
+  },
+  {
+    "ts": 1771853560,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "非常好的习惯，大家严格遵守"
+  },
+  {
+    "ts": 1771853609,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1771853674,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1772707200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚提交了一版 EKF 日志可视化脚本，直接拖进 csv 就能出姿态和速度误差图"
+  },
+  {
+    "ts": 1772707363,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "file",
+    "text": "[文件] plot_eskf_log.py"
+  },
+  {
+    "ts": 1772707520,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "太爽了，终于不用手动在 Excel 里画折线"
+  },
+  {
+    "ts": 1772707691,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我拉下来跑昨晚的悬停数据看看"
+  },
+  {
+    "ts": 1772707713,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "图例记得标清楚单位 m/s 和 rad"
+  },
+  {
+    "ts": 1772707883,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1772707941,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1773058200,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今晚八点老地方试飞，有人带备用 5 寸三叶桨吗？"
+  },
+  {
+    "ts": 1773058293,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我带了两套新的，顺便把平衡充扛过去"
+  },
+  {
+    "ts": 1773058474,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我带笔记本现场看遥测曲线"
+  },
+  {
+    "ts": 1773058525,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "三块电池全满电，准备就绪"
+  },
+  {
+    "ts": 1773058604,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也到，顺便测试下 Wi-Fi 图传延迟"
+  },
+  {
+    "ts": 1773058718,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1773058840,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1773404100,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁把热风枪的 3mm 风嘴拿走了？找一圈没看着"
+  },
+  {
+    "ts": 1773404118,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "在我装机托盘里，不好意思刚拆完电机焊盘忘放回去了"
+  },
+  {
+    "ts": 1773404223,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈马上来取"
+  },
+  {
+    "ts": 1773404338,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便帮我带一卷耐高温美纹纸"
+  },
+  {
+    "ts": 1773404412,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1773404597,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1774177500,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今晚八点老地方试飞，有人带备用 5 寸三叶桨吗？"
+  },
+  {
+    "ts": 1774177567,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我带了两套新的，顺便把平衡充扛过去"
+  },
+  {
+    "ts": 1774177633,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我带笔记本现场看遥测曲线"
+  },
+  {
+    "ts": 1774177748,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "三块电池全满电，准备就绪"
+  },
+  {
+    "ts": 1774177928,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也到，顺便测试下 Wi-Fi 图传延迟"
+  },
+  {
+    "ts": 1774178016,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1774178085,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1774963200,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机载板串口波特率拉到 921600 之后偶发校验错误"
+  },
+  {
+    "ts": 1774963333,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "查一下共地线是不是太细，高速串口最好走双绞线"
+  },
+  {
+    "ts": 1774963411,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "或者把 DMA RX 缓存翻倍防溢出"
+  },
+  {
+    "ts": 1774963544,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "换了短双绞线后零误码了，稳"
+  },
+  {
+    "ts": 1774963677,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机械走线我留了理线槽"
+  },
+  {
+    "ts": 1774963786,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1774963873,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1775291400,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "提醒大家充电时一定放防爆袋里，用完长期不飞记得充放电到 3.85V 储存电压"
+  },
+  {
+    "ts": 1775291493,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，我刚才刚把两块闲置电池打到 Storage 模式"
+  },
+  {
+    "ts": 1775291532,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "安全第一，上周看隔壁组一块鼓包电池吓死人"
+  },
+  {
+    "ts": 1775291700,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "非常好的习惯，大家严格遵守"
+  },
+  {
+    "ts": 1775291813,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1775291986,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1776254700,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天把 AeroNav 全套碳纤维 CAD 图纸和 STM32 固件整理好了，准备下个月以 MIT 协议发开源第一版"
+  },
+  {
+    "ts": 1776254855,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "棒！记得把硬件 BOM 里的接插件型号和硅胶减震垫尺寸都写清楚，不然别人复刻踩坑"
+  },
+  {
+    "ts": 1776254965,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我把 STEP 和 DXF 加工文件打包传到仓库 `hardware/cad/` 目录了"
+  },
+  {
+    "ts": 1776254990,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] AeroNav_ROS2_Bridge_Demo.mp4"
+  },
+  {
+    "ts": 1776255094,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "非常有模有样，开源社区会喜欢这种工程细节完整的项目"
+  },
+  {
+    "ts": 1776689100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚提交了一版 EKF 日志可视化脚本，直接拖进 csv 就能出姿态和速度误差图"
+  },
+  {
+    "ts": 1776689195,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "file",
+    "text": "[文件] plot_eskf_log.py"
+  },
+  {
+    "ts": 1776689237,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "太爽了，终于不用手动在 Excel 里画折线"
+  },
+  {
+    "ts": 1776689267,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我拉下来跑昨晚的悬停数据看看"
+  },
+  {
+    "ts": 1776689382,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "图例记得标清楚单位 m/s 和 rad"
+  },
+  {
+    "ts": 1776689477,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1776689640,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1777461000,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁把热风枪的 3mm 风嘴拿走了？找一圈没看着"
+  },
+  {
+    "ts": 1777461050,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "在我装机托盘里，不好意思刚拆完电机焊盘忘放回去了"
+  },
+  {
+    "ts": 1777461143,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈马上来取"
+  },
+  {
+    "ts": 1777461161,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便帮我带一卷耐高温美纹纸"
+  },
+  {
+    "ts": 1777461185,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1777461339,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1778072400,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "今晚八点老地方试飞，有人带备用 5 寸三叶桨吗？"
+  },
+  {
+    "ts": 1778072436,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我带了两套新的，顺便把平衡充扛过去"
+  },
+  {
+    "ts": 1778072559,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我带笔记本现场看遥测曲线"
+  },
+  {
+    "ts": 1778072736,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "三块电池全满电，准备就绪"
+  },
+  {
+    "ts": 1778072905,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也到，顺便测试下 Wi-Fi 图传延迟"
+  },
+  {
+    "ts": 1778072925,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1778073049,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1778588700,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机载板串口波特率拉到 921600 之后偶发校验错误"
+  },
+  {
+    "ts": 1778588810,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "查一下共地线是不是太细，高速串口最好走双绞线"
+  },
+  {
+    "ts": 1778588865,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "或者把 DMA RX 缓存翻倍防溢出"
+  },
+  {
+    "ts": 1778588970,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "换了短双绞线后零误码了，稳"
+  },
+  {
+    "ts": 1778589116,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "机械走线我留了理线槽"
+  },
+  {
+    "ts": 1778589168,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1778589307,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1779104400,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "提醒大家充电时一定放防爆袋里，用完长期不飞记得充放电到 3.85V 储存电压"
+  },
+  {
+    "ts": 1779104482,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，我刚才刚把两块闲置电池打到 Storage 模式"
+  },
+  {
+    "ts": 1779104613,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "安全第一，上周看隔壁组一块鼓包电池吓死人"
+  },
+  {
+    "ts": 1779104688,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "非常好的习惯，大家严格遵守"
+  },
+  {
+    "ts": 1779104802,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1779104950,
+    "sender_id": "u_g02",
+    "sender_name": "许诺-机载",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1779522600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚提交了一版 EKF 日志可视化脚本，直接拖进 csv 就能出姿态和速度误差图"
+  },
+  {
+    "ts": 1779522693,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "file",
+    "text": "[文件] plot_eskf_log.py"
+  },
+  {
+    "ts": 1779522714,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "太爽了，终于不用手动在 Excel 里画折线"
+  },
+  {
+    "ts": 1779522774,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我拉下来跑昨晚的悬停数据看看"
+  },
+  {
+    "ts": 1779522898,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "图例记得标清楚单位 m/s 和 rad"
+  },
+  {
+    "ts": 1779522999,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1779523043,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1779973500,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁把热风枪的 3mm 风嘴拿走了？找一圈没看着"
+  },
+  {
+    "ts": 1779973681,
+    "sender_id": "u_g01",
+    "sender_name": "赵帆-结构",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "在我装机托盘里，不好意思刚拆完电机焊盘忘放回去了"
+  },
+  {
+    "ts": 1779973844,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈马上来取"
+  },
+  {
+    "ts": 1779973978,
+    "sender_id": "u_g03",
+    "sender_name": "何锐-电源",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便帮我带一卷耐高温美纹纸"
+  },
+  {
+    "ts": 1779974125,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1779974161,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  }
+]

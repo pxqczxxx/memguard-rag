@@ -1,0 +1,1028 @@
+[
+  {
+    "ts": 1759977000,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚看到一篇轻量级视觉惯性里程计的综述，发你参考一下"
+  },
+  {
+    "ts": 1759977128,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] lightweight_vio_survey_2025.pdf"
+  },
+  {
+    "ts": 1759977221,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "感谢！今晚抽空通读一遍把要点记进 ChronoNote"
+  },
+  {
+    "ts": 1759977359,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "有推导卡壳的地方随时找我讨论"
+  },
+  {
+    "ts": 1759977389,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞"
+  },
+  {
+    "ts": 1759977418,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1759977469,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1761549300,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "周老师，组里那台热成像仪明天下午有人预约吗？我想测下电调和机载电源温升"
+  },
+  {
+    "ts": 1761549359,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "明天下午两点到五点空着，你直接在门口登记本上签个字就能借"
+  },
+  {
+    "ts": 1761549389,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，用完准时归还"
+  },
+  {
+    "ts": 1761549410,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把镜头保护盖盖好"
+  },
+  {
+    "ts": 1761549525,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1761549586,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1762334400,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你上次分享的本地检索评估思路挺扎实，注意测试集千万别和训练调参混在一起"
+  },
+  {
+    "ts": 1762334492,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我打算单独构造纯合成的零重合语义测试集来跑客观消融"
+  },
+  {
+    "ts": 1762334558,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，有对照实验说话才有底气"
+  },
+  {
+    "ts": 1762334640,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "做完把报告发您把把关"
+  },
+  {
+    "ts": 1762334820,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1762334896,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1763800800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "老周，AeroNav 状态估计如果上 EKF，姿态直接拿欧拉角做状态量是不是坑挺多的？"
+  },
+  {
+    "ts": 1763800825,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "千万别直接用欧拉角做状态向量，俯仰接近 90 度有万向节死锁不说，线性化雅可比矩阵也难写"
+  },
+  {
+    "ts": 1763800878,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐直接写 15 维 Error-State EKF，名义状态用单位四元数传播，误差状态用三维旋转矢量，协方差维度最小而且无奇异点"
+  },
+  {
+    "ts": 1763800984,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白了，Joan Solà 那篇四元数 ESKF 教程我这就啃完把推导写进代码"
+  },
+  {
+    "ts": 1763801135,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，把过程噪声 Q 和观测噪声 R 物理单位量纲对齐，别瞎拍脑袋凑数"
+  },
+  {
+    "ts": 1764569100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "问下您对 C++20 嵌入式里禁用异常和 RTTI 怎么看？"
+  },
+  {
+    "ts": 1764569208,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "飞控硬实时环路里坚决禁用异常和动态堆分配，全部静态池预分配最稳妥"
+  },
+  {
+    "ts": 1764569370,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "跟我现在的实现完全一致，心里有底了"
+  },
+  {
+    "ts": 1764569468,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "把堆栈水位线监控也打开"
+  },
+  {
+    "ts": 1764569613,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1764569769,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1765537800,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "看你上周发来的阶跃响应曲线，姿态环已经很干净了，记住 PID 调参本质上是在带宽与噪声放大之间做权衡"
+  },
+  {
+    "ts": 1765537823,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "确实，之前 D 项没加低通之前电机烫得离谱，滤波截止频率选在 85Hz 刚好避开相位滞后"
+  },
+  {
+    "ts": 1765537865,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "室内小飞机先把悬停做稳，后面再做轨迹跟踪的几何控制器"
+  },
+  {
+    "ts": 1766565300,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚看到一篇轻量级视觉惯性里程计的综述，发你参考一下"
+  },
+  {
+    "ts": 1766565485,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] lightweight_vio_survey_2025.pdf"
+  },
+  {
+    "ts": 1766565576,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "感谢！今晚抽空通读一遍把要点记进 ChronoNote"
+  },
+  {
+    "ts": 1766565695,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "有推导卡壳的地方随时找我讨论"
+  },
+  {
+    "ts": 1766565816,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞"
+  },
+  {
+    "ts": 1766565995,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1766566018,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1768014000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "周老师，组里那台热成像仪明天下午有人预约吗？我想测下电调和机载电源温升"
+  },
+  {
+    "ts": 1768014142,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "明天下午两点到五点空着，你直接在门口登记本上签个字就能借"
+  },
+  {
+    "ts": 1768014168,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，用完准时归还"
+  },
+  {
+    "ts": 1768014306,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把镜头保护盖盖好"
+  },
+  {
+    "ts": 1768014434,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1768014538,
+    "sender_id": "u_zhouming",
+    "sender_name": "老周",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1769671200,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "实验室防撞保护网搭好了，你们 AeroNav 下周测试定点悬停可以直接搬到安全笼里飞"
+  },
+  {
+    "ts": 1769671310,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "太好了周老师！之前走廊反光瓷砖老让光流发飘，换了向下补光灯正想找宽敞场地录一组长时悬停数据"
+  },
+  {
+    "ts": 1769671380,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便把悬停位置误差的 RMS 和电压曲线一起画成对比图，以后开源写 README 或者秋招面试都极有说服力"
+  },
+  {
+    "ts": 1769671564,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，我顺便写个自动回放脚本出图"
+  },
+  {
+    "ts": 1770536700,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "你上次分享的本地检索评估思路挺扎实，注意测试集千万别和训练调参混在一起"
+  },
+  {
+    "ts": 1770536805,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我打算单独构造纯合成的零重合语义测试集来跑客观消融"
+  },
+  {
+    "ts": 1770536954,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，有对照实验说话才有底气"
+  },
+  {
+    "ts": 1770537056,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "做完把报告发您把把关"
+  },
+  {
+    "ts": 1770537157,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1770537312,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1772100600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "问下您对 C++20 嵌入式里禁用异常和 RTTI 怎么看？"
+  },
+  {
+    "ts": 1772100754,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "飞控硬实时环路里坚决禁用异常和动态堆分配，全部静态池预分配最稳妥"
+  },
+  {
+    "ts": 1772100785,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "跟我现在的实现完全一致，心里有底了"
+  },
+  {
+    "ts": 1772100955,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "把堆栈水位线监控也打开"
+  },
+  {
+    "ts": 1772101134,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1772101302,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1772850000,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚看到一篇轻量级视觉惯性里程计的综述，发你参考一下"
+  },
+  {
+    "ts": 1772850035,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] lightweight_vio_survey_2025.pdf"
+  },
+  {
+    "ts": 1772850195,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "感谢！今晚抽空通读一遍把要点记进 ChronoNote"
+  },
+  {
+    "ts": 1772850255,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有推导卡壳的地方随时找我讨论"
+  },
+  {
+    "ts": 1772850365,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞"
+  },
+  {
+    "ts": 1772850492,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1772850565,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1773654600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "周老师，我准备把 ChronoNote 和 AeroNav 整理成可复现开源仓库，您在评审开源工程项目时最看重什么？"
+  },
+  {
+    "ts": 1773654742,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "三件事：第一是干净的 LICENSE（比如 MIT）和无硬编码密钥的卫生习惯；第二是提供一份 `REPRODUCE.md` 一键跑通最小基准或仿真；第三是把失败的消融对比诚实写出来"
+  },
+  {
+    "ts": 1773654892,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记牢了，这三条完全可以当我的开源发布检查清单"
+  },
+  {
+    "ts": 1773654928,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯，工程成熟度就体现在这些细节里"
+  },
+  {
+    "ts": 1774598400,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "周老师，组里那台热成像仪明天下午有人预约吗？我想测下电调和机载电源温升"
+  },
+  {
+    "ts": 1774598569,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "明天下午两点到五点空着，你直接在门口登记本上签个字就能借"
+  },
+  {
+    "ts": 1774598703,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，用完准时归还"
+  },
+  {
+    "ts": 1774598725,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把镜头保护盖盖好"
+  },
+  {
+    "ts": 1774598771,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1774598836,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1775878200,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "你上次分享的本地检索评估思路挺扎实，注意测试集千万别和训练调参混在一起"
+  },
+  {
+    "ts": 1775878233,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我打算单独构造纯合成的零重合语义测试集来跑客观消融"
+  },
+  {
+    "ts": 1775878357,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，有对照实验说话才有底气"
+  },
+  {
+    "ts": 1775878433,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "做完把报告发您把把关"
+  },
+  {
+    "ts": 1775878502,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1775878565,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1777012200,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "这周末极客马拉松我刚好受邀当评委，你们组如果报了名记得把 5 分钟 Demo 节奏彩排顺"
+  },
+  {
+    "ts": 1777012258,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我们拿 HomePulse + 本地隐私知识库联动去玩票，重点演示离线低功耗和零云端泄露"
+  },
+  {
+    "ts": 1777012403,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "选题很切中痛点，演示现场千万别依赖会场 Wi-Fi，自己带路由器建本地局域网"
+  },
+  {
+    "ts": 1777012486,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "太关键的经验了，我把便携小路由塞进工具箱"
+  },
+  {
+    "ts": 1777881000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "问下您对 C++20 嵌入式里禁用异常和 RTTI 怎么看？"
+  },
+  {
+    "ts": 1777881171,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "飞控硬实时环路里坚决禁用异常和动态堆分配，全部静态池预分配最稳妥"
+  },
+  {
+    "ts": 1777881217,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "跟我现在的实现完全一致，心里有底了"
+  },
+  {
+    "ts": 1777881387,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "把堆栈水位线监控也打开"
+  },
+  {
+    "ts": 1777881416,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1777881542,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1778836200,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚看到一篇轻量级视觉惯性里程计的综述，发你参考一下"
+  },
+  {
+    "ts": 1778836319,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] lightweight_vio_survey_2025.pdf"
+  },
+  {
+    "ts": 1778836413,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "感谢！今晚抽空通读一遍把要点记进 ChronoNote"
+  },
+  {
+    "ts": 1778836461,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "有推导卡壳的地方随时找我讨论"
+  },
+  {
+    "ts": 1778836629,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞"
+  },
+  {
+    "ts": 1778836796,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1778836912,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1779431100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "周老师，组里那台热成像仪明天下午有人预约吗？我想测下电调和机载电源温升"
+  },
+  {
+    "ts": 1779431123,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "明天下午两点到五点空着，你直接在门口登记本上签个字就能借"
+  },
+  {
+    "ts": 1779431195,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，用完准时归还"
+  },
+  {
+    "ts": 1779431257,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把镜头保护盖盖好"
+  },
+  {
+    "ts": 1779431287,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1779431306,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1779871200,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "你上次分享的本地检索评估思路挺扎实，注意测试集千万别和训练调参混在一起"
+  },
+  {
+    "ts": 1779871271,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我打算单独构造纯合成的零重合语义测试集来跑客观消融"
+  },
+  {
+    "ts": 1779871341,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，有对照实验说话才有底气"
+  },
+  {
+    "ts": 1779871506,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "做完把报告发您把把关"
+  },
+  {
+    "ts": 1779871657,
+    "sender_id": "u_zhouming",
+    "sender_name": "周老师",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1779871711,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  }
+]

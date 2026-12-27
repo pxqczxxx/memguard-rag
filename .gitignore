@@ -1,0 +1,58 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local models & caches
+models/
+.hf_cache/
+.cache/
+
+# Local SQLite databases & build artifacts (never commit real user DBs)
+data/*.db
+data/*.db-*
+data/*.sqlite
+data/*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Evaluation scratch outputs (keep eval/pii_cases.json and eval/BENCHMARK_REPORT.md tracked!)
+eval/results/
+!eval/pii_cases.json
+!eval/BENCHMARK_REPORT.md
+
+# Keep synthetic benchmark fixtures tracked
+!synthetic/data/
+!synthetic/data/**
+
+# Local live configs (keep *.example.* tracked)
+config/policy.yaml
+config/access_control.json
+config/hooks.json
+!config/*.example.*
+
+# Secrets & local env
+.env
+.env.*
+*.secret
+*.blocklist
+
+# Python build / test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# OS noise
+.DS_Store
+Thumbs.db

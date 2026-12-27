@@ -1,0 +1,95 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-audit:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package with dev extras
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Run privacy audit
+        run: python scripts/audit_privacy.py
+
+      - name: Run unit test suite
+        run: pytest -v
+
+      - name: Verify CPU FTS5 synthetic build & benchmark smoke test
+        run: |
+          python - <<'PY'
+          import pathlib
+          import sqlite3
+          import subprocess
+          import sys
+          import tempfile
+          from memguard_rag.ingest import build_from_manifest
+          from memguard_rag.pii import scan_pii
+
+          root = pathlib.Path(".")
+          manifest = root / "synthetic" / "data" / "manifest.json"
+          if not manifest.exists():
+              gen = root / "synthetic" / "generate_dataset.py"
+              if gen.exists():
+                  subprocess.run([sys.executable, str(gen)], check=True)
+
+          assert manifest.exists(), f"Missing synthetic manifest: {manifest}"
+
+          with tempfile.TemporaryDirectory() as td:
+              db_path = pathlib.Path(td) / "synthetic_smoke.db"
+              stats = build_from_manifest(manifest, db_path)
+              print("Build stats:", stats)
+              assert stats["chunks"] > 0, "Expected non-zero chunks"
+              assert stats["sources"] > 0, "Expected non-zero sources"
+
+              con = sqlite3.connect(f"file:{db_path.as_posix()}?mode=ro", uri=True)
+              try:
+                  # Verify zero unredacted PII leaked into indexed chunks
+                  leaks = []
+                  for cid, title, content in con.execute("SELECT chunk_id, title, content FROM chunks"):
+                      findings = scan_pii(f"{title}\n{content}")
+                      if findings:
+                          leaks.append((cid, findings))
+                  assert not leaks, f"Found unredacted PII in built chunks: {leaks[:3]}"
+
+                  # Verify FTS5 query works end-to-end
+                  fts_hits = con.execute("SELECT COUNT(*) FROM chunks_fts").fetchone()[0]
+                  assert fts_hits == stats["chunks"], "FTS5 row count mismatch"
+              finally:
+                  con.close()
+
+              bench = root / "eval" / "run_benchmark.py"
+              pii_cases = root / "eval" / "pii_cases.json"
+              if bench.exists() and pii_cases.exists():
+                  subprocess.run(
+                      [
+                          sys.executable,
+                          str(bench),
+                          "--fts-only",
+                          "--work-dir",
+                          td,
+                          "--out-json",
+                          str(pathlib.Path(td) / "smoke_bench.json"),
+                          "--out-md",
+                          str(pathlib.Path(td) / "smoke_report.md"),
+                      ],
+                      check=True,
+                  )
+          PY

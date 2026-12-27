@@ -1,0 +1,1775 @@
+[
+  {
+    "ts": 1759648800,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你手头还有 0603 封装的 10uF 贴片电容吗，我这边刚好用完"
+  },
+  {
+    "ts": 1759648978,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "抽屉里还有半盘耐压 16V 的，等会给你剪一条"
+  },
+  {
+    "ts": 1759649011,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谢了兄弟，救急"
+  },
+  {
+    "ts": 1759649090,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "小事，顺便把上次的焊锡丝带过来点"
+  },
+  {
+    "ts": 1759649250,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞十分钟后到"
+  },
+  {
+    "ts": 1759649410,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1759649562,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1760447400,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你那块 STM32H743 核心板到了没？我手里正好有块闲置的逻辑分析仪可以借你抓 SPI 波形"
+  },
+  {
+    "ts": 1760447424,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚拆快递！正好这两天要调 ICM-42688 陀螺仪的 4kHz 采样，晚点去你工位拿"
+  },
+  {
+    "ts": 1760447535,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，杜邦线别用太长的，超过十厘米 20MHz 时钟边沿直接振铃"
+  },
+  {
+    "ts": 1760447613,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，我焊一套短排针直插"
+  },
+  {
+    "ts": 1760447755,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 逻辑分析仪和夹子放我桌面左边小盒子里了"
+  },
+  {
+    "ts": 1761016200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天海湾市风好大，户外试飞计划泡汤了"
+  },
+  {
+    "ts": 1761016269,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "正好安心在室内跑仿真脚本，我刚把示波器清出来了"
+  },
+  {
+    "ts": 1761016360,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "行那我带板子下去测一下电源纹波"
+  },
+  {
+    "ts": 1761016383,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把 Type-C 诱骗线带上"
+  },
+  {
+    "ts": 1761016519,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "包里装着呢"
+  },
+  {
+    "ts": 1761016697,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1761016715,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1761737400,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "老陈，HomePulse 那个 SCD41 传感器刚上电偶尔把 I2C 拉死，你之前在飞控上遇过类似毛病没"
+  },
+  {
+    "ts": 1761737426,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "太常见了，多半是上电掉电瞬间从机卡在发 ACK 的半个周期里拉着 SDA 不放"
+  },
+  {
+    "ts": 1761737501,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "初始化 I2C 外设前先用普通 GPIO 模拟打 9 个 SCL 时钟再发个 STOP，包治百病"
+  },
+  {
+    "ts": 1761737554,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "牛啊，刚试完果然把死锁解开了，我记进 HomePulse 的 WORKLOG"
+  },
+  {
+    "ts": 1761737728,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便检查一下上拉电阻，3.3V 系统用 4.7k 或者 2.2k 比较稳"
+  },
+  {
+    "ts": 1762173900,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚才编译 STM32 工程报链接脚本 RAM 溢出，查半天是把测试数组开太大了"
+  },
+  {
+    "ts": 1762174002,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈经典，把大缓存挪到 DTCM 或者 AXI SRAM 就宽敞了"
+  },
+  {
+    "ts": 1762174083,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "挪过去了，瞬间空出 200KB"
+  },
+  {
+    "ts": 1762174115,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "稳得很"
+  },
+  {
+    "ts": 1762174258,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 内存占用图看着舒坦多了"
+  },
+  {
+    "ts": 1762174356,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1762174450,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1762915200,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "昨晚看你凌晨三点还在群里在线，电调调通没？"
+  },
+  {
+    "ts": 1762915329,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "别提了，差点把四号无刷电机和桨叶干冒烟，TIM1 互补输出默认极性反转害死人"
+  },
+  {
+    "ts": 1762915445,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽还好没装真碳桨在室内试，以后调电调务必拆桨加限流电源"
+  },
+  {
+    "ts": 1762915542,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "吃一堑长一智，今天把硬件下拉和 1.5 秒油门互锁全补齐了"
+  },
+  {
+    "ts": 1762915614,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "稳，调 PID 之前把黑盒日志先开起来，出问题好回放"
+  },
+  {
+    "ts": 1763458200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "中午食堂二楼新出的沙茶面居然挺不错"
+  },
+  {
+    "ts": 1763458267,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "真的假的，我明天去尝尝，今天在实验室啃面包"
+  },
+  {
+    "ts": 1763458319,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "别老啃干面包，下午我顺路给你带盒水果"
+  },
+  {
+    "ts": 1763458395,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "感动，晚上请你喝豆浆"
+  },
+  {
+    "ts": 1763458428,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "一言为定"
+  },
+  {
+    "ts": 1763458475,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1763458632,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1764137100,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "下午去不去二号门外面那家新开的烘焙店拼两包豆子？他家曼特宁深烘打七折"
+  },
+  {
+    "ts": 1764137252,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "深烘我扛不住，太苦了，我还是囤我的浅中烘水洗耶加雪菲，你帮我带包滤纸就行"
+  },
+  {
+    "ts": 1764137377,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行吧你这花果酸派，我这熬夜写固件的就得靠浓美式续命"
+  },
+  {
+    "ts": 1764137507,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记得两点半以后别给我带，晚上睡不着"
+  },
+  {
+    "ts": 1764648900,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你那套开源固件用 GCC 13 编译有没有新告警？"
+  },
+  {
+    "ts": 1764649018,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "开 -Wall -Wextra 出了两条隐式截断告警，刚顺手修掉了"
+  },
+  {
+    "ts": 1764649084,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "规范，等会我 sync 一下你的 commit"
+  },
+  {
+    "ts": 1764649103,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "推上去了，在 dev 分支"
+  },
+  {
+    "ts": 1764649169,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到"
+  },
+  {
+    "ts": 1764649201,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1764649374,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1765462200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "帮我看眼这个 MOS 管选型，低边开关带 120mA 负载发热量大不大"
+  },
+  {
+    "ts": 1765462282,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "导通电阻几十毫欧的话基本冰凉，连散热片都不用贴"
+  },
+  {
+    "ts": 1765462300,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "那我放心放进二版 BOM 了"
+  },
+  {
+    "ts": 1765462470,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得栅极串个 100 欧限流电阻"
+  },
+  {
+    "ts": 1765462493,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已加上，多谢提醒"
+  },
+  {
+    "ts": 1765462663,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1765462787,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1766060100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "老陈，我在寝室桌子上做磁力计八字校准，为啥椭球拟合出来残差总是偏大，航向角跳三十度？"
+  },
+  {
+    "ts": 1766060219,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你是不是把飞机放电脑旁边校了？磁力计校准时一定要避开桌面上的磁吸无线充电底座和机械硬盘音箱"
+  },
+  {
+    "ts": 1766060341,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你桌角那个 MagSafe 磁吸支架里面的钕铁硼磁铁能把周围半米的地磁场全扭曲掉"
+  },
+  {
+    "ts": 1766060493,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "还真是！我把磁吸底座挪走搬去楼下空地重校了一遍，偏航残差瞬间掉到 1.2 度以内"
+  },
+  {
+    "ts": 1766060649,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈室内金属钢筋也有影响，室外空地校准完把硬铁偏移存 Flash 里就行了"
+  },
+  {
+    "ts": 1766824800,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你手头还有 0603 封装的 10uF 贴片电容吗，我这边刚好用完"
+  },
+  {
+    "ts": 1766824863,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "抽屉里还有半盘耐压 16V 的，等会给你剪一条"
+  },
+  {
+    "ts": 1766824887,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谢了兄弟，救急"
+  },
+  {
+    "ts": 1766825024,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "小事，顺便把上次的焊锡丝带过来点"
+  },
+  {
+    "ts": 1766825104,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞十分钟后到"
+  },
+  {
+    "ts": 1766825242,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1766825363,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1767839100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天海湾市风好大，户外试飞计划泡汤了"
+  },
+  {
+    "ts": 1767839254,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "正好安心在室内跑仿真脚本，我刚把示波器清出来了"
+  },
+  {
+    "ts": 1767839423,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "行那我带板子下去测一下电源纹波"
+  },
+  {
+    "ts": 1767839524,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把 Type-C 诱骗线带上"
+  },
+  {
+    "ts": 1767839678,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "包里装着呢"
+  },
+  {
+    "ts": 1767839857,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1767839909,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1768810800,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "星火PCB厂那边这周有双层沉金拼单，你 HomePulse 二版画好了没，咱俩凑一单免工程费"
+  },
+  {
+    "ts": 1768810957,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我先把一版改线验证完，二版准备在 BME680 周围铣隔热槽，二月底三月初发板"
+  },
+  {
+    "ts": 1768811035,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "那我先把我的分电板打出来，快递填我收件人电话 138-4512-9087，到了叫你一起拆"
+  },
+  {
+    "ts": 1768811150,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，你把上次帮我垫付的 186 元元器件和打板钱发我卡号，我一并转你"
+  },
+  {
+    "ts": 1768811181,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "转我这张就行 6222021900884321092，户名陈宇，不急回头转都行"
+  },
+  {
+    "ts": 1768811239,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已转过去了，核对下尾号"
+  },
+  {
+    "ts": 1769607000,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚才编译 STM32 工程报链接脚本 RAM 溢出，查半天是把测试数组开太大了"
+  },
+  {
+    "ts": 1769607163,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈经典，把大缓存挪到 DTCM 或者 AXI SRAM 就宽敞了"
+  },
+  {
+    "ts": 1769607208,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "挪过去了，瞬间空出 200KB"
+  },
+  {
+    "ts": 1769607241,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "稳得很"
+  },
+  {
+    "ts": 1769607290,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 内存占用图看着舒坦多了"
+  },
+  {
+    "ts": 1769607352,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1769607416,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1770360600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "中午食堂二楼新出的沙茶面居然挺不错"
+  },
+  {
+    "ts": 1770360714,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "真的假的，我明天去尝尝，今天在实验室啃面包"
+  },
+  {
+    "ts": 1770360742,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "别老啃干面包，下午我顺路给你带盒水果"
+  },
+  {
+    "ts": 1770360860,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "感动，晚上请你喝豆浆"
+  },
+  {
+    "ts": 1770361038,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "一言为定"
+  },
+  {
+    "ts": 1770361152,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1770361236,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1771499700,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "你那套开源固件用 GCC 13 编译有没有新告警？"
+  },
+  {
+    "ts": 1771499732,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "开 -Wall -Wextra 出了两条隐式截断告警，刚顺手修掉了"
+  },
+  {
+    "ts": 1771499868,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "规范，等会我 sync 一下你的 commit"
+  },
+  {
+    "ts": 1771499930,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "推上去了，在 dev 分支"
+  },
+  {
+    "ts": 1771500110,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到"
+  },
+  {
+    "ts": 1771500263,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1771500372,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1772422800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "帮我看眼这个 MOS 管选型，低边开关带 120mA 负载发热量大不大"
+  },
+  {
+    "ts": 1772422912,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "导通电阻几十毫欧的话基本冰凉，连散热片都不用贴"
+  },
+  {
+    "ts": 1772423028,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "那我放心放进二版 BOM 了"
+  },
+  {
+    "ts": 1772423205,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得栅极串个 100 欧限流电阻"
+  },
+  {
+    "ts": 1772423269,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已加上，多谢提醒"
+  },
+  {
+    "ts": 1772423316,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1772423466,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1773483600,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "你手头还有 0603 封装的 10uF 贴片电容吗，我这边刚好用完"
+  },
+  {
+    "ts": 1773483736,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "抽屉里还有半盘耐压 16V 的，等会给你剪一条"
+  },
+  {
+    "ts": 1773483854,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "谢了兄弟，救急"
+  },
+  {
+    "ts": 1773483968,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "小事，顺便把上次的焊锡丝带过来点"
+  },
+  {
+    "ts": 1773484067,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞十分钟后到"
+  },
+  {
+    "ts": 1773484202,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1773484346,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1774357500,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "HomePulse 二版板子我用恒温加热台回流焊好了，刚上万用表测了一遍短路"
+  },
+  {
+    "ts": 1774357661,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "太效率了！有没有虚焊或者连锡的地方？"
+  },
+  {
+    "ts": 1774357716,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "大芯片都一次过，就是 BME680 的 LGA 封装太小，第 3 脚 SDI 和第 4 脚 SCK 之间有点连锡，我涂了助焊膏拿刀头烙铁拖了一遍才返工干净"
+  },
+  {
+    "ts": 1774357765,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 显微镜下复检焊盘已经彻底分开了，上电 3.3V 纹波很干净"
+  },
+  {
+    "ts": 1774357834,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "多亏你显微镜火眼金睛，明天请你在楼下喝手冲"
+  },
+  {
+    "ts": 1774872300,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天海湾市风好大，户外试飞计划泡汤了"
+  },
+  {
+    "ts": 1774872361,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "正好安心在室内跑仿真脚本，我刚把示波器清出来了"
+  },
+  {
+    "ts": 1774872502,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "行那我带板子下去测一下电源纹波"
+  },
+  {
+    "ts": 1774872532,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把 Type-C 诱骗线带上"
+  },
+  {
+    "ts": 1774872672,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "包里装着呢"
+  },
+  {
+    "ts": 1774872693,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1774872739,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1775182500,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚才编译 STM32 工程报链接脚本 RAM 溢出，查半天是把测试数组开太大了"
+  },
+  {
+    "ts": 1775182602,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈经典，把大缓存挪到 DTCM 或者 AXI SRAM 就宽敞了"
+  },
+  {
+    "ts": 1775182746,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "挪过去了，瞬间空出 200KB"
+  },
+  {
+    "ts": 1775182771,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "稳得很"
+  },
+  {
+    "ts": 1775182887,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 内存占用图看着舒坦多了"
+  },
+  {
+    "ts": 1775182954,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1775183090,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1775711700,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈我改了个新昵称叫咖啡续命陈，这两周赶毕业前的小车固件每天两杯冰美式"
+  },
+  {
+    "ts": 1775711807,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "你这昵称换得比我发版本号还勤快，从老陈到固件组再到咖啡续命"
+  },
+  {
+    "ts": 1775711925,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没办法，ESP-NOW 那个遥测丢包率你压下来了吗？"
+  },
+  {
+    "ts": 1775711981,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "压下来了，把广播帧改成单播加固定信道，50Hz 回传端到端延迟稳在 6.4ms"
+  },
+  {
+    "ts": 1775712053,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] espnow_channel_lock_patch.diff"
+  },
+  {
+    "ts": 1776323400,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚才编译 STM32 工程报链接脚本 RAM 溢出，查半天是把测试数组开太大了"
+  },
+  {
+    "ts": 1776323435,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈经典，把大缓存挪到 DTCM 或者 AXI SRAM 就宽敞了"
+  },
+  {
+    "ts": 1776323533,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "挪过去了，瞬间空出 200KB"
+  },
+  {
+    "ts": 1776323659,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "稳得很"
+  },
+  {
+    "ts": 1776323784,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 内存占用图看着舒坦多了"
+  },
+  {
+    "ts": 1776323968,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1776323992,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1777117500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "中午食堂二楼新出的沙茶面居然挺不错"
+  },
+  {
+    "ts": 1777117608,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "真的假的，我明天去尝尝，今天在实验室啃面包"
+  },
+  {
+    "ts": 1777117682,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "别老啃干面包，下午我顺路给你带盒水果"
+  },
+  {
+    "ts": 1777117737,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "感动，晚上请你喝豆浆"
+  },
+  {
+    "ts": 1777117903,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "一言为定"
+  },
+  {
+    "ts": 1777117945,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1777118090,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1777376700,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我下个月也打算在蓝湾附近租房，顺便放我那堆示波器和回流焊加热台"
+  },
+  {
+    "ts": 1777376821,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "选带独立书房的，不然焊锡烟味飘进卧室，HomePulse 的 VOC 和 PM2.5 告警得天天响"
+  },
+  {
+    "ts": 1777376912,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈确实，上次我在桌上烧录电源芯片触发过温保护告警差点吓一跳"
+  },
+  {
+    "ts": 1777377018,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "对了，搬过去之前咱们把桌面磁力计和传感器校准工具箱分门别类收一下"
+  },
+  {
+    "ts": 1777377100,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，周末一起收拾"
+  },
+  {
+    "ts": 1777692600,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你那套开源固件用 GCC 13 编译有没有新告警？"
+  },
+  {
+    "ts": 1777692753,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "开 -Wall -Wextra 出了两条隐式截断告警，刚顺手修掉了"
+  },
+  {
+    "ts": 1777692911,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "规范，等会我 sync 一下你的 commit"
+  },
+  {
+    "ts": 1777693046,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "推上去了，在 dev 分支"
+  },
+  {
+    "ts": 1777693135,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到"
+  },
+  {
+    "ts": 1777693231,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1777693364,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1778508000,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你 AeroNav 开源仓库准备得怎么样了，要不要我帮你跑一遍 clean build 检查下工具链？"
+  },
+  {
+    "ts": 1778508055,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "太需要了！顺便帮我看看 README 里的硬件 BOM 有没有漏掉螺丝规格"
+  },
+  {
+    "ts": 1778508190,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，周末我在 Ubuntu 虚拟机里从零拉源码编一遍"
+  },
+  {
+    "ts": 1778508299,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "对了，你工位那台直流电源的温控风扇 PID 调好了没，上次嗡嗡响"
+  },
+  {
+    "ts": 1778508379,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈别提了，那破风扇本来就是开关控制，我换了把静音油压风扇完事，比折腾软件优化省心"
+  },
+  {
+    "ts": 1779196500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "帮我看眼这个 MOS 管选型，低边开关带 120mA 负载发热量大不大"
+  },
+  {
+    "ts": 1779196557,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "导通电阻几十毫欧的话基本冰凉，连散热片都不用贴"
+  },
+  {
+    "ts": 1779196578,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "那我放心放进二版 BOM 了"
+  },
+  {
+    "ts": 1779196602,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得栅极串个 100 欧限流电阻"
+  },
+  {
+    "ts": 1779196673,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已加上，多谢提醒"
+  },
+  {
+    "ts": 1779196726,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1779196809,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1779609900,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你手头还有 0603 封装的 10uF 贴片电容吗，我这边刚好用完"
+  },
+  {
+    "ts": 1779610007,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "抽屉里还有半盘耐压 16V 的，等会给你剪一条"
+  },
+  {
+    "ts": 1779610098,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谢了兄弟，救急"
+  },
+  {
+    "ts": 1779610133,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "小事，顺便把上次的焊锡丝带过来点"
+  },
+  {
+    "ts": 1779610244,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞十分钟后到"
+  },
+  {
+    "ts": 1779610339,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1779610371,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1780057800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天海湾市风好大，户外试飞计划泡汤了"
+  },
+  {
+    "ts": 1780057836,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "正好安心在室内跑仿真脚本，我刚把示波器清出来了"
+  },
+  {
+    "ts": 1780057946,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "行那我带板子下去测一下电源纹波"
+  },
+  {
+    "ts": 1780058017,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得把 Type-C 诱骗线带上"
+  },
+  {
+    "ts": 1780058047,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "包里装着呢"
+  },
+  {
+    "ts": 1780058143,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1780058161,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  }
+]

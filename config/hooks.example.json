@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -m memguard_rag.guard --config /path/to/memguard-rag/config/access_control.json",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

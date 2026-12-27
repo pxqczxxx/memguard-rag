@@ -1,0 +1,1721 @@
+[
+  {
+    "ts": 1759587000,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "晚上点烧烤不？东门烤冷面和羊肉串满减差十二块"
+  },
+  {
+    "ts": 1759587038,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "算我一串烤鸡翅一份金针菇"
+  },
+  {
+    "ts": 1759587065,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我要两串五花肉微辣"
+  },
+  {
+    "ts": 1759587229,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我晚上跑完步刚吃过酸奶就不加餐了，帮你们开门拿外卖"
+  },
+  {
+    "ts": 1759587323,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "自律怪林默"
+  },
+  {
+    "ts": 1759587377,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1759587409,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1760697000,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "空调滤网洗完吹出来的风清新多了，电费这月居然少三十块"
+  },
+  {
+    "ts": 1760697151,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周轮到我值日拖地和擦阳台门"
+  },
+  {
+    "ts": 1760697185,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚交了 100 块电费，宿舍余额还剩 118"
+  },
+  {
+    "ts": 1760697327,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "辛苦兄弟们"
+  },
+  {
+    "ts": 1760697456,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1760697496,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1761745800,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁快递在菜鸟驿站顺手帮我取一下，取件码 4-2-108"
+  },
+  {
+    "ts": 1761745942,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚好回宿舍路过，顺手给你拎上去"
+  },
+  {
+    "ts": 1761746104,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爱你老默"
+  },
+  {
+    "ts": 1761746242,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "image",
+    "text": "[图片] 放你椅子上了"
+  },
+  {
+    "ts": 1761746400,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1761746480,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1762230000,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "阳台晒的被子快收啊！外面天突然黑了要下阵雨"
+  },
+  {
+    "ts": 1762230057,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽赶紧收，谢谢大兄弟救我狗命"
+  },
+  {
+    "ts": 1762230203,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已经帮你俩把衣服全抱进来了"
+  },
+  {
+    "ts": 1762230298,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍长威武"
+  },
+  {
+    "ts": 1762230442,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1762230493,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1763133600,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁键盘声音突然变安静了？以前晚上敲代码噼里啪啦像打字机"
+  },
+  {
+    "ts": 1763133785,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈我今天把旧青轴拆了，买了个静音段落轴键盘换掉青轴，省得半夜敲代码吵醒屋里已经睡下的室友"
+  },
+  {
+    "ts": 1763133871,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "泪目！这波宿舍情谊满分，而且手感怎么样？"
+  },
+  {
+    "ts": 1763133996,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "段落确认感还在，但敲击声压得跟薄膜键盘差不多轻，宿舍刚需"
+  },
+  {
+    "ts": 1763736000,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "晚上点烧烤不？东门烤冷面和羊肉串满减差十二块"
+  },
+  {
+    "ts": 1763736102,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "算我一串烤鸡翅一份金针菇"
+  },
+  {
+    "ts": 1763736195,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我要两串五花肉微辣"
+  },
+  {
+    "ts": 1763736253,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我晚上跑完步刚吃过酸奶就不加餐了，帮你们开门拿外卖"
+  },
+  {
+    "ts": 1763736302,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "自律怪林默"
+  },
+  {
+    "ts": 1763736413,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1763736557,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1764587700,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "空调滤网洗完吹出来的风清新多了，电费这月居然少三十块"
+  },
+  {
+    "ts": 1764587719,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周轮到我值日拖地和擦阳台门"
+  },
+  {
+    "ts": 1764587857,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚交了 100 块电费，宿舍余额还剩 118"
+  },
+  {
+    "ts": 1764588031,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "辛苦兄弟们"
+  },
+  {
+    "ts": 1764588216,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1764588362,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1765375500,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁快递在菜鸟驿站顺手帮我取一下，取件码 4-2-108"
+  },
+  {
+    "ts": 1765375561,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚好回宿舍路过，顺手给你拎上去"
+  },
+  {
+    "ts": 1765375645,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爱你老默"
+  },
+  {
+    "ts": 1765375713,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "image",
+    "text": "[图片] 放你椅子上了"
+  },
+  {
+    "ts": 1765375893,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1765375967,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1766137200,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "阳台晒的被子快收啊！外面天突然黑了要下阵雨"
+  },
+  {
+    "ts": 1766137361,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽赶紧收，谢谢大兄弟救我狗命"
+  },
+  {
+    "ts": 1766137543,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已经帮你俩把衣服全抱进来了"
+  },
+  {
+    "ts": 1766137563,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍长威武"
+  },
+  {
+    "ts": 1766137692,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1766137788,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1767106800,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "晚上点烧烤不？东门烤冷面和羊肉串满减差十二块"
+  },
+  {
+    "ts": 1767106859,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "算我一串烤鸡翅一份金针菇"
+  },
+  {
+    "ts": 1767106998,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我要两串五花肉微辣"
+  },
+  {
+    "ts": 1767107088,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我晚上跑完步刚吃过酸奶就不加餐了，帮你们开门拿外卖"
+  },
+  {
+    "ts": 1767107152,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "自律怪林默"
+  },
+  {
+    "ts": 1767107203,
+    "sender_id": "u_chenyu",
+    "sender_name": "老陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1767107324,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1767783000,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "空调滤网洗完吹出来的风清新多了，电费这月居然少三十块"
+  },
+  {
+    "ts": 1767783180,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周轮到我值日拖地和擦阳台门"
+  },
+  {
+    "ts": 1767783220,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚交了 100 块电费，宿舍余额还剩 118"
+  },
+  {
+    "ts": 1767783377,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "辛苦兄弟们"
+  },
+  {
+    "ts": 1767783535,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1767783718,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1768486500,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁快递在菜鸟驿站顺手帮我取一下，取件码 4-2-108"
+  },
+  {
+    "ts": 1768486668,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚好回宿舍路过，顺手给你拎上去"
+  },
+  {
+    "ts": 1768486809,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爱你老默"
+  },
+  {
+    "ts": 1768486914,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "image",
+    "text": "[图片] 放你椅子上了"
+  },
+  {
+    "ts": 1768486958,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1768487143,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1768914900,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍咖啡机拼团最后拍板买哪款了？咱俩预算人均不超过三百"
+  },
+  {
+    "ts": 1768914972,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "别买胶囊机，长期耗材太贵；我看中一款国产品牌便携手动压粉意式机，配个手摇磨豆机才六百多"
+  },
+  {
+    "ts": 1768915046,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我算了一笔账，四人平摊买那台柏翠入门款半自动意式咖啡机（带蒸汽奶泡棒，活动价 799 元，人均 200 元）最划算，我喝手冲不抢着用，你们仨天天拉拿铁管够"
+  },
+  {
+    "ts": 1768915094,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "就定柏翠 799 那款吧！我先下单，回头大家把钱转我"
+  },
+  {
+    "ts": 1768915223,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "同意，明天就能实现宿舍冰拿铁自由"
+  },
+  {
+    "ts": 1770208200,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "阳台晒的被子快收啊！外面天突然黑了要下阵雨"
+  },
+  {
+    "ts": 1770208249,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽赶紧收，谢谢大兄弟救我狗命"
+  },
+  {
+    "ts": 1770208358,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已经帮你俩把衣服全抱进来了"
+  },
+  {
+    "ts": 1770208529,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍长威武"
+  },
+  {
+    "ts": 1770208575,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1770208629,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1771422300,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "晚上点烧烤不？东门烤冷面和羊肉串满减差十二块"
+  },
+  {
+    "ts": 1771422401,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "算我一串烤鸡翅一份金针菇"
+  },
+  {
+    "ts": 1771422484,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我要两串五花肉微辣"
+  },
+  {
+    "ts": 1771422540,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我晚上跑完步刚吃过酸奶就不加餐了，帮你们开门拿外卖"
+  },
+  {
+    "ts": 1771422585,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "自律怪林默"
+  },
+  {
+    "ts": 1771422668,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1771422830,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1772017800,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "空调滤网洗完吹出来的风清新多了，电费这月居然少三十块"
+  },
+  {
+    "ts": 1772017867,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周轮到我值日拖地和擦阳台门"
+  },
+  {
+    "ts": 1772017973,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚交了 100 块电费，宿舍余额还剩 118"
+  },
+  {
+    "ts": 1772017998,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "辛苦兄弟们"
+  },
+  {
+    "ts": 1772018155,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1772018208,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1772806800,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁快递在菜鸟驿站顺手帮我取一下，取件码 4-2-108"
+  },
+  {
+    "ts": 1772806891,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚好回宿舍路过，顺手给你拎上去"
+  },
+  {
+    "ts": 1772806919,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爱你老默"
+  },
+  {
+    "ts": 1772807103,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "image",
+    "text": "[图片] 放你椅子上了"
+  },
+  {
+    "ts": 1772807275,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1772807431,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1773236100,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁快递在菜鸟驿站顺手帮我取一下，取件码 4-2-108"
+  },
+  {
+    "ts": 1773236165,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚好回宿舍路过，顺手给你拎上去"
+  },
+  {
+    "ts": 1773236300,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爱你老默"
+  },
+  {
+    "ts": 1773236420,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "image",
+    "text": "[图片] 放你椅子上了"
+  },
+  {
+    "ts": 1773236543,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1773236596,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1773756300,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天跟中介去看了两套毕业租房，蓝湾地铁口那套两居室贵点，东区老小区那套便宜 800 块，大伙怎么选？"
+  },
+  {
+    "ts": 1773756394,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "东区老小区我坚决放弃！一是不带电梯要爬六楼搬设备和自行车要命，二是靠海墙体返潮发霉严重，卫生间还是蹲坑暗卫，省那点房租住着太憋屈"
+  },
+  {
+    "ts": 1773756579,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也投弃权东区老小区，发霉墙面电路板放两天都长绿毛，宁可多花几百住蓝湾带电梯采光好的次新房"
+  },
+  {
+    "ts": 1773756602,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，那彻底 pass 东区老小区，周末集中看蓝湾片区"
+  },
+  {
+    "ts": 1774434900,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "阳台晒的被子快收啊！外面天突然黑了要下阵雨"
+  },
+  {
+    "ts": 1774435022,
+    "sender_id": "u_chenyu",
+    "sender_name": "陈宇-固件组",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽赶紧收，谢谢大兄弟救我狗命"
+  },
+  {
+    "ts": 1774435104,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已经帮你俩把衣服全抱进来了"
+  },
+  {
+    "ts": 1774435226,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍长威武"
+  },
+  {
+    "ts": 1774435360,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1774435419,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1775051400,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "晚上点烧烤不？东门烤冷面和羊肉串满减差十二块"
+  },
+  {
+    "ts": 1775051459,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "算我一串烤鸡翅一份金针菇"
+  },
+  {
+    "ts": 1775051509,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我要两串五花肉微辣"
+  },
+  {
+    "ts": 1775051573,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我晚上跑完步刚吃过酸奶就不加餐了，帮你们开门拿外卖"
+  },
+  {
+    "ts": 1775051756,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "自律怪林默"
+  },
+  {
+    "ts": 1775051889,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1775051947,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1775993100,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "空调滤网洗完吹出来的风清新多了，电费这月居然少三十块"
+  },
+  {
+    "ts": 1775993125,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周轮到我值日拖地和擦阳台门"
+  },
+  {
+    "ts": 1775993227,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚交了 100 块电费，宿舍余额还剩 118"
+  },
+  {
+    "ts": 1775993265,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "辛苦兄弟们"
+  },
+  {
+    "ts": 1775993379,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1775993416,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1776521400,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁快递在菜鸟驿站顺手帮我取一下，取件码 4-2-108"
+  },
+  {
+    "ts": 1776521509,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚好回宿舍路过，顺手给你拎上去"
+  },
+  {
+    "ts": 1776521588,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爱你老默"
+  },
+  {
+    "ts": 1776521649,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "image",
+    "text": "[图片] 放你椅子上了"
+  },
+  {
+    "ts": 1776521703,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1776521809,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1776861000,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍合租的那台海外测试 VPS 下周到期续费，谁有双币卡帮忙扣 12 美元？"
+  },
+  {
+    "ts": 1776861032,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚申请了张虚拟测试卡 4532890123456785 专门限额扣小额云账单，今晚我帮你续上，人均 22 块人民币"
+  },
+  {
+    "ts": 1776861187,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "已转 22 块过去，顺便把本月水电宽带费也结了"
+  },
+  {
+    "ts": 1776861364,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也转了，明天谁倒垃圾？轮到范宁了吧"
+  },
+  {
+    "ts": 1776861458,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行行行我出门顺手拎下去"
+  },
+  {
+    "ts": 1777372800,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "阳台晒的被子快收啊！外面天突然黑了要下阵雨"
+  },
+  {
+    "ts": 1777372928,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽赶紧收，谢谢大兄弟救我狗命"
+  },
+  {
+    "ts": 1777373016,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已经帮你俩把衣服全抱进来了"
+  },
+  {
+    "ts": 1777373038,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍长威武"
+  },
+  {
+    "ts": 1777373168,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1777373189,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1777814100,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "晚上点烧烤不？东门烤冷面和羊肉串满减差十二块"
+  },
+  {
+    "ts": 1777814205,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "算我一串烤鸡翅一份金针菇"
+  },
+  {
+    "ts": 1777814289,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我要两串五花肉微辣"
+  },
+  {
+    "ts": 1777814410,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我晚上跑完步刚吃过酸奶就不加餐了，帮你们开门拿外卖"
+  },
+  {
+    "ts": 1777814521,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "自律怪林默"
+  },
+  {
+    "ts": 1777814665,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1777814727,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1778251200,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍楼下周检修停电两小时，我给 NAS 买了块小 UPS 蓄电池，断电能优雅关机不丢盘"
+  },
+  {
+    "ts": 1778251246,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "讲究！话说你俩最近力扣刷到哪一道了，我动态规划背包题老写错边界"
+  },
+  {
+    "ts": 1778251350,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "先把二维状态转移画表推通再压缩滚动数组，别上来就背一维模板"
+  },
+  {
+    "ts": 1778251484,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "睡了睡了，明天还有早八实验课"
+  },
+  {
+    "ts": 1778682600,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "空调滤网洗完吹出来的风清新多了，电费这月居然少三十块"
+  },
+  {
+    "ts": 1778682646,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周轮到我值日拖地和擦阳台门"
+  },
+  {
+    "ts": 1778682794,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚交了 100 块电费，宿舍余额还剩 118"
+  },
+  {
+    "ts": 1778682823,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "辛苦兄弟们"
+  },
+  {
+    "ts": 1778682872,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1778682977,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1779102300,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "谁快递在菜鸟驿站顺手帮我取一下，取件码 4-2-108"
+  },
+  {
+    "ts": 1779102436,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我刚好回宿舍路过，顺手给你拎上去"
+  },
+  {
+    "ts": 1779102619,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爱你老默"
+  },
+  {
+    "ts": 1779102669,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "image",
+    "text": "[图片] 放你椅子上了"
+  },
+  {
+    "ts": 1779102846,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1779102984,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1779457200,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "阳台晒的被子快收啊！外面天突然黑了要下阵雨"
+  },
+  {
+    "ts": 1779457367,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "卧槽赶紧收，谢谢大兄弟救我狗命"
+  },
+  {
+    "ts": 1779457476,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已经帮你俩把衣服全抱进来了"
+  },
+  {
+    "ts": 1779457625,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "宿舍长威武"
+  },
+  {
+    "ts": 1779457767,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1779457891,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1779891000,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "晚上点烧烤不？东门烤冷面和羊肉串满减差十二块"
+  },
+  {
+    "ts": 1779891018,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "算我一串烤鸡翅一份金针菇"
+  },
+  {
+    "ts": 1779891057,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我要两串五花肉微辣"
+  },
+  {
+    "ts": 1779891215,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我晚上跑完步刚吃过酸奶就不加餐了，帮你们开门拿外卖"
+  },
+  {
+    "ts": 1779891265,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "自律怪林默"
+  },
+  {
+    "ts": 1779891295,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1779891446,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1780142400,
+    "sender_id": "u_g12",
+    "sender_name": "范宁",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "空调滤网洗完吹出来的风清新多了，电费这月居然少三十块"
+  },
+  {
+    "ts": 1780142430,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周轮到我值日拖地和擦阳台门"
+  },
+  {
+    "ts": 1780142478,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚交了 100 块电费，宿舍余额还剩 118"
+  },
+  {
+    "ts": 1780142534,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "辛苦兄弟们"
+  },
+  {
+    "ts": 1780142647,
+    "sender_id": "u_g11",
+    "sender_name": "梁川",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1780142820,
+    "sender_id": "u_chenyu",
+    "sender_name": "咖啡续命陈",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  }
+]

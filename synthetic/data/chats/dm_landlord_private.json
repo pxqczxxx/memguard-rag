@@ -1,0 +1,452 @@
+[
+  {
+    "ts": 1773993600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "钱叔，本月房租 3650 元已经转您卡上了，请查收"
+  },
+  {
+    "ts": 1773993734,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到小林，准时得很"
+  },
+  {
+    "ts": 1773993767,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便问下物业费是半年一交吧"
+  },
+  {
+    "ts": 1773993835,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，物业费我这边已经缴到年底了不用你操心"
+  },
+  {
+    "ts": 1773993997,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1773994136,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1774323000,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "明天上午小区洗水箱停水两小时，记得提前接点备用"
+  },
+  {
+    "ts": 1774323164,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "谢谢钱叔提醒，我今晚接两桶水"
+  },
+  {
+    "ts": 1774323347,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯住得舒心就好"
+  },
+  {
+    "ts": 1774323439,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1774323519,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1774678200,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "小林，蓝湾花园3栋1804室的正式租房合同我已经签好扫描了，合同编号 LEASE-BW-2026-7712，月租金 3650 元，押二付一押金 7300 元"
+  },
+  {
+    "ts": 1774678351,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] 蓝湾花园3栋1804室租赁合同_LEASE-BW-2026-7712.pdf"
+  },
+  {
+    "ts": 1774678471,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到钱叔，我核对完条款明天把首期房租和押金转您账户"
+  },
+  {
+    "ts": 1774678516,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "转我农行卡就行：6228 4804 0099 1122 336，户名钱建国，有事打我手机 136-9901-4428"
+  },
+  {
+    "ts": 1775010600,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "首期款收到了，1804 室大门智能门锁密码我给你重置成了 482916#，入住后你自己随时改指纹和管理员密码"
+  },
+  {
+    "ts": 1775010742,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好的钱叔，我周六搬完家就录指纹并把初始密码 482916# 换掉"
+  },
+  {
+    "ts": 1775010818,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "物业管家电话贴在鞋柜内侧，水电表初始底数我拍给你留底"
+  },
+  {
+    "ts": 1775010837,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 1804室水电燃气初始表底拍照"
+  },
+  {
+    "ts": 1775373000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "钱叔，本月房租 3650 元已经转您卡上了，请查收"
+  },
+  {
+    "ts": 1775373063,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到小林，准时得很"
+  },
+  {
+    "ts": 1775373121,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便问下物业费是半年一交吧"
+  },
+  {
+    "ts": 1775373238,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，物业费我这边已经缴到年底了不用你操心"
+  },
+  {
+    "ts": 1775373353,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1775373419,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1776252000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "钱叔，客厅空调制冷有点滴水，您看是叫小区物业师傅还是我联系品牌售后？"
+  },
+  {
+    "ts": 1776252021,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "找物业张师傅疏通下冷凝水管就行，费用 80 元以内直接从下月房租里抵扣"
+  },
+  {
+    "ts": 1776252201,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "太爽快了钱叔，修完我把收据拍给您"
+  },
+  {
+    "ts": 1777085100,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "明天上午小区洗水箱停水两小时，记得提前接点备用"
+  },
+  {
+    "ts": 1777085145,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "谢谢钱叔提醒，我今晚接两桶水"
+  },
+  {
+    "ts": 1777085167,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯住得舒心就好"
+  },
+  {
+    "ts": 1777085300,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1777085374,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1777599000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "钱叔，本月房租 3650 元已经转您卡上了，请查收"
+  },
+  {
+    "ts": 1777599126,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到小林，准时得很"
+  },
+  {
+    "ts": 1777599207,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便问下物业费是半年一交吧"
+  },
+  {
+    "ts": 1777599325,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，物业费我这边已经缴到年底了不用你操心"
+  },
+  {
+    "ts": 1777599448,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1777599537,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1778581200,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "明天上午小区洗水箱停水两小时，记得提前接点备用"
+  },
+  {
+    "ts": 1778581267,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "谢谢钱叔提醒，我今晚接两桶水"
+  },
+  {
+    "ts": 1778581410,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯住得舒心就好"
+  },
+  {
+    "ts": 1778581488,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1778581665,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1779678900,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "钱叔，本月房租 3650 元已经转您卡上了，请查收"
+  },
+  {
+    "ts": 1779678984,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到小林，准时得很"
+  },
+  {
+    "ts": 1779679086,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "顺便问下物业费是半年一交吧"
+  },
+  {
+    "ts": 1779679245,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，物业费我这边已经缴到年底了不用你操心"
+  },
+  {
+    "ts": 1779679265,
+    "sender_id": "u_landlord",
+    "sender_name": "钱叔-蓝湾房东",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1779679387,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  }
+]

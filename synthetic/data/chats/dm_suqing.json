@@ -1,0 +1,1469 @@
+[
+  {
+    "ts": 1760256600,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天在展馆拍到一组建筑几何光影，晚点修完发你看看"
+  },
+  {
+    "ts": 1760256678,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "期待！是不是还是 23mm 定焦扫街"
+  },
+  {
+    "ts": 1760256811,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，轻便得根本不想背变焦头"
+  },
+  {
+    "ts": 1760256863,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "轻就是最大的拍摄生产力"
+  },
+  {
+    "ts": 1760256966,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 先给你看一张机内直出原片"
+  },
+  {
+    "ts": 1760257037,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1760257148,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1761481800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "帮我看下这个按钮圆角 8px 还是 12px 更协调？"
+  },
+  {
+    "ts": 1761481964,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "工具类桌面端用 8px 更干练，12px 偏消费级卡片"
+  },
+  {
+    "ts": 1761482131,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，立刻统一成 8px"
+  },
+  {
+    "ts": 1761482195,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "字体行高记得保持 1.5 倍，中文密了不好读"
+  },
+  {
+    "ts": 1761482244,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "改完顺眼多了"
+  },
+  {
+    "ts": 1761482398,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1761482483,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1762603800,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "PocketLedger 的第一版界面草图我出好了，做了浅色纸张风和暗夜石板灰两套，你更喜欢哪套？"
+  },
+  {
+    "ts": 1762603886,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] PocketLedger_v1_mockup.png"
+  },
+  {
+    "ts": 1762604015,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "暗夜石板灰质感绝了！小票明细卡片留白很舒服，金额数字用等宽字体对齐一眼清爽"
+  },
+  {
+    "ts": 1762604187,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，账本类工具最怕花哨渐变，我把主强调色压成低饱和青绿色，支出用暖琥珀提示"
+  },
+  {
+    "ts": 1762604343,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "这周我就按你这份设计稿把 Flutter 主题 token 写进去"
+  },
+  {
+    "ts": 1763619300,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末海湾美术馆有个工业设计展，要不要顺路去逛逛？"
+  },
+  {
+    "ts": 1763619470,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "几点开馆？我上午跑完步刚好可以过去"
+  },
+  {
+    "ts": 1763619528,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "十点开馆，咱们约十一点在咖啡吧汇合"
+  },
+  {
+    "ts": 1763619639,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，周六见"
+  },
+  {
+    "ts": 1763619711,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "周六见"
+  },
+  {
+    "ts": 1763619815,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1763619989,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1765007100,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "旧码头旁边那条老巷子里藏着一家特别安静的社区咖啡馆，窗边下午四点斜射光超好看"
+  },
+  {
+    "ts": 1765007221,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "周末带相机过去坐坐？顺便测试一下我新配的经典克罗姆预设"
+  },
+  {
+    "ts": 1765007296,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "好呀，他们家手冲单品也有埃塞水洗豆，正好对上你胃口"
+  },
+  {
+    "ts": 1765007384,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "完美，那周日下午三点半门口碰头"
+  },
+  {
+    "ts": 1765803900,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚看了一本讲排版网格系统的老书，突然理解你为啥对 4px 基准网格这么执着"
+  },
+  {
+    "ts": 1765803926,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈欢迎入坑，对齐之后整个页面呼吸感都不一样"
+  },
+  {
+    "ts": 1765804055,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "程序员审美+10"
+  },
+  {
+    "ts": 1765804152,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "下次把配色对比度 WCAG 标准也给你科普下"
+  },
+  {
+    "ts": 1765804222,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "求之不得"
+  },
+  {
+    "ts": 1765804348,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1765804427,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1767000300,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "你 ChronoNote 那个导出的图谱 HTML 我打开看了，节点连线颜色淡一点会更高级"
+  },
+  {
+    "ts": 1767000467,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我把边的透明度调到 0.28，高亮当前节点邻域"
+  },
+  {
+    "ts": 1767000638,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "这样层次就拉开了，不显杂乱"
+  },
+  {
+    "ts": 1767000800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已提交更新"
+  },
+  {
+    "ts": 1767000901,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1767000956,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1767527700,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "你 ChronoNote 那个导出的图谱 HTML 我打开看了，节点连线颜色淡一点会更高级"
+  },
+  {
+    "ts": 1767527754,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我把边的透明度调到 0.28，高亮当前节点邻域"
+  },
+  {
+    "ts": 1767527774,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "这样层次就拉开了，不显杂乱"
+  },
+  {
+    "ts": 1767527903,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已提交更新"
+  },
+  {
+    "ts": 1767528013,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1767528119,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1768110000,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天在展馆拍到一组建筑几何光影，晚点修完发你看看"
+  },
+  {
+    "ts": 1768110055,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "期待！是不是还是 23mm 定焦扫街"
+  },
+  {
+    "ts": 1768110144,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，轻便得根本不想背变焦头"
+  },
+  {
+    "ts": 1768110256,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "轻就是最大的拍摄生产力"
+  },
+  {
+    "ts": 1768110360,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 先给你看一张机内直出原片"
+  },
+  {
+    "ts": 1768110417,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1768110536,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1769250600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "苏晴，上次去旧码头拍海边慢门拉丝海水，借你的那块减光镜效果太惊艳了，差点忘了寄还给你"
+  },
+  {
+    "ts": 1769250754,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈不急，那块是 52mm 口径的 ND64 磁吸减光镜，配你那个 23mm f/2 定焦刚好不用转接环"
+  },
+  {
+    "ts": 1769250933,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "白天压慢快门到两秒海面直接雾化，发快递我填你工作室地址？"
+  },
+  {
+    "ts": 1769251107,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，海湾创意园 B 座 406，收件电话写 +86 13977214408，放到前台快递柜就行"
+  },
+  {
+    "ts": 1769251167,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "单号出来发你，顺便塞了两包挂耳咖啡当租金"
+  },
+  {
+    "ts": 1770123000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "帮我看下这个按钮圆角 8px 还是 12px 更协调？"
+  },
+  {
+    "ts": 1770123077,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "工具类桌面端用 8px 更干练，12px 偏消费级卡片"
+  },
+  {
+    "ts": 1770123233,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，立刻统一成 8px"
+  },
+  {
+    "ts": 1770123345,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "字体行高记得保持 1.5 倍，中文密了不好读"
+  },
+  {
+    "ts": 1770123420,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "改完顺眼多了"
+  },
+  {
+    "ts": 1770123491,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1770123593,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1771399800,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末海湾美术馆有个工业设计展，要不要顺路去逛逛？"
+  },
+  {
+    "ts": 1771399877,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "几点开馆？我上午跑完步刚好可以过去"
+  },
+  {
+    "ts": 1771399912,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "十点开馆，咱们约十一点在咖啡吧汇合"
+  },
+  {
+    "ts": 1771400003,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，周六见"
+  },
+  {
+    "ts": 1771400188,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "周六见"
+  },
+  {
+    "ts": 1771400348,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1771400434,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1771766100,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "昨晚重看了《银翼杀手 2049》，Deakins 那个沙尘暴橙色光影放到现在看还是鸡皮疙瘩起一身"
+  },
+  {
+    "ts": 1771766173,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "同感！还有《降临》里外星环形文字的美术构图，极简但压迫感十足"
+  },
+  {
+    "ts": 1771766316,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "回头你 PixelSynth 可以试试复刻那种雾气体积光加暖橙色散射的着色器场景"
+  },
+  {
+    "ts": 1771766488,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好主意，等我把反应扩散和音频联动写完就做一个橙雾体积光 Demo"
+  },
+  {
+    "ts": 1772622600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚看了一本讲排版网格系统的老书，突然理解你为啥对 4px 基准网格这么执着"
+  },
+  {
+    "ts": 1772622714,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈欢迎入坑，对齐之后整个页面呼吸感都不一样"
+  },
+  {
+    "ts": 1772622771,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "程序员审美+10"
+  },
+  {
+    "ts": 1772622870,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "下次把配色对比度 WCAG 标准也给你科普下"
+  },
+  {
+    "ts": 1772622949,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "求之不得"
+  },
+  {
+    "ts": 1772623088,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1772623108,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1773285600,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你 ChronoNote 那个导出的图谱 HTML 我打开看了，节点连线颜色淡一点会更高级"
+  },
+  {
+    "ts": 1773285738,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我把边的透明度调到 0.28，高亮当前节点邻域"
+  },
+  {
+    "ts": 1773285895,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "这样层次就拉开了，不显杂乱"
+  },
+  {
+    "ts": 1773285921,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已提交更新"
+  },
+  {
+    "ts": 1773286040,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1773286088,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1773920400,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "听说你下半年毕业准备在蓝湾那边租房？千万记得挑朝南带独立晾晒阳台的"
+  },
+  {
+    "ts": 1773920546,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "为啥，海边潮气太重吗？"
+  },
+  {
+    "ts": 1773920667,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "太重了，回南天没阳光的话衣服三天都干不透，相机镜头还容易发霉，一定得备个电子防潮箱"
+  },
+  {
+    "ts": 1773920776,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记下了，防潮箱直接列进搬家必买清单"
+  },
+  {
+    "ts": 1774691100,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天在展馆拍到一组建筑几何光影，晚点修完发你看看"
+  },
+  {
+    "ts": 1774691283,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "期待！是不是还是 23mm 定焦扫街"
+  },
+  {
+    "ts": 1774691328,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，轻便得根本不想背变焦头"
+  },
+  {
+    "ts": 1774691500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "轻就是最大的拍摄生产力"
+  },
+  {
+    "ts": 1774691618,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 先给你看一张机内直出原片"
+  },
+  {
+    "ts": 1774691720,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1774691805,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1775370600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "帮我看下这个按钮圆角 8px 还是 12px 更协调？"
+  },
+  {
+    "ts": 1775370669,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "工具类桌面端用 8px 更干练，12px 偏消费级卡片"
+  },
+  {
+    "ts": 1775370734,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，立刻统一成 8px"
+  },
+  {
+    "ts": 1775370776,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "字体行高记得保持 1.5 倍，中文密了不好读"
+  },
+  {
+    "ts": 1775370842,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "改完顺眼多了"
+  },
+  {
+    "ts": 1775370996,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1775371069,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1776171600,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末海湾美术馆有个工业设计展，要不要顺路去逛逛？"
+  },
+  {
+    "ts": 1776171751,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "几点开馆？我上午跑完步刚好可以过去"
+  },
+  {
+    "ts": 1776171851,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "十点开馆，咱们约十一点在咖啡吧汇合"
+  },
+  {
+    "ts": 1776171885,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，周六见"
+  },
+  {
+    "ts": 1776171915,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "周六见"
+  },
+  {
+    "ts": 1776171985,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1776172066,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1776845700,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚看了一本讲排版网格系统的老书，突然理解你为啥对 4px 基准网格这么执着"
+  },
+  {
+    "ts": 1776845873,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈欢迎入坑，对齐之后整个页面呼吸感都不一样"
+  },
+  {
+    "ts": 1776846044,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "程序员审美+10"
+  },
+  {
+    "ts": 1776846141,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "下次把配色对比度 WCAG 标准也给你科普下"
+  },
+  {
+    "ts": 1776846250,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "求之不得"
+  },
+  {
+    "ts": 1776846289,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1776846430,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1777458000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "刚看了一本讲排版网格系统的老书，突然理解你为啥对 4px 基准网格这么执着"
+  },
+  {
+    "ts": 1777458145,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈欢迎入坑，对齐之后整个页面呼吸感都不一样"
+  },
+  {
+    "ts": 1777458305,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "程序员审美+10"
+  },
+  {
+    "ts": 1777458482,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "下次把配色对比度 WCAG 标准也给你科普下"
+  },
+  {
+    "ts": 1777458600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "求之不得"
+  },
+  {
+    "ts": 1777458758,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1777458884,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1777603200,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你 ChronoNote 那个导出的图谱 HTML 我打开看了，节点连线颜色淡一点会更高级"
+  },
+  {
+    "ts": 1777603309,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "我把边的透明度调到 0.28，高亮当前节点邻域"
+  },
+  {
+    "ts": 1777603489,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "这样层次就拉开了，不显杂乱"
+  },
+  {
+    "ts": 1777603598,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "已提交更新"
+  },
+  {
+    "ts": 1777603757,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1777603903,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1778415900,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "PixelSynth 的节点参数面板终稿我导出切图了，滑块轨道用深海石板灰配荧光青高亮，避免抢走画布里着色器的风头"
+  },
+  {
+    "ts": 1778415983,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] PixelSynth_Inspector_Tokens_v2.json"
+  },
+  {
+    "ts": 1778416132,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到了！这种低干扰暗色面板配等宽数值读数太顺眼了，我明天就合并进 WebGPU 前端"
+  },
+  {
+    "ts": 1778416258,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "Preset 分享链接按钮记得放右上角，加个点击后“已复制链接”的微交互动效"
+  },
+  {
+    "ts": 1778416382,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，上线后第一个发你玩"
+  },
+  {
+    "ts": 1779017400,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天在展馆拍到一组建筑几何光影，晚点修完发你看看"
+  },
+  {
+    "ts": 1779017483,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "期待！是不是还是 23mm 定焦扫街"
+  },
+  {
+    "ts": 1779017622,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，轻便得根本不想背变焦头"
+  },
+  {
+    "ts": 1779017659,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "轻就是最大的拍摄生产力"
+  },
+  {
+    "ts": 1779017841,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 先给你看一张机内直出原片"
+  },
+  {
+    "ts": 1779017978,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1779018016,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1779520800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "帮我看下这个按钮圆角 8px 还是 12px 更协调？"
+  },
+  {
+    "ts": 1779520984,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "工具类桌面端用 8px 更干练，12px 偏消费级卡片"
+  },
+  {
+    "ts": 1779521033,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，立刻统一成 8px"
+  },
+  {
+    "ts": 1779521202,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "字体行高记得保持 1.5 倍，中文密了不好读"
+  },
+  {
+    "ts": 1779521290,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "改完顺眼多了"
+  },
+  {
+    "ts": 1779521310,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1779521444,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1779973800,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末海湾美术馆有个工业设计展，要不要顺路去逛逛？"
+  },
+  {
+    "ts": 1779973889,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "几点开馆？我上午跑完步刚好可以过去"
+  },
+  {
+    "ts": 1779973971,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "十点开馆，咱们约十一点在咖啡吧汇合"
+  },
+  {
+    "ts": 1779974078,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，周六见"
+  },
+  {
+    "ts": 1779974156,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "周六见"
+  },
+  {
+    "ts": 1779974334,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1779974442,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  }
+]

@@ -1,0 +1,1532 @@
+[
+  {
+    "ts": 1760785800,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "本周末路线轨迹 gpx 文件发群里了，大家提前导入两步路离线缓存"
+  },
+  {
+    "ts": 1760785922,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] bay_coastal_trail_12km.gpx"
+  },
+  {
+    "ts": 1760785985,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "已导入，山顶没信号确实得提前下离线地图"
+  },
+  {
+    "ts": 1760786011,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，明天带两升水够了吧"
+  },
+  {
+    "ts": 1760786103,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "中间小卖部补给点开着，带一升半就够"
+  },
+  {
+    "ts": 1760786276,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1760786385,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1761468000,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "拼车接龙：明天早上七点蓝湾地铁口 B 口发车，我车还能坐三个人"
+  },
+  {
+    "ts": 1761468075,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "+1 蓝湾地铁口上车"
+  },
+  {
+    "ts": 1761468247,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 顺便带点橘子路上吃"
+  },
+  {
+    "ts": 1761468302,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 车费大家老规矩 AA"
+  },
+  {
+    "ts": 1761468367,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "齐活，明早别迟到"
+  },
+  {
+    "ts": 1761468452,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1761468483,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1762077600,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爬完山回来那家老字号海蛎煎太香了，感觉白消耗八百大卡"
+  },
+  {
+    "ts": 1762077721,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈爬山就是为了心安理得吃海鲜面和海蛎煎"
+  },
+  {
+    "ts": 1762077836,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周继续靠双腿挣宵夜额度"
+  },
+  {
+    "ts": 1762077901,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 刚端上桌冒热气的海鲜面"
+  },
+  {
+    "ts": 1762077943,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1762077976,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1762690500,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款防晒冰袖，骑车爬山戴一整天手臂一点没晒黑"
+  },
+  {
+    "ts": 1762690567,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "求链接，海边紫外线太毒了"
+  },
+  {
+    "ts": 1762690745,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便记得涂耳后和脖子后面，最容易晒脱皮"
+  },
+  {
+    "ts": 1762690888,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "上次没涂脖子回来蜕了一层皮，痛的领悟"
+  },
+  {
+    "ts": 1762690986,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1762691042,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1763285400,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "青螺岭 14 公里环线全员安全下撤！今天山顶海风虽然大但是视野无敌"
+  },
+  {
+    "ts": 1763285560,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 山脊线俯瞰海湾跨海大桥大合照"
+  },
+  {
+    "ts": 1763285611,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下山去渔人老街那家沙茶海鲜面馆补碳水，腿终于缓过来了"
+  },
+  {
+    "ts": 1763285681,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "大家回去记得拉伸小腿和股四头肌，明天才不会酸得下不了楼"
+  },
+  {
+    "ts": 1763891400,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "本周末路线轨迹 gpx 文件发群里了，大家提前导入两步路离线缓存"
+  },
+  {
+    "ts": 1763891426,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] bay_coastal_trail_12km.gpx"
+  },
+  {
+    "ts": 1763891610,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "已导入，山顶没信号确实得提前下离线地图"
+  },
+  {
+    "ts": 1763891702,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，明天带两升水够了吧"
+  },
+  {
+    "ts": 1763891859,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "中间小卖部补给点开着，带一升半就够"
+  },
+  {
+    "ts": 1763892000,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1763892105,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1765107000,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "拼车接龙：明天早上七点蓝湾地铁口 B 口发车，我车还能坐三个人"
+  },
+  {
+    "ts": 1765107113,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "+1 蓝湾地铁口上车"
+  },
+  {
+    "ts": 1765107138,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 顺便带点橘子路上吃"
+  },
+  {
+    "ts": 1765107259,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 车费大家老规矩 AA"
+  },
+  {
+    "ts": 1765107359,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "齐活，明早别迟到"
+  },
+  {
+    "ts": 1765107538,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1765107680,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1765707000,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爬完山回来那家老字号海蛎煎太香了，感觉白消耗八百大卡"
+  },
+  {
+    "ts": 1765707158,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈爬山就是为了心安理得吃海鲜面和海蛎煎"
+  },
+  {
+    "ts": 1765707290,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周继续靠双腿挣宵夜额度"
+  },
+  {
+    "ts": 1765707468,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 刚端上桌冒热气的海鲜面"
+  },
+  {
+    "ts": 1765707513,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1765707544,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1766305200,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款防晒冰袖，骑车爬山戴一整天手臂一点没晒黑"
+  },
+  {
+    "ts": 1766305260,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "求链接，海边紫外线太毒了"
+  },
+  {
+    "ts": 1766305381,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便记得涂耳后和脖子后面，最容易晒脱皮"
+  },
+  {
+    "ts": 1766305465,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "上次没涂脖子回来蜕了一层皮，痛的领悟"
+  },
+  {
+    "ts": 1766305547,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1766305688,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1767440700,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "本周末路线轨迹 gpx 文件发群里了，大家提前导入两步路离线缓存"
+  },
+  {
+    "ts": 1767440718,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] bay_coastal_trail_12km.gpx"
+  },
+  {
+    "ts": 1767440866,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "已导入，山顶没信号确实得提前下离线地图"
+  },
+  {
+    "ts": 1767441000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，明天带两升水够了吧"
+  },
+  {
+    "ts": 1767441120,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "中间小卖部补给点开着，带一升半就够"
+  },
+  {
+    "ts": 1767441211,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1767441384,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1768735200,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天去云雾峡谷爬山太刺激了，后半段红泥土下坡路差点让我滑出滑梯姿势"
+  },
+  {
+    "ts": 1768735269,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "确实狼狈，雨后林荫背阴面全是湿滑烂泥，我们好几个人没带防泥雪套和简易冰爪防滑链，光靠普通徒步鞋下山每一步都在打漂"
+  },
+  {
+    "ts": 1768735352,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "血泪教训啊，以后冬季走云雾峡谷这种阴湿土路，包里必须塞副轻量化防滑链和雪套，洗鞋洗到怀疑人生"
+  },
+  {
+    "ts": 1768735432,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 回来鞋底沾了两斤红泥巴的惨状"
+  },
+  {
+    "ts": 1768735494,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "下次领队公告里直接把防泥雪套列为必带项"
+  },
+  {
+    "ts": 1769332500,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "拼车接龙：明天早上七点蓝湾地铁口 B 口发车，我车还能坐三个人"
+  },
+  {
+    "ts": 1769332523,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "+1 蓝湾地铁口上车"
+  },
+  {
+    "ts": 1769332582,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 顺便带点橘子路上吃"
+  },
+  {
+    "ts": 1769332667,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 车费大家老规矩 AA"
+  },
+  {
+    "ts": 1769332764,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "齐活，明早别迟到"
+  },
+  {
+    "ts": 1769332807,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1769332963,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1769941800,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爬完山回来那家老字号海蛎煎太香了，感觉白消耗八百大卡"
+  },
+  {
+    "ts": 1769941948,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈爬山就是为了心安理得吃海鲜面和海蛎煎"
+  },
+  {
+    "ts": 1769942132,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周继续靠双腿挣宵夜额度"
+  },
+  {
+    "ts": 1769942253,
+    "sender_id": "u_suqing",
+    "sender_name": "苏晴",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 刚端上桌冒热气的海鲜面"
+  },
+  {
+    "ts": 1769942430,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1769942531,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1771145700,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款防晒冰袖，骑车爬山戴一整天手臂一点没晒黑"
+  },
+  {
+    "ts": 1771145872,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "求链接，海边紫外线太毒了"
+  },
+  {
+    "ts": 1771145955,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便记得涂耳后和脖子后面，最容易晒脱皮"
+  },
+  {
+    "ts": 1771146111,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "上次没涂脖子回来蜕了一层皮，痛的领悟"
+  },
+  {
+    "ts": 1771146157,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1771146188,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1772363400,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "本周末路线轨迹 gpx 文件发群里了，大家提前导入两步路离线缓存"
+  },
+  {
+    "ts": 1772363448,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] bay_coastal_trail_12km.gpx"
+  },
+  {
+    "ts": 1772363624,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "已导入，山顶没信号确实得提前下离线地图"
+  },
+  {
+    "ts": 1772363807,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，明天带两升水够了吧"
+  },
+  {
+    "ts": 1772363856,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "中间小卖部补给点开着，带一升半就够"
+  },
+  {
+    "ts": 1772363982,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1772364002,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1773232800,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "本周六海湾环岛穿越统一买 1 天户外意外险，新来的朋友私发或者接龙一下实名信息"
+  },
+  {
+    "ts": 1773232885,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "唐晓，证件号 310104199805224816，联系电话 137 9045 3182，麻烦宋队一起投保"
+  },
+  {
+    "ts": 1773232965,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到唐晓，其余老队员我沿用上次模板了，保险单出完发群里"
+  },
+  {
+    "ts": 1773233098,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "辛苦宋队，保费人均 12 元我发群收款了"
+  },
+  {
+    "ts": 1773567600,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "拼车接龙：明天早上七点蓝湾地铁口 B 口发车，我车还能坐三个人"
+  },
+  {
+    "ts": 1773567625,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "+1 蓝湾地铁口上车"
+  },
+  {
+    "ts": 1773567803,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 顺便带点橘子路上吃"
+  },
+  {
+    "ts": 1773567929,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 车费大家老规矩 AA"
+  },
+  {
+    "ts": 1773567982,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "齐活，明早别迟到"
+  },
+  {
+    "ts": 1773568037,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1773568197,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1774175100,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爬完山回来那家老字号海蛎煎太香了，感觉白消耗八百大卡"
+  },
+  {
+    "ts": 1774175258,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈爬山就是为了心安理得吃海鲜面和海蛎煎"
+  },
+  {
+    "ts": 1774175422,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周继续靠双腿挣宵夜额度"
+  },
+  {
+    "ts": 1774175450,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 刚端上桌冒热气的海鲜面"
+  },
+  {
+    "ts": 1774175546,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1774175729,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1774782300,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款防晒冰袖，骑车爬山戴一整天手臂一点没晒黑"
+  },
+  {
+    "ts": 1774782332,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "求链接，海边紫外线太毒了"
+  },
+  {
+    "ts": 1774782502,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便记得涂耳后和脖子后面，最容易晒脱皮"
+  },
+  {
+    "ts": 1774782581,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "上次没涂脖子回来蜕了一层皮，痛的领悟"
+  },
+  {
+    "ts": 1774782671,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1774782793,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1775381400,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "本周末路线轨迹 gpx 文件发群里了，大家提前导入两步路离线缓存"
+  },
+  {
+    "ts": 1775381527,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] bay_coastal_trail_12km.gpx"
+  },
+  {
+    "ts": 1775381692,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "已导入，山顶没信号确实得提前下离线地图"
+  },
+  {
+    "ts": 1775381795,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，明天带两升水够了吧"
+  },
+  {
+    "ts": 1775381891,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "中间小卖部补给点开着，带一升半就够"
+  },
+  {
+    "ts": 1775381994,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1775382127,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1775902500,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "紧急通知：原定明天四月中旬那趟礁石海岸线拉练被迫改期，气象部门刚刚挂出大风强降雨警示，临海陡坡落石风险太高"
+  },
+  {
+    "ts": 1775902657,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "坚决支持取消！刚查了海湾气象台，明天阵风七级加短时雷暴，海边礁石路沾水加上强侧风太危险"
+  },
+  {
+    "ts": 1775902753,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "安全第一，顺便在家把下周的开源项目收尾，等下周晴天再去望海崖"
+  },
+  {
+    "ts": 1775902798,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "那大家明天各自室内休整，别冒险出门"
+  },
+  {
+    "ts": 1776593700,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "拼车接龙：明天早上七点蓝湾地铁口 B 口发车，我车还能坐三个人"
+  },
+  {
+    "ts": 1776593763,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "+1 蓝湾地铁口上车"
+  },
+  {
+    "ts": 1776593791,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 顺便带点橘子路上吃"
+  },
+  {
+    "ts": 1776593947,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 车费大家老规矩 AA"
+  },
+  {
+    "ts": 1776594117,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "齐活，明早别迟到"
+  },
+  {
+    "ts": 1776594277,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1776594383,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1777193400,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爬完山回来那家老字号海蛎煎太香了，感觉白消耗八百大卡"
+  },
+  {
+    "ts": 1777193447,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈爬山就是为了心安理得吃海鲜面和海蛎煎"
+  },
+  {
+    "ts": 1777193493,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周继续靠双腿挣宵夜额度"
+  },
+  {
+    "ts": 1777193631,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 刚端上桌冒热气的海鲜面"
+  },
+  {
+    "ts": 1777193754,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1777193888,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1777805400,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "今天背碳纤维三脚架上山还是太累了，下次徒步坚决只带富士机身和一节备用电池"
+  },
+  {
+    "ts": 1777805534,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "我也背了个两万毫安的大砖头充电宝，结果全程手机根本没掉多少电"
+  },
+  {
+    "ts": 1777805617,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "轻量化徒步精髓就是每克都算计，下次咱俩比比谁的背包轻"
+  },
+  {
+    "ts": 1778412000,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款防晒冰袖，骑车爬山戴一整天手臂一点没晒黑"
+  },
+  {
+    "ts": 1778412034,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "求链接，海边紫外线太毒了"
+  },
+  {
+    "ts": 1778412211,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "顺便记得涂耳后和脖子后面，最容易晒脱皮"
+  },
+  {
+    "ts": 1778412374,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "上次没涂脖子回来蜕了一层皮，痛的领悟"
+  },
+  {
+    "ts": 1778412471,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1778412508,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1779012000,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "本周末路线轨迹 gpx 文件发群里了，大家提前导入两步路离线缓存"
+  },
+  {
+    "ts": 1779012114,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] bay_coastal_trail_12km.gpx"
+  },
+  {
+    "ts": 1779012200,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "已导入，山顶没信号确实得提前下离线地图"
+  },
+  {
+    "ts": 1779012346,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，明天带两升水够了吧"
+  },
+  {
+    "ts": 1779012435,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "中间小卖部补给点开着，带一升半就够"
+  },
+  {
+    "ts": 1779012536,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1779012643,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1779613800,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "拼车接龙：明天早上七点蓝湾地铁口 B 口发车，我车还能坐三个人"
+  },
+  {
+    "ts": 1779613934,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "+1 蓝湾地铁口上车"
+  },
+  {
+    "ts": 1779613961,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 顺便带点橘子路上吃"
+  },
+  {
+    "ts": 1779614022,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "+1 车费大家老规矩 AA"
+  },
+  {
+    "ts": 1779614155,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "齐活，明早别迟到"
+  },
+  {
+    "ts": 1779614185,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1779614275,
+    "sender_id": "u_g04",
+    "sender_name": "唐晓",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1780216800,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "爬完山回来那家老字号海蛎煎太香了，感觉白消耗八百大卡"
+  },
+  {
+    "ts": 1780216910,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈爬山就是为了心安理得吃海鲜面和海蛎煎"
+  },
+  {
+    "ts": 1780216973,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "下周继续靠双腿挣宵夜额度"
+  },
+  {
+    "ts": 1780217071,
+    "sender_id": "u_suqing",
+    "sender_name": "晴天设计师",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 刚端上桌冒热气的海鲜面"
+  },
+  {
+    "ts": 1780217244,
+    "sender_id": "u_g06",
+    "sender_name": "顾清",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1780217269,
+    "sender_id": "u_g05",
+    "sender_name": "宋扬-领队",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  }
+]

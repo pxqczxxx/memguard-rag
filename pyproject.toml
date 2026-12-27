@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memguard-rag"
+version = "0.2.0"
+description = "Privacy-first layered local personal knowledge base & MCP memory engine with dual-layer PII redaction, policy isolation, and PreToolUse guardrails."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "MemGuard-RAG Contributors"},
+]
+keywords = ["rag", "mcp", "privacy", "pii-redaction", "sqlite", "fts5", "personal-knowledge-base"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Text Processing :: Indexing",
+]
+dependencies = [
+    "jieba>=0.42.1",
+    "pyyaml>=6.0",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.5",
+    "transformers>=4.46",
+    "safetensors>=0.4",
+    "tokenizers>=0.20",
+    "huggingface-hub>=0.26",
+]
+hybrid = [
+    "torch>=2.5",
+    "transformers>=4.46",
+    "safetensors>=0.4",
+    "tokenizers>=0.20",
+    "huggingface-hub>=0.26",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+memguard-rag = "memguard_rag.cli:main"
+memguard-guard = "memguard_rag.guard:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

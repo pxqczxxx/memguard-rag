@@ -1,0 +1,929 @@
+[
+  {
+    "ts": 1760876100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "微姐，做性能压测报告时 P95 和 P99 延迟是不是比平均值更有意义？"
+  },
+  {
+    "ts": 1760876259,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "必须的，平均值最容易掩盖长尾抖动，线上超时事故九成都是 P99 炸出来的"
+  },
+  {
+    "ts": 1760876371,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "懂了，我把检索基准脚本全加上 P50/P95/P99 分位统计"
+  },
+  {
+    "ts": 1760876426,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "再补上内存峰值和冷热启动耗时就非常专业了"
+  },
+  {
+    "ts": 1760876592,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1760876675,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1762520400,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 异步运行时里的 Send/Sync 约束啃明白没？"
+  },
+  {
+    "ts": 1762520493,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "踩了两次跨 await 持有非 Send 锁的坑之后彻底通透了"
+  },
+  {
+    "ts": 1762520519,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "编译器报错虽然啰嗦但省了线上查数据竞争的命"
+  },
+  {
+    "ts": 1762520543,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "深有体会"
+  },
+  {
+    "ts": 1762520658,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1762520684,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1763983800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "您觉得秋招前刷题和打磨开源项目时间怎么分配比较合理？"
+  },
+  {
+    "ts": 1763983906,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "六四开吧，高频题型保持手热不翻车就行，真正拉分的是能聊半小时底层细节的自研项目"
+  },
+  {
+    "ts": 1763983964,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我稳步推进手头这几个核心工程"
+  },
+  {
+    "ts": 1763984040,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "节奏挺好，别焦虑"
+  },
+  {
+    "ts": 1763984179,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1763984200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1765197000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "沈微姐，麻烦有空帮我瞄一眼明年秋招的初版简历，感觉项目写得有点干巴"
+  },
+  {
+    "ts": 1765197165,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "file",
+    "text": "[文件] AlexLin_Resume_Draft_v1.pdf"
+  },
+  {
+    "ts": 1765197338,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚通读完了，你做过的五个项目含金量其实很高，但写法太吃亏了"
+  },
+  {
+    "ts": 1765197396,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "千万别光堆砌框架名词，要把耗时压缩了多少、续航翻了几倍、内存降到多少这些硬指标写到第一行，后面再跟一句你是怎么定位根因解决的"
+  },
+  {
+    "ts": 1765197475,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "一针见血！比如把 PocketLedger 的 INT8 量化 1420ms -> 310ms、HomePulse 续航 1.2天 -> 19.5天直接拎到最前面"
+  },
+  {
+    "ts": 1765197649,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "对！面试官扫一份简历只有三十秒，量化结果+工程权衡就是最好的钩子"
+  },
+  {
+    "ts": 1766407200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "微姐，做性能压测报告时 P95 和 P99 延迟是不是比平均值更有意义？"
+  },
+  {
+    "ts": 1766407358,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "必须的，平均值最容易掩盖长尾抖动，线上超时事故九成都是 P99 炸出来的"
+  },
+  {
+    "ts": 1766407519,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "懂了，我把检索基准脚本全加上 P50/P95/P99 分位统计"
+  },
+  {
+    "ts": 1766407612,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "再补上内存峰值和冷热启动耗时就非常专业了"
+  },
+  {
+    "ts": 1766407686,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1766407863,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1768223700,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 异步运行时里的 Send/Sync 约束啃明白没？"
+  },
+  {
+    "ts": 1768223743,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "踩了两次跨 await 持有非 Send 锁的坑之后彻底通透了"
+  },
+  {
+    "ts": 1768223840,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "编译器报错虽然啰嗦但省了线上查数据竞争的命"
+  },
+  {
+    "ts": 1768223923,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "深有体会"
+  },
+  {
+    "ts": 1768223964,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1768223982,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1769856600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "您觉得秋招前刷题和打磨开源项目时间怎么分配比较合理？"
+  },
+  {
+    "ts": 1769856760,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "六四开吧，高频题型保持手热不翻车就行，真正拉分的是能聊半小时底层细节的自研项目"
+  },
+  {
+    "ts": 1769856841,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我稳步推进手头这几个核心工程"
+  },
+  {
+    "ts": 1769856938,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "节奏挺好，别焦虑"
+  },
+  {
+    "ts": 1769857028,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1769857126,
+    "sender_id": "u_mentor",
+    "sender_name": "沈微",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1770901200,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "今晚咱们来一场 20 分钟模拟系统设计面试：如果要给多租户 API 网关设计分布式限流，令牌桶和滑动窗口日志怎么选？"
+  },
+  {
+    "ts": 1770901322,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "令牌桶实现简单内存占用低，滑动窗口日志更精确但存时间戳太费内存？"
+  },
+  {
+    "ts": 1770901342,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "方向对了，核心区别还要答透两点：第一，令牌桶天生允许一定幅度的瞬时突发流量（burst），而滑动窗口日志在任意滚动时间窗内都能严格卡死请求上限不允许突发；第二，滑动窗口日志需要为每个请求在 Redis ZSET 里记录时间戳，高 QPS 下内存开销是 O(N) 级别，令牌桶只需维护令牌数和上次补充时间两个标量，开销是 O(1)"
+  },
+  {
+    "ts": 1770901392,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "太清晰了微姐！下次面试我就按突发容忍度 + 边界精确性 + 存储复杂度三个维度展开"
+  },
+  {
+    "ts": 1772194800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "微姐，做性能压测报告时 P95 和 P99 延迟是不是比平均值更有意义？"
+  },
+  {
+    "ts": 1772194859,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "必须的，平均值最容易掩盖长尾抖动，线上超时事故九成都是 P99 炸出来的"
+  },
+  {
+    "ts": 1772194968,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "懂了，我把检索基准脚本全加上 P50/P95/P99 分位统计"
+  },
+  {
+    "ts": 1772195010,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再补上内存峰值和冷热启动耗时就非常专业了"
+  },
+  {
+    "ts": 1772195068,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1772195161,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1773061800,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 异步运行时里的 Send/Sync 约束啃明白没？"
+  },
+  {
+    "ts": 1773061982,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "踩了两次跨 await 持有非 Send 锁的坑之后彻底通透了"
+  },
+  {
+    "ts": 1773062095,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "编译器报错虽然啰嗦但省了线上查数据竞争的命"
+  },
+  {
+    "ts": 1773062267,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "深有体会"
+  },
+  {
+    "ts": 1773062389,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1773062411,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1774448100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "微姐，我跑开源检索评测脚本时调嵌入接口一直报 401，帮我看看这个 curl 命令是不是 header 拼错了"
+  },
+  {
+    "ts": 1774448264,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "curl -H 'Authorization: Bearer sk-proj-TestSynth99887766554433221100AABBCCDD' https://api.synth-llm.invalid/v1/embeddings"
+  },
+  {
+    "ts": 1774448333,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "快撤回或者立刻去控制台把那个密钥吊销掉！聊天记录和终端日志里永远别贴明文 API Key"
+  },
+  {
+    "ts": 1774448500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "卧槽手滑了，虽然是沙箱测试 key 我已经秒删重签了，顺便决定给我的个人知识库做一套自动 PII 脱敏网关"
+  },
+  {
+    "ts": 1774448593,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "这倒是个特别棒的实战动机，隐私保护和端侧检索结合起来很有差异化"
+  },
+  {
+    "ts": 1775475000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "您觉得秋招前刷题和打磨开源项目时间怎么分配比较合理？"
+  },
+  {
+    "ts": 1775475021,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "六四开吧，高频题型保持手热不翻车就行，真正拉分的是能聊半小时底层细节的自研项目"
+  },
+  {
+    "ts": 1775475089,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我稳步推进手头这几个核心工程"
+  },
+  {
+    "ts": 1775475268,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "节奏挺好，别焦虑"
+  },
+  {
+    "ts": 1775475350,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1775475511,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1776771900,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "你上次读 DDIA 问的 LSM-Tree 写放大，在工程里通常怎么缓解？"
+  },
+  {
+    "ts": 1776772084,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "分层合并（Leveled Compaction）控空间放大但写放大高，分级合并（Tiered Compaction）写放大低但临时空间翻倍，像 RocksDB 还会把大 Value 拆进 BlobDB 减少重复搬运"
+  },
+  {
+    "ts": 1776772196,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "答得非常扎实，下回逛到海湾高新区请你喝杯手冲聊聊分布式存储团队的实习岗位"
+  },
+  {
+    "ts": 1776772236,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好呀，随时听微姐召唤"
+  },
+  {
+    "ts": 1777983300,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "微姐，做性能压测报告时 P95 和 P99 延迟是不是比平均值更有意义？"
+  },
+  {
+    "ts": 1777983468,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "必须的，平均值最容易掩盖长尾抖动，线上超时事故九成都是 P99 炸出来的"
+  },
+  {
+    "ts": 1777983576,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "懂了，我把检索基准脚本全加上 P50/P95/P99 分位统计"
+  },
+  {
+    "ts": 1777983594,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再补上内存峰值和冷热启动耗时就非常专业了"
+  },
+  {
+    "ts": 1777983622,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1777983788,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1778763600,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 异步运行时里的 Send/Sync 约束啃明白没？"
+  },
+  {
+    "ts": 1778763694,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "踩了两次跨 await 持有非 Send 锁的坑之后彻底通透了"
+  },
+  {
+    "ts": 1778763856,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "编译器报错虽然啰嗦但省了线上查数据竞争的命"
+  },
+  {
+    "ts": 1778763899,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "深有体会"
+  },
+  {
+    "ts": 1778764072,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1778764213,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1779277800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "您觉得秋招前刷题和打磨开源项目时间怎么分配比较合理？"
+  },
+  {
+    "ts": 1779277909,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "六四开吧，高频题型保持手热不翻车就行，真正拉分的是能聊半小时底层细节的自研项目"
+  },
+  {
+    "ts": 1779278070,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "明白，我稳步推进手头这几个核心工程"
+  },
+  {
+    "ts": 1779278212,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "节奏挺好，别焦虑"
+  },
+  {
+    "ts": 1779278322,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1779278368,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1779712500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "微姐，做性能压测报告时 P95 和 P99 延迟是不是比平均值更有意义？"
+  },
+  {
+    "ts": 1779712521,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "必须的，平均值最容易掩盖长尾抖动，线上超时事故九成都是 P99 炸出来的"
+  },
+  {
+    "ts": 1779712585,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "懂了，我把检索基准脚本全加上 P50/P95/P99 分位统计"
+  },
+  {
+    "ts": 1779712666,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "再补上内存峰值和冷热启动耗时就非常专业了"
+  },
+  {
+    "ts": 1779712848,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1779712879,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1780139400,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "Rust 异步运行时里的 Send/Sync 约束啃明白没？"
+  },
+  {
+    "ts": 1780139421,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "踩了两次跨 await 持有非 Send 锁的坑之后彻底通透了"
+  },
+  {
+    "ts": 1780139526,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "编译器报错虽然啰嗦但省了线上查数据竞争的命"
+  },
+  {
+    "ts": 1780139591,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "深有体会"
+  },
+  {
+    "ts": 1780139613,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1780139741,
+    "sender_id": "u_mentor",
+    "sender_name": "微姐-架构",
+    "alias_source": "nickname",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  }
+]

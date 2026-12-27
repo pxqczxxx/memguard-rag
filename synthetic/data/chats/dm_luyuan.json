@@ -1,0 +1,1253 @@
+[
+  {
+    "ts": 1760180400,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚测完一双国产碳板训练鞋，湿地防滑比想象中好很多"
+  },
+  {
+    "ts": 1760180520,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "雨后滨海石板路打滑不？"
+  },
+  {
+    "ts": 1760180643,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "大底橡胶抓地挺稳，就是鞋面有点偏瘦，建议买大半码"
+  },
+  {
+    "ts": 1760180823,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记下了，旧鞋跑满 600 公里就换它"
+  },
+  {
+    "ts": 1760181004,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 跑完 12 公里后的大底磨损实拍"
+  },
+  {
+    "ts": 1760181064,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1760181184,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1761388200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天早起配速 5:18 轻松跑了 10 公里，心率稳在 146"
+  },
+  {
+    "ts": 1761388326,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "状态回来得真快，半马破 148 稳稳的"
+  },
+  {
+    "ts": 1761388491,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "主要把步频提上去之后跑起来轻快很多"
+  },
+  {
+    "ts": 1761388619,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "保持住，千万别急着连续加强度"
+  },
+  {
+    "ts": 1761388732,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1761388888,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1761999000,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款轻量化充气防潮垫，R 值 4.2 重量才 430 克，川西露营扛得住"
+  },
+  {
+    "ts": 1761999059,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收纳体积多大？"
+  },
+  {
+    "ts": 1761999101,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "跟一瓶 550ml 矿泉水差不多大"
+  },
+  {
+    "ts": 1761999211,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "真香，加购物车等促销"
+  },
+  {
+    "ts": 1761999251,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1761999303,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1763210700,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "周日早上去青螺岭拉个 14 公里环线？累计爬升 650 米，山顶能俯瞰整个海湾跨海大桥"
+  },
+  {
+    "ts": 1763210783,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "算我一个！需要带冲锋衣还是薄防风衣就行？"
+  },
+  {
+    "ts": 1763210818,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "山脊海风大，带件轻量化防风壳加两支碳纤维登山杖，下坡能省一半膝盖"
+  },
+  {
+    "ts": 1763210916,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，六点半东门公交站集合"
+  },
+  {
+    "ts": 1764409500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "你平时长距离拉练能量胶吃什么口味的不腻？"
+  },
+  {
+    "ts": 1764409600,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "海盐柠檬或者百香果，巧克力味跑步时咽下去太糊嗓子"
+  },
+  {
+    "ts": 1764409775,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈太真实了，我买一盒柠檬电解质款试试"
+  },
+  {
+    "ts": 1764409813,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得配两口白水吞"
+  },
+  {
+    "ts": 1764409937,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1764410049,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1765624800,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚测完一双国产碳板训练鞋，湿地防滑比想象中好很多"
+  },
+  {
+    "ts": 1765624931,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "雨后滨海石板路打滑不？"
+  },
+  {
+    "ts": 1765625000,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "大底橡胶抓地挺稳，就是鞋面有点偏瘦，建议买大半码"
+  },
+  {
+    "ts": 1765625060,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记下了，旧鞋跑满 600 公里就换它"
+  },
+  {
+    "ts": 1765625227,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 跑完 12 公里后的大底磨损实拍"
+  },
+  {
+    "ts": 1765625381,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1765625497,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1766926800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天早起配速 5:18 轻松跑了 10 公里，心率稳在 146"
+  },
+  {
+    "ts": 1766926929,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "状态回来得真快，半马破 148 稳稳的"
+  },
+  {
+    "ts": 1766927110,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "主要把步频提上去之后跑起来轻快很多"
+  },
+  {
+    "ts": 1766927248,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "保持住，千万别急着连续加强度"
+  },
+  {
+    "ts": 1766927379,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1766927482,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1768040100,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款轻量化充气防潮垫，R 值 4.2 重量才 430 克，川西露营扛得住"
+  },
+  {
+    "ts": 1768040130,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收纳体积多大？"
+  },
+  {
+    "ts": 1768040176,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "跟一瓶 550ml 矿泉水差不多大"
+  },
+  {
+    "ts": 1768040224,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "真香，加购物车等促销"
+  },
+  {
+    "ts": 1768040251,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1768040421,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1769341200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "你平时长距离拉练能量胶吃什么口味的不腻？"
+  },
+  {
+    "ts": 1769341352,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "海盐柠檬或者百香果，巧克力味跑步时咽下去太糊嗓子"
+  },
+  {
+    "ts": 1769341401,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈太真实了，我买一盒柠檬电解质款试试"
+  },
+  {
+    "ts": 1769341493,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得配两口白水吞"
+  },
+  {
+    "ts": 1769341659,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1769341721,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1770643200,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "陆远，这周末拉练我得请假了，前阵子滨海步道跑太猛左膝髌腱有点疼，打算停跑两周改去游泳恢复"
+  },
+  {
+    "ts": 1770643297,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "千万别硬扛！我去年也是跑量涨太快闹膝盖，停跑游泳加靠墙静蹲最有效"
+  },
+  {
+    "ts": 1770643431,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "等你恢复了先从操场塑胶跑道慢摇开始，把步频拉高一点保护关节"
+  },
+  {
+    "ts": 1770643487,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "听劝，这俩礼拜老老实实泡泳池"
+  },
+  {
+    "ts": 1771666200,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚测完一双国产碳板训练鞋，湿地防滑比想象中好很多"
+  },
+  {
+    "ts": 1771666316,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "雨后滨海石板路打滑不？"
+  },
+  {
+    "ts": 1771666343,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "大底橡胶抓地挺稳，就是鞋面有点偏瘦，建议买大半码"
+  },
+  {
+    "ts": 1771666384,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记下了，旧鞋跑满 600 公里就换它"
+  },
+  {
+    "ts": 1771666560,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 跑完 12 公里后的大底磨损实拍"
+  },
+  {
+    "ts": 1771666679,
+    "sender_id": "u_luyuan",
+    "sender_name": "陆远",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1771666803,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1772971500,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天早起配速 5:18 轻松跑了 10 公里，心率稳在 146"
+  },
+  {
+    "ts": 1772971551,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "状态回来得真快，半马破 148 稳稳的"
+  },
+  {
+    "ts": 1772971660,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "主要把步频提上去之后跑起来轻快很多"
+  },
+  {
+    "ts": 1772971765,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "保持住，千万别急着连续加强度"
+  },
+  {
+    "ts": 1772971897,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1772971938,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1773570000,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款轻量化充气防潮垫，R 值 4.2 重量才 430 克，川西露营扛得住"
+  },
+  {
+    "ts": 1773570032,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收纳体积多大？"
+  },
+  {
+    "ts": 1773570106,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "跟一瓶 550ml 矿泉水差不多大"
+  },
+  {
+    "ts": 1773570177,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "真香，加购物车等促销"
+  },
+  {
+    "ts": 1773570207,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1773570320,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1774100400,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "八月份环青海湖 360 公里骑行装备清单我先拉了个初版，高原早晚温差能有二十度"
+  },
+  {
+    "ts": 1774100523,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "核心保命装备就四样：防风防雨硬壳冲锋衣、抓绒保暖中层、高倍数防晒袖套墨镜，还有头灯配耐低温 18650 电池和红景天电解质粉"
+  },
+  {
+    "ts": 1774100659,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到！我把高海拔防风分层和头灯电池都记进年度旅行清单，到时候咱提前两天到西宁适应海拔"
+  },
+  {
+    "ts": 1774100828,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "对，第一天千万别洗澡狂奔，慢慢适应高原气压"
+  },
+  {
+    "ts": 1775135400,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "你平时长距离拉练能量胶吃什么口味的不腻？"
+  },
+  {
+    "ts": 1775135493,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "海盐柠檬或者百香果，巧克力味跑步时咽下去太糊嗓子"
+  },
+  {
+    "ts": 1775135675,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈太真实了，我买一盒柠檬电解质款试试"
+  },
+  {
+    "ts": 1775135780,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得配两口白水吞"
+  },
+  {
+    "ts": 1775135926,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1775135961,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1775652600,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款轻量化充气防潮垫，R 值 4.2 重量才 430 克，川西露营扛得住"
+  },
+  {
+    "ts": 1775652640,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收纳体积多大？"
+  },
+  {
+    "ts": 1775652813,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "跟一瓶 550ml 矿泉水差不多大"
+  },
+  {
+    "ts": 1775652901,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "真香，加购物车等促销"
+  },
+  {
+    "ts": 1775652950,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1775653057,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1776424500,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "川西十月那家能直面雪山的民宿老板说现在就能免定金预留两间标间，让我发一下实名登记信息"
+  },
+  {
+    "ts": 1776424545,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "这么早就紧俏了？那赶紧占位，我用虚构测试登记号发你"
+  },
+  {
+    "ts": 1776424591,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "我的身份证号 35020319990814273X，手机号 15066318829，你合并发给老板登记就行"
+  },
+  {
+    "ts": 1776424725,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥了，等老板回确认截图我转发给你"
+  },
+  {
+    "ts": 1776424846,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 民宿窗外拍到的冷噶措雪山倒影参考图"
+  },
+  {
+    "ts": 1777203000,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚测完一双国产碳板训练鞋，湿地防滑比想象中好很多"
+  },
+  {
+    "ts": 1777203134,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "雨后滨海石板路打滑不？"
+  },
+  {
+    "ts": 1777203292,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "大底橡胶抓地挺稳，就是鞋面有点偏瘦，建议买大半码"
+  },
+  {
+    "ts": 1777203444,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记下了，旧鞋跑满 600 公里就换它"
+  },
+  {
+    "ts": 1777203520,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 跑完 12 公里后的大底磨损实拍"
+  },
+  {
+    "ts": 1777203649,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1777203746,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1778064600,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "你毕业后租房打算选滨海步道附近不？那样早上出门就能直接开跑"
+  },
+  {
+    "ts": 1778064646,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "正是这么打算的，蓝湾那边走路十分钟就能上滨海绿道，离地铁口也不远"
+  },
+  {
+    "ts": 1778064805,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "完美，到时候周末约长距离拉练直接楼下汇合"
+  },
+  {
+    "ts": 1778318100,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天早起配速 5:18 轻松跑了 10 公里，心率稳在 146"
+  },
+  {
+    "ts": 1778318256,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "状态回来得真快，半马破 148 稳稳的"
+  },
+  {
+    "ts": 1778318297,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "主要把步频提上去之后跑起来轻快很多"
+  },
+  {
+    "ts": 1778318320,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "保持住，千万别急着连续加强度"
+  },
+  {
+    "ts": 1778318485,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1778318636,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1778932800,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "推荐一款轻量化充气防潮垫，R 值 4.2 重量才 430 克，川西露营扛得住"
+  },
+  {
+    "ts": 1778932869,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收纳体积多大？"
+  },
+  {
+    "ts": 1778933015,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "跟一瓶 550ml 矿泉水差不多大"
+  },
+  {
+    "ts": 1778933072,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "真香，加购物车等促销"
+  },
+  {
+    "ts": 1778933097,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1778933226,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1779362700,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "你平时长距离拉练能量胶吃什么口味的不腻？"
+  },
+  {
+    "ts": 1779362853,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "海盐柠檬或者百香果，巧克力味跑步时咽下去太糊嗓子"
+  },
+  {
+    "ts": 1779362947,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "哈哈太真实了，我买一盒柠檬电解质款试试"
+  },
+  {
+    "ts": 1779363106,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "记得配两口白水吞"
+  },
+  {
+    "ts": 1779363286,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1779363315,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1779792300,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "刚测完一双国产碳板训练鞋，湿地防滑比想象中好很多"
+  },
+  {
+    "ts": 1779792453,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "雨后滨海石板路打滑不？"
+  },
+  {
+    "ts": 1779792562,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "大底橡胶抓地挺稳，就是鞋面有点偏瘦，建议买大半码"
+  },
+  {
+    "ts": 1779792684,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记下了，旧鞋跑满 600 公里就换它"
+  },
+  {
+    "ts": 1779792741,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "image",
+    "text": "[图片] 跑完 12 公里后的大底磨损实拍"
+  },
+  {
+    "ts": 1779792877,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1779792969,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1780128600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "今天早起配速 5:18 轻松跑了 10 公里，心率稳在 146"
+  },
+  {
+    "ts": 1780128754,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "状态回来得真快，半马破 148 稳稳的"
+  },
+  {
+    "ts": 1780128800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "主要把步频提上去之后跑起来轻快很多"
+  },
+  {
+    "ts": 1780128981,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "保持住，千万别急着连续加强度"
+  },
+  {
+    "ts": 1780129005,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1780129076,
+    "sender_id": "u_luyuan",
+    "sender_name": "山野行者",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  }
+]

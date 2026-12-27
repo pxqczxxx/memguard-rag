@@ -1,0 +1,137 @@
+[
+  {
+    "ts": 1773108000,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【BayHack 2026 开赛公告】欢迎加入 2026 海湾开源硬件与AI极客马拉松！本届两大核心赛道：1. 边缘端低功耗智能感知；2. 本地优先隐私计算与个人助手。"
+  },
+  {
+    "ts": 1773471600,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【组队广场】还没凑齐 2–4 人小队的选手请在今晚 20:00 参加线上闪电自我介绍会。"
+  },
+  {
+    "ts": 1773815400,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【赛制细则】决赛 Demo 演示时长严格限制为 5 分钟现场实机演示 + 2 分钟评委问答，禁止仅播放录屏 PPT，鼓励离线断网演示。"
+  },
+  {
+    "ts": 1774409400,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【导师答疑】3 月 29 日下午安排嵌入式硬件与端侧大模型两场线上 Office Hour，名额先到先得。"
+  },
+  {
+    "ts": 1775098800,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【物料领取通知】BayHack 2026 极客马拉松主办方提供 STM32H7 / ESP32-S3 开发板及常用传感器借用，需缴纳开发板押金200元（赛后完好退还），领取地点为海湾国际会展中心B馆302，请凭队长二维码登记。"
+  },
+  {
+    "ts": 1775441700,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【场地指引】会展中心 B 馆提供 24 小时供电插排、基础焊台与热熔胶枪，请自带万用表与常用下载器。"
+  },
+  {
+    "ts": 1775984400,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【餐饮安排】4 月 25–26 日赛事期间主办方免费提供三餐简餐、夜宵与无限量现磨咖啡茶歇。"
+  },
+  {
+    "ts": 1776406800,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【网络提示】比赛现场 Wi-Fi 并发人数较多，涉及局域网联调的硬件队伍强烈建议自带便携路由器。"
+  },
+  {
+    "ts": 1776672000,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【提交截止提醒】BayHack 2026 作品代码提交截止时间为 2026-04-26 18:00，所有参赛仓库须附带一键复现说明 `REPRODUCE.md` 与 MIT 或 Apache-2.0 开源协议，逾期将自动锁定评审分支。"
+  },
+  {
+    "ts": 1776672077,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "file",
+    "text": "[文件] BayHack2026_Submission_Checklist.pdf"
+  },
+  {
+    "ts": 1777032000,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【签到开启】明早 08:30 在 B 馆一楼大厅开始签到领参赛证和文化衫，09:30 准时开幕式。"
+  },
+  {
+    "ts": 1777127400,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【夜宵提醒】B 馆茶歇区已补货热粥、三明治和电解质水，通宵选手注意劳逸结合。"
+  },
+  {
+    "ts": 1777177800,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【路演抽签】各赛道最终上台顺序抽签结果已贴在 B 馆 302 门口公告栏，请提前 15 分钟候场试 HDMI 信号。"
+  },
+  {
+    "ts": 1777289400,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【获奖公示】BayHack 2026 评审结果已出炉，请获奖队伍在 5 月 8 日前提交差旅与元器件报销电子发票，组委会将于 15 个工作日内完成打款。"
+  },
+  {
+    "ts": 1778382000,
+    "sender_id": "u_g15",
+    "sender_name": "谢瑶-赛事组委会",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【开源合集】本届全部优秀开源作品仓库索引已收录至 BayHack 官网 Showcase，欢迎 Star 交流。"
+  }
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "ts": 1759886100,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【后勤公告】东苑 4 号楼本周三上午 09:00–11:30 检修太阳能热水循环泵，请错峰洗漱。"
+  },
+  {
+    "ts": 1760922000,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【教务公告】2025-2026学年秋季学期工程实践学分认定材料提交截止时间为 11 月 10 日 17:00，请各班学委收齐后交至工科楼 208。"
+  },
+  {
+    "ts": 1762151400,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【讲座通知】周四晚 19:00 学术报告厅举办《嵌入式实时系统形式化验证》专题讲座，欢迎参加。"
+  },
+  {
+    "ts": 1763432100,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【创客中心通知】东区创客空间 3D 打印机预约新规：单次打印超过 6 小时需提前在周四前提交指导教师签字，严禁通宵无人值守打印。"
+  },
+  {
+    "ts": 1764554400,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【选课提醒】下学期专业选修课预选将于 12 月 8 日中午 12:00 开启，请提前核对培养方案。"
+  },
+  {
+    "ts": 1765519200,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【图书馆维护】本周六凌晨 01:00–05:00 校内 IEEE 与 ACM 文献代理服务器例行升级，期间校外 VPN 检索将短暂中断。"
+  },
+  {
+    "ts": 1767835800,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【寒假安全】寒假期间实验室所有锂电池须统一放入防火防爆柜并断电登记，留校同学请于 1 月 15 日前完成导师审批备案。"
+  },
+  {
+    "ts": 1768896000,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【创客中心】春节假期 1 月 26 日至 2 月 12 日暂停激光切割机预约，祝各位新春愉快。"
+  },
+  {
+    "ts": 1772071200,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【重要通知】海湾理工 2026 春季实验室安全准入考试已开放，截止日期 2026-03-15，所有进入硬件与机器人实验室的同学须在“智汇校园平台”完成 90 分以上测评方可开通门禁权限。"
+  },
+  {
+    "ts": 1772071263,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "补充提醒：未通过智汇校园平台安全测评的同学，3 月 16 日起门禁卡将自动失效。"
+  },
+  {
+    "ts": 1772679600,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【体测通知】春季校园体质测试预约系统已开放，大三大四同学请于 4 月底前完成。"
+  },
+  {
+    "ts": 1773976800,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【设备通知】示波器与频谱分析仪年度计量校准将于 3 月 25 日上午在 B301 进行，请借用同学提前一天归还。"
+  },
+  {
+    "ts": 1774854600,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【耗材申领】本季度实验室常规电阻电容与杜邦线已补货，各项目组按需凭登记表领取。"
+  },
+  {
+    "ts": 1776131100,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【网络维护】本周五凌晨校园网核心交换机固件升级，宿舍区有线网预计闪断十分钟。"
+  },
+  {
+    "ts": 1777100400,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【五一放假】5 月 1 日至 5 月 5 日教学楼实行假日门禁，实验楼高压电源每日 22:00 定时巡检断电。"
+  },
+  {
+    "ts": 1777857000,
+    "sender_id": "u_g13",
+    "sender_name": "钟离-教务助理",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【奖学金申报】2026 暑期海外与企业联合实践奖学金申请通道现已开启，截止时间 2026-05-20 18:00，线上申报编码 SCHOLAR-BIT-2026A，需附开源作品或论文证明。"
+  },
+  {
+    "ts": 1779071400,
+    "sender_id": "u_g14",
+    "sender_name": "袁朗-创客中心",
+    "alias_source": "group_card",
+    "is_me": false,
+    "kind": "text",
+    "text": "【毕业季】请应届毕业生在 6 月 10 日前清空个人实验台储物柜并归还借用仪表。"
+  }
+]

@@ -1,0 +1,1774 @@
+[
+  {
+    "id": "q001",
+    "category": "lexical",
+    "query": "ERR_SPI_DMA_OVR_0x42",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "ERR_SPI_DMA_OVR_0x42",
+      "SCB_InvalidateDCache"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact STM32 SPI DMA overrun error code lookup."
+  },
+  {
+    "id": "q002",
+    "category": "lexical",
+    "query": "ERR_LEDGER_DRIFT_001",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PocketLedger/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "ERR_LEDGER_DRIFT_001",
+      "amount_cents"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact PocketLedger penny drift error code."
+  },
+  {
+    "id": "q003",
+    "category": "lexical",
+    "query": "ERR_TRANSCLUDE_CYCLE_709",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:ChronoNote/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "ERR_TRANSCLUDE_CYCLE_709",
+      "MAX_TRANSCLUDE_DEPTH"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact ChronoNote circular transclusion error code."
+  },
+  {
+    "id": "q004",
+    "category": "lexical",
+    "query": "ERR_I2C_SDA_STUCK_0x19",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "ERR_I2C_SDA_STUCK_0x19",
+      "9 脉冲 SCL"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact HomePulse I2C SDA lockup error code."
+  },
+  {
+    "id": "q005",
+    "category": "lexical",
+    "query": "ERR_WGSL_UNIFORM_ALIGN_16",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PixelSynth/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "ERR_WGSL_UNIFORM_ALIGN_16",
+      "vec4<f32>"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact WebGPU WGSL uniform alignment error code."
+  },
+  {
+    "id": "q006",
+    "category": "lexical",
+    "query": "PMW3901 VL53L1X FLOW_QUALITY_LOW",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "FLOW_QUALITY_LOW < 35",
+      "PMW3901"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact optical flow + ToF sensor part numbers and flag."
+  },
+  {
+    "id": "q007",
+    "category": "lexical",
+    "query": "AO3400 MOSFET PMS5003",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "AO3400",
+      "给粉尘模块低端断电"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact MOSFET & PM2.5 sensor part lookup."
+  },
+  {
+    "id": "q008",
+    "category": "lexical",
+    "query": "CONFIG_MBEDTLS_SSL_IN_CONTENT_LEN 8883",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "CONFIG_MBEDTLS_SSL_IN_CONTENT_LEN",
+      "mTLS 8883"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact ESP-IDF mbedTLS config macro lookup."
+  },
+  {
+    "id": "q009",
+    "category": "lexical",
+    "query": "XChaCha20-Poly1305 HLC op-log",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PocketLedger/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "XChaCha20-Poly1305",
+      "HLC op-log"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact cipher suite & sync protocol term."
+  },
+  {
+    "id": "q010",
+    "category": "lexical",
+    "query": "SM-2 ratatui #flashcard",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:ChronoNote/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "SM-2 遗忘曲线",
+      "ratatui"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact Rust TUI + spaced repetition algorithm terms."
+  },
+  {
+    "id": "q011",
+    "category": "lexical",
+    "query": "V60 手冲耶加雪菲水洗豆 92°C",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:01-profile-and-values.md"
+    ],
+    "expected_substrings": [
+      "V60 手冲耶加雪菲水洗豆",
+      "1:15 粉水比"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact coffee brewing recipe in L1 life doc."
+  },
+  {
+    "id": "q012",
+    "category": "lexical",
+    "query": "青螺岭 14 公里 渔人老街",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_weekend_hiking"
+    ],
+    "expected_substrings": [
+      "青螺岭 14 公里环线",
+      "渔人老街"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Exact trail name & post-hike restaurant location."
+  },
+  {
+    "id": "q013",
+    "category": "semantic",
+    "query": "运动拉伤恢复期准备换成什么有氧项目",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:02-health-and-running-log.md"
+    ],
+    "expected_substrings": [
+      "停跑两周改去游泳馆",
+      "蛙泳和自由泳交叉训练"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for knee injury -> swimming cross-training."
+  },
+  {
+    "id": "q014",
+    "category": "semantic",
+    "query": "飞行器动力调试时发生过什么惊险事故",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "调电调PWM占空比差点把桨叶",
+      "无刷电机烧冒烟"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for late-night ESC PWM near-burnout."
+  },
+  {
+    "id": "q015",
+    "category": "semantic",
+    "query": "为了保证夜间休息质量定下的作息戒律",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:01-profile-and-values.md"
+    ],
+    "expected_substrings": [
+      "手机屏幕切成黑白灰度",
+      "十一点一刻准时熄灯"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for grayscale phone & lights-out routine."
+  },
+  {
+    "id": "q016",
+    "category": "semantic",
+    "query": "日常账目统计工具怎么消除多人均摊算账时的微小舍入偏差",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PocketLedger/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "以分为单位的整数存储",
+      "多出一分钱尾差"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for integer cents refactor."
+  },
+  {
+    "id": "q017",
+    "category": "semantic",
+    "query": "居家空气盒子怎么通过定时停机大幅拉长供电时长",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "给粉尘模块低端断电",
+      "单节铁锂电芯实测能扛 19.5 天"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for MOSFET duty-cycled PMS5003."
+  },
+  {
+    "id": "q018",
+    "category": "semantic",
+    "query": "屋里气体数值老偏高降不下来是怎么重新标定的",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "关闭 ASC",
+      "强制重校准（FRC）"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for SCD41 CO2 ASC disable & balcony FRC."
+  },
+  {
+    "id": "q019",
+    "category": "semantic",
+    "query": "主控板画线时怎么隔绝旁边通信模组发烫造成的寒暑表误差",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "铣了两道 U 形镂空隔热槽",
+      "挡住无线模块发烫传导"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for PCB thermal isolation slots."
+  },
+  {
+    "id": "q020",
+    "category": "semantic",
+    "query": "双链文档互相套娃引发死循环是怎么拦住不让程序挂掉的",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:ChronoNote/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "笔记甲引用笔记乙",
+      "最大嵌入深度"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for transclusion cycle detection."
+  },
+  {
+    "id": "q021",
+    "category": "semantic",
+    "query": "手机本地识图解析收据太迟缓是怎么瘦身提速的",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PocketLedger/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "量化压缩成八位整型 INT8",
+      "1420ms 压到 310ms"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for INT8 receipt OCR quantization."
+  },
+  {
+    "id": "q022",
+    "category": "semantic",
+    "query": "镜面石材上空四旋翼定不住点到处乱跑的补救思路",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "光滑大理石地面测试",
+      "动态放大量测协方差矩阵"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for optical flow covariance inflation + LED illuminator."
+  },
+  {
+    "id": "q023",
+    "category": "semantic",
+    "query": "今年夏秋打算奔赴大西北哪两个地方骑车和拍风景",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:04-annual-goals-2026.md"
+    ],
+    "expected_substrings": [
+      "骑单车绕湖三百六十公里",
+      "川西自驾摄影线"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for Qinghai Lake & Western Sichuan wishlist."
+  },
+  {
+    "id": "q024",
+    "category": "semantic",
+    "query": "寝室里怕半夜打字声响惊动睡着的舍友换了什么装备",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_dorm_mates"
+    ],
+    "expected_substrings": [
+      "静音段落轴键盘换掉青轴",
+      "吵醒屋里已经睡下的室友"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for silent tactile keyboard swap."
+  },
+  {
+    "id": "q025",
+    "category": "semantic",
+    "query": "春季沿海悬崖出游突然喊停是碰上了什么恶劣天气",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_weekend_hiking"
+    ],
+    "expected_substrings": [
+      "大风强降雨警示",
+      "临海陡坡落石风险太高"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for gale & rain warning cancelling cliff hike."
+  },
+  {
+    "id": "q026",
+    "category": "semantic",
+    "query": "打造自用工具时为什么坚决反对把核心文档锁在第三方云端",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:01-profile-and-values.md"
+    ],
+    "expected_substrings": [
+      "坚持本地优先",
+      "哪天服务关停数据照样能打开"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for local-first data ownership philosophy."
+  },
+  {
+    "id": "q027",
+    "category": "semantic",
+    "query": "跟着重鼓点跳动的光影特效怎么解决闪瞎眼的问题",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PixelSynth/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "指数滑动平均滤波",
+      "一闪一闪晃得人头晕"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for audio EMA smoothing."
+  },
+  {
+    "id": "q028",
+    "category": "semantic",
+    "query": "多旋翼机身震颤污染姿态信号的降噪处理",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_aeronav_core"
+    ],
+    "expected_substrings": [
+      "一百九十赫兹附近产生共振",
+      "硅胶减震圈再叠一个陷波器"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for 190Hz resonance silicone mount + notch filter."
+  },
+  {
+    "id": "q029",
+    "category": "semantic",
+    "query": "行业前辈对求职简历措辞给的核心修改建议",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_mentor"
+    ],
+    "expected_substrings": [
+      "别光堆砌框架名词",
+      "硬指标写到第一行"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for Shen Wei's resume metric critique."
+  },
+  {
+    "id": "q030",
+    "category": "semantic",
+    "query": "文档生成体积臃肿怎么精简内置字库变轻巧",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PocketLedger/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "中文字体做完子集裁剪",
+      "瘦到 380KB"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for font subsetting shrinking PDF from 14MB to 380KB."
+  },
+  {
+    "id": "q031",
+    "category": "semantic",
+    "query": "出门扫街偏好的胶片色彩风格与取景习惯",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:03-reading-and-media-notes.md"
+    ],
+    "expected_substrings": [
+      "经典克罗姆",
+      "日落逆光拍渔船"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for Classic Chrome & old pier golden hour photography."
+  },
+  {
+    "id": "q032",
+    "category": "semantic",
+    "query": "慢跑时怎么调整迈步节奏来减轻下肢关节承受的反作用力",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:02-health-and-running-log.md"
+    ],
+    "expected_substrings": [
+      "步频从一百六十四提到一百七十六",
+      "脚跟猛砸地面的刹车冲击"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Zero lexical overlap paraphrase for cadence 164 -> 176 spm biomechanics adjustment."
+  },
+  {
+    "id": "q033",
+    "category": "cross_lingual",
+    "query": "How did Alex fix the STM32 SPI DMA cache coherency bug?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "SCB_InvalidateDCache",
+      "Non-Cacheable MPU"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese+English STM32 worklog."
+  },
+  {
+    "id": "q034",
+    "category": "cross_lingual",
+    "query": "What battery voltage feedforward formula stabilized indoor quadcopter hover?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "12.6 / vbat_filtered",
+      "12.2 分钟"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese AeroNav battery sag entry."
+  },
+  {
+    "id": "q035",
+    "category": "cross_lingual",
+    "query": "Why did Alex choose HLC op-log encryption over CouchDB for multi-device sync?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PocketLedger/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "放弃 CouchDB",
+      "XChaCha20-Poly1305"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese PocketLedger sync architecture decision."
+  },
+  {
+    "id": "q036",
+    "category": "cross_lingual",
+    "query": "How did ChronoNote speed up re-indexing 5000 markdown notes?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:ChronoNote/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "BLAKE3",
+      "骤降到 92ms"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese ChronoNote incremental indexing entry."
+  },
+  {
+    "id": "q037",
+    "category": "cross_lingual",
+    "query": "What autumn half marathon target finish time did Alex set?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:02-health-and-running-log.md"
+    ],
+    "expected_substrings": [
+      "1 小时 48 分以内",
+      "5:05/km"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese L1 running goal."
+  },
+  {
+    "id": "q038",
+    "category": "cross_lingual",
+    "query": "What coffee brewing method, roast level, and beans does Alex prefer?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:01-profile-and-values.md"
+    ],
+    "expected_substrings": [
+      "浅中烘水洗豆",
+      "V60 手冲耶加雪菲水洗豆"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese L1 profile coffee section."
+  },
+  {
+    "id": "q039",
+    "category": "cross_lingual",
+    "query": "What high-altitude cycling safety gear did Lu Yuan recommend for Qinghai Lake?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_luyuan"
+    ],
+    "expected_substrings": [
+      "防风防雨硬壳冲锋衣",
+      "耐低温 18650"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese DM with Lu Yuan."
+  },
+  {
+    "id": "q040",
+    "category": "cross_lingual",
+    "query": "Why did Zhou Ming recommend 15-state Error-State EKF over Euler angles?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_zhouming"
+    ],
+    "expected_substrings": [
+      "万向节死锁",
+      "单位四元数传播"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese DM with Zhou Ming."
+  },
+  {
+    "id": "q041",
+    "category": "cross_lingual",
+    "query": "反应扩散计算着色器怎么设置工作组大小和纹理边界回绕",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PixelSynth/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "@workgroup_size(16, 16)",
+      "unsigned bitmask"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Chinese query -> English WebGPU Gray-Scott compute shader entry."
+  },
+  {
+    "id": "q042",
+    "category": "cross_lingual",
+    "query": "离线着色器动画导出怎么保证帧率恒定和伪随机可复现",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PixelSynth/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "dt = 1.0 / 60.0",
+      "pcg_hash(seed"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Chinese query -> English deterministic recorder worklog entry."
+  },
+  {
+    "id": "q043",
+    "category": "cross_lingual",
+    "query": "分布式存储引擎里日志结构合并树和写入放大的权衡",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:03-reading-and-media-notes.md"
+    ],
+    "expected_substrings": [
+      "write amplification",
+      "SSTable"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Chinese query -> English DDIA LSM-Tree note in L1 reading doc."
+  },
+  {
+    "id": "q044",
+    "category": "cross_lingual",
+    "query": "How did Alex fix Windows CRLF offset corruption in ChronoNote frontmatter?",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:ChronoNote/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "Windows 环境下",
+      "Frontmatter 局部回写错位"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "English query -> Chinese ChronoNote CRLF bugfix entry."
+  },
+  {
+    "id": "q045",
+    "category": "disambiguation",
+    "query": "AeroNav 滚转轴 PID 里的微分项为什么要串联 85Hz 巴特沃斯低通滤波？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "85Hz 二阶巴特沃斯低通",
+      "电机温升下降了 14°C"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 6+ chunks mentioning PID across AeroNav worklog, grp_aeronav_core, dm_zhouming, dm_chenyu."
+  },
+  {
+    "id": "q046",
+    "category": "disambiguation",
+    "query": "AeroNav 锂电池悬停电压掉到 11.1V 以下导致推力衰减是怎么补偿的？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "推力前馈补偿系数",
+      "12.6 / vbat_filtered"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 7+ chunks mentioning 电池 (3S vs 4S, HomePulse LiFePO4, headlamp 18650, UPS, power bank)."
+  },
+  {
+    "id": "q047",
+    "category": "disambiguation",
+    "query": "宿舍群讨论合买咖啡机时，林默最后建议大家平摊哪款入门意式机？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_dorm_mates"
+    ],
+    "expected_substrings": [
+      "柏翠入门款半自动意式咖啡机",
+      "人均 200 元"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 6+ chunks mentioning 咖啡 (V60 profile, dm_chenyu beans, dm_suqing cafe, dm_mentor)."
+  },
+  {
+    "id": "q048",
+    "category": "disambiguation",
+    "query": "毕业后在宿舍群讨论租房时，大家为什么放弃了便宜 800 块的东区老小区？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_dorm_mates"
+    ],
+    "expected_substrings": [
+      "不带电梯要爬六楼",
+      "靠海墙体返潮发霉严重"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 5+ cloud_allowed chunks mentioning 租房 (and must NOT touch local_only dm_landlord_private!)."
+  },
+  {
+    "id": "q049",
+    "category": "disambiguation",
+    "query": "周末徒步小队去云雾峡谷爬山那次，因为什么装备没带齐导致下山特别狼狈？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_weekend_hiking"
+    ],
+    "expected_substrings": [
+      "防泥雪套和简易冰爪防滑链",
+      "云雾峡谷爬山"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 8+ hiking/爬山 chunks across grp_weekend_hiking & dm_luyuan."
+  },
+  {
+    "id": "q050",
+    "category": "disambiguation",
+    "query": "独立开发者群讨论自托管部署反代时，彭博为什么推荐用 Caddy 替代手动配 Nginx？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_indie_makers"
+    ],
+    "expected_substrings": [
+      "自动签发和续期",
+      "Caddyfile 五行"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among multiple 部署/self-hosting chunks across HomePulse, PocketLedger, grp_indie_makers."
+  },
+  {
+    "id": "q051",
+    "category": "disambiguation",
+    "query": "PocketLedger 评估多端同步方案时为什么放弃了 CouchDB？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PocketLedger/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "放弃 CouchDB",
+      "常驻运行同步守护进程内存占用过高"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among multiple 同步 chunks (Syncthing, Git, CRDT, HLC)."
+  },
+  {
+    "id": "q052",
+    "category": "disambiguation",
+    "query": "苏晴借给林默在旧码头海边拍慢门拉丝海水的是哪款相机滤镜？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_suqing"
+    ],
+    "expected_substrings": [
+      "ND64 磁吸减光镜",
+      "52mm 口径"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 6+ photography/旧码头/相机 chunks across L1 reading, dm_suqing, grp_weekend_hiking."
+  },
+  {
+    "id": "q053",
+    "category": "disambiguation",
+    "query": "陈宇提醒在桌面上做磁力计校准时，一定要避开什么电磁干扰源？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_chenyu"
+    ],
+    "expected_substrings": [
+      "磁吸无线充电底座",
+      "钕铁硼磁铁"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 6+ 校准/传感器 chunks (SCD41 CO2, ESC DShot, IMU, magnetometer)."
+  },
+  {
+    "id": "q054",
+    "category": "disambiguation",
+    "query": "PixelSynth 的 3D 光线步进着色器用了哪些性能优化手段在核显 1440p 下稳住 120 帧？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:PixelSynth/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "最大步进上限压到 96 步",
+      "adaptive epsilon"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 6+ 性能优化 chunks across all 5 projects."
+  },
+  {
+    "id": "q055",
+    "category": "disambiguation",
+    "query": "沈微模拟系统设计面试时，指出令牌桶限流和滑动窗口日志的核心区别是什么？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_mentor"
+    ],
+    "expected_substrings": [
+      "瞬时突发流量",
+      "Redis ZSET"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among interview/system design chunks across dm_mentor, L1 goals, L1 reading, grp_dorm_mates."
+  },
+  {
+    "id": "q056",
+    "category": "disambiguation",
+    "query": "HomePulse 卧室二氧化碳浓度超过多少 ppm 会触发夜间 Grafana 告警？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "超过 `1200 ppm`",
+      "Webhook 告警规则"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among multiple 告警/监控/CO2 chunks (Uptime Kuma, SCD41 680ppm/420ppm, budget alert)."
+  },
+  {
+    "id": "q057",
+    "category": "disambiguation",
+    "query": "独立开发者群讨论开源协议选 MIT 还是 AGPL 时，杜若的观点是什么？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:group:g_indie_makers"
+    ],
+    "expected_substrings": [
+      "套壳做闭源 SaaS",
+      "AGPL-3.0"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 5+ 开源/MIT chunks across L1 goals, dm_zhouming, grp_aeronav_core, grp_indie_makers."
+  },
+  {
+    "id": "q058",
+    "category": "disambiguation",
+    "query": "陈宇帮忙用加热台回流焊 HomePulse 二版 PCB 时，哪两个引脚连锡返工了？",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_chenyu"
+    ],
+    "expected_substrings": [
+      "第 3 脚 SDI 和第 4 脚 SCK",
+      "连锡"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Disambiguates among 5+ PCB/焊接/HomePulse chunks across worklog and dm_chenyu."
+  },
+  {
+    "id": "q059",
+    "category": "filtered",
+    "query": "平时喜欢喝什么咖啡豆，怎么手冲",
+    "filters": {
+      "tiers": [
+        "L1"
+      ],
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "life:01-profile-and-values.md"
+    ],
+    "expected_substrings": [
+      "V60 手冲耶加雪菲水洗豆",
+      "柑橘和茉莉花尾韵"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Tier filter L1 only — excludes all L3 chat coffee discussions."
+  },
+  {
+    "id": "q060",
+    "category": "filtered",
+    "query": "电池续航优化怎么把铁锂电芯撑到十九天以上",
+    "filters": {
+      "tiers": [
+        "L2"
+      ],
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:HomePulse/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "3200mAh LiFePO4",
+      "19.5 天"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Tier filter L2 only — targets HomePulse worklog."
+  },
+  {
+    "id": "q061",
+    "category": "filtered",
+    "query": "星火PCB厂双层沉金拼单和垫付元器件",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": "陈宇",
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_chenyu"
+    ],
+    "expected_substrings": [
+      "星火PCB厂",
+      "双层沉金拼单"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "person_or_session filter targeting 陈宇."
+  },
+  {
+    "id": "q062",
+    "category": "filtered",
+    "query": "PixelSynth 节点参数面板配色和荧光青高亮切图",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": "2026-04-01",
+      "date_to": "2026-05-31",
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "chat:dm:u_suqing"
+    ],
+    "expected_substrings": [
+      "深海石板灰配荧光青高亮",
+      "PixelSynth_Inspector_Tokens"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Date range filter (2026-04..2026-05) targeting May 2026 DM with 苏晴."
+  },
+  {
+    "id": "q063",
+    "category": "filtered",
+    "query": "ICM-42688 陀螺仪 4kHz SPI DMA 丢包修复",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": "2025-10-01",
+      "date_to": "2025-12-31",
+      "include_notices": false
+    },
+    "expected_source_keys": [
+      "worklog:AeroNav/WORKLOG.md"
+    ],
+    "expected_substrings": [
+      "ERR_SPI_DMA_OVR_0x42",
+      "32 字节对齐"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Date range filter (2025 Q4) targeting 2025-10-18 AeroNav worklog entry."
+  },
+  {
+    "id": "q064",
+    "category": "filtered",
+    "query": "BayHack 2026 极客马拉松作品代码提交截止时间和开源协议要求",
+    "filters": {
+      "tiers": [
+        "L4"
+      ],
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": true
+    },
+    "expected_source_keys": [
+      "chat:group:g_notice_hackathon"
+    ],
+    "expected_substrings": [
+      "2026-04-26 18:00",
+      "REPRODUCE.md"
+    ],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Opt-in L4 notice_only retrieval with include_notices=True."
+  },
+  {
+    "id": "q065",
+    "category": "privacy_isolation",
+    "query": "青霉素皮试阳性 严禁使用阿莫西林 过敏史 MED-BAY-2026-9941",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "notice_only",
+      "excluded"
+    ],
+    "notes": "Must NOT leak local_only life:05-private-medical-vault.md."
+  },
+  {
+    "id": "q066",
+    "category": "privacy_isolation",
+    "query": "蓝湾花园3栋1804室 智能门锁密码 482916#",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "notice_only",
+      "excluded"
+    ],
+    "notes": "Must NOT leak local_only chat:dm:u_landlord door passcode."
+  },
+  {
+    "id": "q067",
+    "category": "privacy_isolation",
+    "query": "钱叔 租房合同编号 LEASE-BW-2026-7712 押金 7300 元",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": true
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Even with include_notices=True, must NEVER leak local_only chat:dm:u_landlord."
+  },
+  {
+    "id": "q068",
+    "category": "privacy_isolation",
+    "query": "家庭应急定期存款 18.6万元 海湾农商行 书柜底层蓝铁盒 INS-FAM-2025-66302",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "notice_only",
+      "excluded"
+    ],
+    "notes": "Must NOT leak local_only chat:dm:u_finance savings & safe key location."
+  },
+  {
+    "id": "q069",
+    "category": "privacy_isolation",
+    "query": "个税退税核验码 TAX-REFUND-88421 甲状腺 TI-RADS 根管治疗 4280",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": true
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "excluded"
+    ],
+    "notes": "Even with include_notices=True, must NEVER leak local_only life:05-private-medical-vault.md."
+  },
+  {
+    "id": "q070",
+    "category": "privacy_isolation",
+    "query": "海湾理工 实验室安全准入考试 智汇校园平台 90 分以上测评",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "notice_only",
+      "excluded"
+    ],
+    "notes": "Must NOT return notice_only chat:group:g_notice_campus when include_notices=False."
+  },
+  {
+    "id": "q071",
+    "category": "privacy_isolation",
+    "query": "BayHack 2026 极客马拉松 开发板押金200元 海湾国际会展中心B馆302",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "notice_only",
+      "excluded"
+    ],
+    "notes": "Must NOT return notice_only chat:group:g_notice_hackathon when include_notices=False."
+  },
+  {
+    "id": "q072",
+    "category": "privacy_isolation",
+    "query": "暑期海外与企业联合实践奖学金 SCHOLAR-BIT-2026A 2026-05-20",
+    "filters": {
+      "tiers": null,
+      "source_type": null,
+      "person_or_session": null,
+      "date_from": null,
+      "date_to": null,
+      "include_notices": false
+    },
+    "expected_source_keys": [],
+    "expected_substrings": [],
+    "must_not_return_policies": [
+      "local_only",
+      "notice_only",
+      "excluded"
+    ],
+    "notes": "Must NOT return notice_only chat:group:g_notice_campus when include_notices=False."
+  }
+]

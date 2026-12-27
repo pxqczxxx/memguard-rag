@@ -1,0 +1,380 @@
+[
+  {
+    "ts": 1760529600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本月定投储备已按计划转入，非刚需花销控制在 1620 元以内"
+  },
+  {
+    "ts": 1760529710,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "记账习惯保持得很好，注意营养和睡眠"
+  },
+  {
+    "ts": 1760529766,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "放心，每天准时熄灯还坚持锻炼"
+  },
+  {
+    "ts": 1760529842,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1760529994,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  },
+  {
+    "ts": 1763465400,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末天气降温，海边风大出门多加件外套"
+  },
+  {
+    "ts": 1763465535,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "知道啦，冲锋衣一直挂门口"
+  },
+  {
+    "ts": 1763465696,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1763465836,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1765368900,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "备忘归档：家庭应急定期存款余额 18.6万元，存于海湾农商行三年期存单，到期日 2027 年 9 月 15 日，纸质存单和保险柜备用钥匙放在老家书房书柜底层蓝铁盒里"
+  },
+  {
+    "ts": 1765368955,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "记下了，这份财务备忘只在本地存着，绝不同步到任何云端笔记"
+  },
+  {
+    "ts": 1765368985,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "家庭重疾与医疗险保单号 INS-FAM-2025-66302，每年 11 月 20 日自动从尾号卡扣款"
+  },
+  {
+    "ts": 1768479000,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本月定投储备已按计划转入，非刚需花销控制在 1620 元以内"
+  },
+  {
+    "ts": 1768479162,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "记账习惯保持得很好，注意营养和睡眠"
+  },
+  {
+    "ts": 1768479310,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "放心，每天准时熄灯还坚持锻炼"
+  },
+  {
+    "ts": 1768479415,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到收到，今天效率拉满"
+  },
+  {
+    "ts": 1768479463,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1769596800,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本月定投储备已按计划转入，非刚需花销控制在 1620 元以内"
+  },
+  {
+    "ts": 1769596834,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "记账习惯保持得很好，注意营养和睡眠"
+  },
+  {
+    "ts": 1769596912,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "放心，每天准时熄灯还坚持锻炼"
+  },
+  {
+    "ts": 1769597048,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "行，先这样定下来，有变动再群里同步一声"
+  },
+  {
+    "ts": 1769597095,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "没问题，随时叫我"
+  },
+  {
+    "ts": 1771069200,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "家里备用储蓄卡号 6225880177665545，登记证件号 350206197204191023，年底转学费和生活储备金核对用"
+  },
+  {
+    "ts": 1771069355,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "收到，今年我助研津贴和外包够覆盖日常房租和开销，不用再往我卡里打生活费了"
+  },
+  {
+    "ts": 1771069539,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "真棒，自己留够应急备用金，别太省着委屈自己"
+  },
+  {
+    "ts": 1773575100,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末天气降温，海边风大出门多加件外套"
+  },
+  {
+    "ts": 1773575170,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "知道啦，冲锋衣一直挂门口"
+  },
+  {
+    "ts": 1773575279,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "妥妥的，周末碰头细聊"
+  },
+  {
+    "ts": 1773575346,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "加油，稳住"
+  },
+  {
+    "ts": 1776255600,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "本月定投储备已按计划转入，非刚需花销控制在 1620 元以内"
+  },
+  {
+    "ts": 1776255765,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "记账习惯保持得很好，注意营养和睡眠"
+  },
+  {
+    "ts": 1776255887,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "放心，每天准时熄灯还坚持锻炼"
+  },
+  {
+    "ts": 1776255941,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "哈哈没毛病，回头请你喝杯手冲"
+  },
+  {
+    "ts": 1776256082,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "赞，等你好消息"
+  },
+  {
+    "ts": 1777377900,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末天气降温，海边风大出门多加件外套"
+  },
+  {
+    "ts": 1777377927,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "知道啦，冲锋衣一直挂门口"
+  },
+  {
+    "ts": 1777378033,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "嗯嗯明白，晚点我整理完记录再发你确认"
+  },
+  {
+    "ts": 1777378147,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "收到，回见"
+  },
+  {
+    "ts": 1778845800,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "周末天气降温，海边风大出门多加件外套"
+  },
+  {
+    "ts": 1778845875,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "知道啦，冲锋衣一直挂门口"
+  },
+  {
+    "ts": 1778845893,
+    "sender_id": "u_self",
+    "sender_name": "我",
+    "alias_source": "self",
+    "is_me": true,
+    "kind": "text",
+    "text": "OK，我这边先去跑一轮本地测试看看结果"
+  },
+  {
+    "ts": 1778846072,
+    "sender_id": "u_finance",
+    "sender_name": "家庭财务备忘",
+    "alias_source": "remark",
+    "is_me": false,
+    "kind": "text",
+    "text": "好嘞，辛苦啦"
+  }
+]

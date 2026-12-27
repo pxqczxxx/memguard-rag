@@ -1,0 +1,701 @@
+{
+  "version": "1.0",
+  "description": "100% synthetic clean-room PII redaction precision/recall benchmark for MemGuard-RAG",
+  "true_positives": [
+    {
+      "id": "tp_id_01",
+      "category": "china_id",
+      "text": "办理户外保险实名登记，证件号 350203199908141008，户籍海湾市。",
+      "sensitive_tokens": [
+        "350203199908141008"
+      ]
+    },
+    {
+      "id": "tp_id_02",
+      "category": "china_id",
+      "text": "民宿前台登记尾号带大写X：35020319980522103X",
+      "sensitive_tokens": [
+        "35020319980522103X"
+      ]
+    },
+    {
+      "id": "tp_id_03",
+      "category": "china_id",
+      "text": "系统导出小写校验位身份证 31010419971103101x 请核验",
+      "sensitive_tokens": [
+        "31010419971103101x"
+      ]
+    },
+    {
+      "id": "tp_id_04",
+      "category": "china_id",
+      "text": "我的身份证号是440305199603191012麻烦帮我顺手填一下入园预约表",
+      "sensitive_tokens": [
+        "440305199603191012"
+      ]
+    },
+    {
+      "id": "tp_id_05",
+      "category": "china_id",
+      "text": "空格分组写法（6-8-4）：330106 19950725 1054",
+      "sensitive_tokens": [
+        "330106 19950725 1054"
+      ]
+    },
+    {
+      "id": "tp_id_06",
+      "category": "china_id",
+      "text": "连字符分组身份证：110108-19941211-100X，用于机票预订。",
+      "sensitive_tokens": [
+        "110108-19941211-100X"
+      ]
+    },
+    {
+      "id": "tp_id_07",
+      "category": "china_id",
+      "text": "同行两人投保信息：林默 320102199901151046，陆远 32010220000908102X。",
+      "sensitive_tokens": [
+        "320102199901151046",
+        "32010220000908102X"
+      ]
+    },
+    {
+      "id": "tp_id_08",
+      "category": "china_id",
+      "text": "{\"member\":\"Alex\",\"id_card\":\"510107199804271043\",\"verified\":true}",
+      "sensitive_tokens": [
+        "510107199804271043"
+      ]
+    },
+    {
+      "id": "tp_id_09",
+      "category": "china_id",
+      "text": "| 队员 | 证件号 | 备注 |\n| --- | --- | --- |\n| 陈宇 | 420106199706301079 | 领队 |",
+      "sensitive_tokens": [
+        "420106199706301079"
+      ]
+    },
+    {
+      "id": "tp_id_10",
+      "category": "china_id",
+      "text": "2002年出生实习生入职备案号 350206200210041085。",
+      "sensitive_tokens": [
+        "350206200210041085"
+      ]
+    },
+    {
+      "id": "tp_id_11",
+      "category": "china_id",
+      "text": "家属紧急保单登记号 350206197402181061 存本地备忘。",
+      "sensitive_tokens": [
+        "350206197402181061"
+      ]
+    },
+    {
+      "id": "tp_id_12",
+      "category": "china_id",
+      "text": "证件号：31011519890821106X，请确认无误后再提交。",
+      "sensitive_tokens": [
+        "31011519890821106X"
+      ]
+    },
+    {
+      "id": "tp_phone_01",
+      "category": "china_mobile",
+      "text": "快递员到了打我手机 13845129087 放东苑门卫室。",
+      "sensitive_tokens": [
+        "13845129087"
+      ]
+    },
+    {
+      "id": "tp_phone_02",
+      "category": "china_mobile",
+      "text": "顺丰到了打15066318829放楼下快递柜就行谢谢",
+      "sensitive_tokens": [
+        "15066318829"
+      ]
+    },
+    {
+      "id": "tp_phone_03",
+      "category": "china_mobile",
+      "text": "新号段测试：主号 17712345678，副卡 19987654321。",
+      "sensitive_tokens": [
+        "17712345678",
+        "19987654321"
+      ]
+    },
+    {
+      "id": "tp_phone_04",
+      "category": "china_mobile",
+      "text": "物联语音卡号 14799887766 和工作号 16622334455。",
+      "sensitive_tokens": [
+        "14799887766",
+        "16622334455"
+      ]
+    },
+    {
+      "id": "tp_phone_05",
+      "category": "china_mobile",
+      "text": "收件人联系方式：138-1234-5678（工作日白天方便接听）",
+      "sensitive_tokens": [
+        "138-1234-5678"
+      ]
+    },
+    {
+      "id": "tp_phone_06",
+      "category": "china_mobile",
+      "text": "户外保险紧急联系人 139 8765 4321，备注陈宇。",
+      "sensitive_tokens": [
+        "139 8765 4321"
+      ]
+    },
+    {
+      "id": "tp_phone_07",
+      "category": "china_mobile",
+      "text": "国际格式手机号：+86 15012345678，请发短信确认。",
+      "sensitive_tokens": [
+        "+86 15012345678"
+      ]
+    },
+    {
+      "id": "tp_phone_08",
+      "category": "china_mobile",
+      "text": "带国家码连字符格式：+86-186-0000-1111，实验楼门口签收。",
+      "sensitive_tokens": [
+        "+86-186-0000-1111"
+      ]
+    },
+    {
+      "id": "tp_phone_09",
+      "category": "china_mobile",
+      "text": "紧贴国家码格式 +8617398765432 短信验证码接收。",
+      "sensitive_tokens": [
+        "+8617398765432"
+      ]
+    },
+    {
+      "id": "tp_phone_10",
+      "category": "china_mobile",
+      "text": "带国家码空格分组：+86 188 2233 4455，民宿老板电话。",
+      "sensitive_tokens": [
+        "+86 188 2233 4455"
+      ]
+    },
+    {
+      "id": "tp_phone_11",
+      "category": "china_mobile",
+      "text": "拼车接龙主联系13511223344，备用联系189-5566-7788，早上七点发车。",
+      "sensitive_tokens": [
+        "13511223344",
+        "189-5566-7788"
+      ]
+    },
+    {
+      "id": "tp_phone_12",
+      "category": "china_mobile",
+      "text": "{\"contact_name\":\"苏晴\",\"phone\":\"19144556677\",\"city\":\"海湾市\"}",
+      "sensitive_tokens": [
+        "19144556677"
+      ]
+    },
+    {
+      "id": "tp_card_01",
+      "category": "bank_card",
+      "text": "报销打款银联储蓄卡号 6222020200123456788，开户行海湾支行。",
+      "sensitive_tokens": [
+        "6222020200123456788"
+      ]
+    },
+    {
+      "id": "tp_card_02",
+      "category": "bank_card",
+      "text": "16位银联卡号：6228480400991128，用于结算元器件垫付款。",
+      "sensitive_tokens": [
+        "6228480400991128"
+      ]
+    },
+    {
+      "id": "tp_card_03",
+      "category": "bank_card",
+      "text": "空格分组银联卡 6222 0219 0088 4321 092，户名陈宇。",
+      "sensitive_tokens": [
+        "6222 0219 0088 4321 092"
+      ]
+    },
+    {
+      "id": "tp_card_04",
+      "category": "bank_card",
+      "text": "连字符分组16位银联卡 6225-8801-2345-6783 请核对尾号。",
+      "sensitive_tokens": [
+        "6225-8801-2345-6783"
+      ]
+    },
+    {
+      "id": "tp_card_05",
+      "category": "bank_card",
+      "text": "连字符分组19位银联卡 6222-0805-0033-4455-660 已绑定自动扣款。",
+      "sensitive_tokens": [
+        "6222-0805-0033-4455-660"
+      ]
+    },
+    {
+      "id": "tp_card_06",
+      "category": "bank_card",
+      "text": "紧贴中文语境转账卡号6217001920045678903户名林默别转错了",
+      "sensitive_tokens": [
+        "6217001920045678903"
+      ]
+    },
+    {
+      "id": "tp_card_07",
+      "category": "bank_card",
+      "text": "扣款测试 Visa 卡号 4532890123456785，月限额 20 美元。",
+      "sensitive_tokens": [
+        "4532890123456785"
+      ]
+    },
+    {
+      "id": "tp_card_08",
+      "category": "bank_card",
+      "text": "Visa space-grouped test card: 4111 2222 3333 4448 (exp 09/28).",
+      "sensitive_tokens": [
+        "4111 2222 3333 4448"
+      ]
+    },
+    {
+      "id": "tp_card_09",
+      "category": "bank_card",
+      "text": "MasterCard contiguous synthetic card 5123456789012346 for sandbox billing.",
+      "sensitive_tokens": [
+        "5123456789012346"
+      ]
+    },
+    {
+      "id": "tp_card_10",
+      "category": "bank_card",
+      "text": "MasterCard hyphen-grouped card: 5512-3456-7890-1231 on receipt.",
+      "sensitive_tokens": [
+        "5512-3456-7890-1231"
+      ]
+    },
+    {
+      "id": "tp_card_11",
+      "category": "bank_card",
+      "text": "Amex-prefix 16-digit Luhn synthetic card: 3412345678901237 in export log.",
+      "sensitive_tokens": [
+        "3412345678901237"
+      ]
+    },
+    {
+      "id": "tp_card_12",
+      "category": "bank_card",
+      "text": "Amex-prefix spaced 16-digit card 3714 4963 5398 4314 for cloud test.",
+      "sensitive_tokens": [
+        "3714 4963 5398 4314"
+      ]
+    },
+    {
+      "id": "tp_card_13",
+      "category": "bank_card",
+      "text": "17位银联储蓄卡号 62260901234567893，用于房租定额转账。",
+      "sensitive_tokens": [
+        "62260901234567893"
+      ]
+    },
+    {
+      "id": "tp_card_14",
+      "category": "bank_card",
+      "text": "常用两张卡：国内储蓄 6222600987654321013，海外VPS续费 4916123456789010。",
+      "sensitive_tokens": [
+        "6222600987654321013",
+        "4916123456789010"
+      ]
+    },
+    {
+      "id": "tp_secret_01",
+      "category": "api_secret",
+      "text": "临时调试脚本里的密钥 sk-SynthOpenAIKey1234567890abcdefghij1234 忘记删了。",
+      "sensitive_tokens": [
+        "sk-SynthOpenAIKey1234567890abcdefghij1234"
+      ]
+    },
+    {
+      "id": "tp_secret_02",
+      "category": "api_secret",
+      "text": "OPENAI_API_KEY=sk-proj-TestSynth99887766554433221100AABBCCDDeeff",
+      "sensitive_tokens": [
+        "sk-proj-TestSynth99887766554433221100AABBCCDDeeff"
+      ]
+    },
+    {
+      "id": "tp_secret_03",
+      "category": "api_secret",
+      "text": "ANTHROPIC_API_KEY=sk-ant-api03-SynthTestToken9876543210abcdefghijklmnop",
+      "sensitive_tokens": [
+        "sk-ant-api03-SynthTestToken9876543210abcdefghijklmnop"
+      ]
+    },
+    {
+      "id": "tp_secret_04",
+      "category": "api_secret",
+      "text": "GitHub Actions 调试贴出来的 PAT：ghp_SynthTestToken1234567890abcdefghij",
+      "sensitive_tokens": [
+        "ghp_SynthTestToken1234567890abcdefghij"
+      ]
+    },
+    {
+      "id": "tp_secret_05",
+      "category": "api_secret",
+      "text": "Fine-grained token: github_pat_11SYNTH0A0123456789abc_DEFGHIJKLMNOPQRSTUVWXYZ0123456789abcdef",
+      "sensitive_tokens": [
+        "github_pat_11SYNTH0A0123456789abc_DEFGHIJKLMNOPQRSTUVWXYZ0123456789abcdef"
+      ]
+    },
+    {
+      "id": "tp_secret_06",
+      "category": "api_secret",
+      "text": "GEMINI_API_KEY=AIzaSySynthTestKey0123456789abcdefghijk",
+      "sensitive_tokens": [
+        "AIzaSySynthTestKey0123456789abcdefghijk"
+      ]
+    },
+    {
+      "id": "tp_secret_07",
+      "category": "api_secret",
+      "text": "AWS_ACCESS_KEY_ID=AKIASYNTH1234567890A (old sandbox bucket)",
+      "sensitive_tokens": [
+        "AKIASYNTH1234567890A"
+      ]
+    },
+    {
+      "id": "tp_secret_08",
+      "category": "api_secret",
+      "text": "OPENAI_API_KEY=sk-SynthMultiOne11223344556677889900aabb\nGOOGLE_API_KEY=AIzaSySynthMultiTwo9876543210zyxwvutsrq",
+      "sensitive_tokens": [
+        "sk-SynthMultiOne11223344556677889900aabb",
+        "AIzaSySynthMultiTwo9876543210zyxwvutsrq"
+      ]
+    },
+    {
+      "id": "tp_secret_09",
+      "category": "api_secret",
+      "text": "curl -H \"Authorization: Bearer sk-aeronav-test9876543210abcdef123456\" https://api.example.invalid/v1/models",
+      "sensitive_tokens": [
+        "sk-aeronav-test9876543210abcdef123456"
+      ]
+    },
+    {
+      "id": "tp_secret_10",
+      "category": "api_secret",
+      "text": "ci:\n  github_token: \"ghp_YamlConfigSecret0987654321zyxwvutsrq\"\n  dry_run: true",
+      "sensitive_tokens": [
+        "ghp_YamlConfigSecret0987654321zyxwvutsrq"
+      ]
+    }
+  ],
+  "false_positive_traps": [
+    {
+      "id": "fp_ts_01",
+      "category": "timestamp",
+      "text": "消息秒级时间戳 ts=1766560000，对应 2025 年底归档批次。",
+      "must_preserve": [
+        "1766560000"
+      ]
+    },
+    {
+      "id": "fp_ts_02",
+      "category": "timestamp",
+      "text": "毫秒级事件戳 created_at_ms=1766560000123，不可误伤为手机号或卡号。",
+      "must_preserve": [
+        "1766560000123"
+      ]
+    },
+    {
+      "id": "fp_ts_03",
+      "category": "timestamp",
+      "text": "{\"start_ts\": 1743465600, \"end_ts_ms\": 1775001600999}",
+      "must_preserve": [
+        "1743465600",
+        "1775001600999"
+      ]
+    },
+    {
+      "id": "fp_uid_01",
+      "category": "chat_uid",
+      "text": "群成员老陈的 9 位数字 UID 是 714258963，属于公开会话元数据。",
+      "must_preserve": [
+        "714258963"
+      ]
+    },
+    {
+      "id": "fp_uid_02",
+      "category": "chat_uid",
+      "text": "10 位会话账号 2901234567 与群号 1098765432 不应被脱敏。",
+      "must_preserve": [
+        "2901234567",
+        "1098765432"
+      ]
+    },
+    {
+      "id": "fp_uid_03",
+      "category": "chat_uid",
+      "text": "8 位设备出厂编号 10987654，硬件批次 rev2。",
+      "must_preserve": [
+        "10987654"
+      ]
+    },
+    {
+      "id": "fp_order_01",
+      "category": "non_luhn_serial",
+      "text": "16位非Luhn商城订单号 6222020200123451，校验位刻意不通过 Luhn。",
+      "must_preserve": [
+        "6222020200123451"
+      ]
+    },
+    {
+      "id": "fp_order_02",
+      "category": "non_luhn_serial",
+      "text": "18位非Luhn电商流水号 987654321098765430，既非银行卡也非身份证。",
+      "must_preserve": [
+        "987654321098765430"
+      ]
+    },
+    {
+      "id": "fp_order_03",
+      "category": "non_luhn_serial",
+      "text": "19位非Luhn物流运单号 6222020200123456780，用于验证银行卡必须过 Luhn 校验。",
+      "must_preserve": [
+        "6222020200123456780"
+      ]
+    },
+    {
+      "id": "fp_order_04",
+      "category": "non_luhn_serial",
+      "text": "16位连字符非Luhn序列号 4532-8901-2345-6780，不应误报为 Visa 卡。",
+      "must_preserve": [
+        "4532-8901-2345-6780"
+      ]
+    },
+    {
+      "id": "fp_order_05",
+      "category": "non_luhn_serial",
+      "text": "19位空格分组非Luhn硬件批次 6228 4804 0099 1122 330，不应误报为银联卡。",
+      "must_preserve": [
+        "6228 4804 0099 1122 330"
+      ]
+    },
+    {
+      "id": "fp_order_06",
+      "category": "non_luhn_serial",
+      "text": "星火PCB厂快递单号 SF778291048572610 已发出。",
+      "must_preserve": [
+        "SF778291048572610"
+      ]
+    },
+    {
+      "id": "fp_date_01",
+      "category": "date",
+      "text": "里程碑日期 2026-12-24 与项目启动日 2025-10-18。",
+      "must_preserve": [
+        "2026-12-24",
+        "2025-10-18"
+      ]
+    },
+    {
+      "id": "fp_date_02",
+      "category": "date",
+      "text": "紧凑归档日期标记 20261224 和种子编号 20260401。",
+      "must_preserve": [
+        "20261224",
+        "20260401"
+      ]
+    },
+    {
+      "id": "fp_date_03",
+      "category": "date",
+      "text": "构建时间 2026/04/19 14:30:55 +0800。",
+      "must_preserve": [
+        "2026/04/19",
+        "14:30:55"
+      ]
+    },
+    {
+      "id": "fp_ip_01",
+      "category": "ipv4",
+      "text": "局域网 MQTT Broker 地址 192.168.10.254，备用节点 10.0.138.12。",
+      "must_preserve": [
+        "192.168.10.254",
+        "10.0.138.12"
+      ]
+    },
+    {
+      "id": "fp_ip_02",
+      "category": "ipv4",
+      "text": "本地环回监听 127.0.0.1:8883，测试网段 172.16.0.42:8080。",
+      "must_preserve": [
+        "127.0.0.1:8883",
+        "172.16.0.42:8080"
+      ]
+    },
+    {
+      "id": "fp_ver_01",
+      "category": "semver",
+      "text": "当前固件版本 v2.14.3，Python 运行时 3.12.8-rc.1。",
+      "must_preserve": [
+        "v2.14.3",
+        "3.12.8-rc.1"
+      ]
+    },
+    {
+      "id": "fp_ver_02",
+      "category": "semver",
+      "text": "夜间构建号 1.0.20260401，索引协议 schema_v2。",
+      "must_preserve": [
+        "1.0.20260401"
+      ]
+    },
+    {
+      "id": "fp_sha_01",
+      "category": "git_sha",
+      "text": "git commit a3f9c2e184b70d56e91b24a87c90e1f3456b789a fixed DMA cache invalidation.",
+      "must_preserve": [
+        "a3f9c2e184b70d56e91b24a87c90e1f3456b789a"
+      ]
+    },
+    {
+      "id": "fp_sha_02",
+      "category": "git_sha",
+      "text": "BLAKE3 digest f8a13812345678bc90de1234567890abcdef1234 verified clean.",
+      "must_preserve": [
+        "f8a13812345678bc90de1234567890abcdef1234"
+      ]
+    },
+    {
+      "id": "fp_chatroom_01",
+      "category": "chatroom_id",
+      "text": "核心群会话标识符 48291038472@chatroom 用于分组索引。",
+      "must_preserve": [
+        "48291038472@chatroom"
+      ]
+    },
+    {
+      "id": "fp_chatroom_02",
+      "category": "chatroom_id",
+      "text": "{\"session_id\": \"55192837461@chatroom\", \"tier\": \"L3\"}",
+      "must_preserve": [
+        "55192837461@chatroom"
+      ]
+    },
+    {
+      "id": "fp_math_01",
+      "category": "math_number",
+      "text": "圆周率高精度常量 pi = 3.141592653589793238，用于四元数误差校验。",
+      "must_preserve": [
+        "3.141592653589793238"
+      ]
+    },
+    {
+      "id": "fp_math_02",
+      "category": "math_number",
+      "text": "阿伏伽德罗常量 6.02214076e23，PID 参数 Kp=4.2000, Ki=0.1800, Kd=0.0650。",
+      "must_preserve": [
+        "6.02214076e23",
+        "4.2000",
+        "0.0650"
+      ]
+    },
+    {
+      "id": "fp_bound_01",
+      "category": "digit_boundary",
+      "text": "12位零件编码 138123456789 不应错误截取内部11位当成手机号。",
+      "must_preserve": [
+        "138123456789"
+      ]
+    },
+    {
+      "id": "fp_bound_02",
+      "category": "digit_boundary",
+      "text": "12位发票代码 159001122334，必须完整保留不被局部打码。",
+      "must_preserve": [
+        "159001122334"
+      ]
+    },
+    {
+      "id": "fp_bound_03",
+      "category": "digit_boundary",
+      "text": "12位工单流水 186998877665 已关闭，排查完结。",
+      "must_preserve": [
+        "186998877665"
+      ]
+    },
+    {
+      "id": "fp_bound_04",
+      "category": "digit_boundary",
+      "text": "EAN-13 商品条码 1390011223344，属于超市小票 OCR 常见数字。",
+      "must_preserve": [
+        "1390011223344"
+      ]
+    },
+    {
+      "id": "fp_id_invalid_01",
+      "category": "invalid_id_date",
+      "text": "18位仓库编码 350203199913452731（含非法月份13月45日且非Luhn），不应误判身份证。",
+      "must_preserve": [
+        "350203199913452731"
+      ]
+    },
+    {
+      "id": "fp_id_invalid_02",
+      "category": "invalid_id_date",
+      "text": "18位历史档案号 350203182005121230（年份1820超出合理出生区间且非Luhn）。",
+      "must_preserve": [
+        "350203182005121230"
+      ]
+    },
+    {
+      "id": "fp_hw_01",
+      "category": "hardware_id",
+      "text": "飞控主芯片 STM32H743VIT6，ESP32-S3 MAC 地址 AA:BB:CC:11:22:33。",
+      "must_preserve": [
+        "STM32H743VIT6",
+        "AA:BB:CC:11:22:33"
+      ]
+    },
+    {
+      "id": "fp_uuid_01",
+      "category": "uuid",
+      "text": "同步设备实例 UUID 为 550e8400-e29b-41d4-a716-446655440000。",
+      "must_preserve": [
+        "550e8400-e29b-41d4-a716-446655440000"
+      ]
+    },
+    {
+      "id": "fp_hex_01",
+      "category": "hex_address",
+      "text": "DMA 缓冲区基址 0x20001800，故障魔数 0xDEADBEEF12345678。",
+      "must_preserve": [
+        "0x20001800",
+        "0xDEADBEEF12345678"
+      ]
+    },
+    {
+      "id": "fp_short_01",
+      "category": "short_prefix",
+      "text": "短标识符 sk-12、前端路由 desktop-sk-view 和示例占位 ghp_demo 都不是密钥。",
+      "must_preserve": [
+        "sk-12",
+        "desktop-sk-view",
+        "ghp_demo"
+      ]
+    },
+    {
+      "id": "fp_tel_01",
+      "category": "landline_hotline",
+      "text": "快递客服热线 400-800-1234 与实验室座机 0592-5551234 不属于个人手机号。",
+      "must_preserve": [
+        "400-800-1234",
+        "0592-5551234"
+      ]
+    }
+  ]
+}
